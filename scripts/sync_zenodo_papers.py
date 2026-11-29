@@ -289,7 +289,9 @@ def build(write: bool) -> int:
         if not versions:
             problems.append(f"{slug}: concept {concept} not found on Zenodo")
             continue
-        open_pdf = [v for v in versions if v["metadata"].get("access_right") == "open" and len(pdf_files(v)) == 1]
+        wanted = src.get("pdf_file")                  # which PDF to mirror when a record carries several
+        open_pdf = [v for v in versions if v["metadata"].get("access_right") == "open"
+                    and (any(f["key"] == wanted for f in pdf_files(v)) if wanted else len(pdf_files(v)) == 1)]
         if src.get("record"):
             pref = next((v for v in versions if int(v["id"]) == int(src["record"])), None)
             if pref is None:
@@ -315,7 +317,7 @@ def build(write: bool) -> int:
         if AUTHOR_NAME not in creators:
             problems.append(f"{slug}: author not among creators")
         title = m["title"].strip()
-        pdf = pdf_files(pref)[0]
+        pdf = next(f for f in pdf_files(pref) if f["key"] == wanted) if wanted else pdf_files(pref)[0]
         pdf_url_zenodo = f"https://zenodo.org/records/{pref['id']}/files/{urllib.parse.quote(pdf['key'])}?download=1"
 
         # ---- PDF mirror (byte-identical, md5-verified)
@@ -383,6 +385,7 @@ def build(write: bool) -> int:
             "research_line": src.get("research_line"),
             "project": src.get("project"),
             "iris": src.get("iris", []),
+            "alphaxiv": src.get("alphaxiv"),
         }
         fm = {k: v for k, v in fm.items() if v not in (None, [], "")}
 
@@ -416,6 +419,7 @@ def build(write: bool) -> int:
             "pdf_bytes": size, "pdf_sha256": sha256, "pdf_md5_matches_zenodo": True,
             "pdf_under_5MB": size <= SCHOLAR_PDF_LIMIT, "pdf_checks": checks,
             "iris": src.get("iris", []),
+            **({"alphaxiv": src["alphaxiv"]} if src.get("alphaxiv") else {}),
             "versions": version_list,
         })
 

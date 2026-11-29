@@ -2,8 +2,8 @@
   "generated_by": "scripts/sync_zenodo_papers.py",
   "source": "Zenodo public REST API (anonymous), queries by ORCID and by creator name, all versions",
   "orcid": "0009-0008-7645-8241",
-  "concepts_found": 20,
-  "records_found": 39,
+  "concepts_found": 21,
+  "records_found": 41,
   "works": [
     {
       "slug": "intersection-algebra-ltl",
@@ -1030,6 +1030,72 @@
           "doi": "10.5281/zenodo.24167400",
           "version": "MERGED_P042 (affiliation updated 2026-11-12)",
           "date": "2026-11-12",
+          "access": "open",
+          "title": null
+        }
+      ]
+    },
+    {
+      "slug": "understanding-versus-complexity",
+      "title": "Understanding versus Complexity: On the Disappearance, Inversion and Reconstitution of Computational Frontiers",
+      "authors": [
+        "Bragetti, Davide"
+      ],
+      "type": "Preprint",
+      "concept_record": 24661640,
+      "concept_doi": "10.5281/zenodo.24661640",
+      "preferred_record": 24664519,
+      "preferred_doi": "10.5281/zenodo.24664519",
+      "preferred_version": "1.1",
+      "publication_date": "2026-11-29",
+      "first_published": "2026-11-29",
+      "deposited": "2026-11-29",
+      "license": "cc-by-4.0",
+      "keywords": [
+        "Computational Complexity",
+        "Knowledge Acquisition",
+        "P versus NP",
+        "MCK",
+        "Temporal Implication",
+        "Runtime Verification",
+        "Epistemic Frontiers",
+        "Operator Sufficiency",
+        "Observer-Relative Computation",
+        "Expressive Evolution"
+      ],
+      "zenodo_pdf": "https://zenodo.org/records/24664519/files/Understanding_versus_Complexity.pdf?download=1",
+      "site_page": "https://l3ragio.github.io/research/papers/understanding-versus-complexity/",
+      "site_pdf": "https://l3ragio.github.io/research/papers/understanding-versus-complexity/paper.pdf",
+      "pdf_bytes": 533608,
+      "pdf_sha256": "52f08eada451caf16cabb248bcbd01d06ccdf88aad0c1087bf935deb71f421e7",
+      "pdf_md5_matches_zenodo": true,
+      "pdf_under_5MB": true,
+      "pdf_checks": {
+        "pages": 11,
+        "text_extractable": true,
+        "first_page_title": true,
+        "first_page_title_words": "8/8",
+        "first_page_authors": {
+          "Bragetti": true
+        },
+        "references_section": true
+      },
+      "iris": [],
+      "alphaxiv": "https://www.alphaxiv.org/abs/2611.understanding-complexity-computational-frontiers",
+      "versions": [
+        {
+          "record": 24661641,
+          "doi": "10.5281/zenodo.24661641",
+          "version": "1.0",
+          "date": "2026-11-29",
+          "access": "open",
+          "title": "Knowledge versus Complexity: On the Disappearance, Inversion and Reconstitution of Computational Frontiers"
+        },
+        {
+          "record": 24664519,
+          "doi": "10.5281/zenodo.24664519",
+          "version": "1.1",
+          "date": "2026-11-29",
           "access": "open",
           "title": null
         }
