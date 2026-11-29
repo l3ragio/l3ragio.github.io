@@ -10,6 +10,14 @@
 # An entry without `paper:` may still carry title / authors / year / abstract /
 # pdf / doi / bibtex directly (the include falls back to them).
 
+- id: understanding-versus-complexity
+  paper: understanding-versus-complexity
+  featured: true
+  research_line: "MCK Properties"
+  status: "Preprint"
+  venue: "Zenodo preprint, version 1.1"
+  description: "Separates the complexity of a problem from the standing of an agent: what it understands, what stays opaque and which operators it holds, as a hierarchy of classes is read through sufficient operators and frontiers disappear and return. No classical question is settled."
+
 - id: self-attribution
   paper: agent-self-attribution
   featured: true

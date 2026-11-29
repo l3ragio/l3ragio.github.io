@@ -19,6 +19,8 @@
 #   research_line  optional label shown on the page
 #   project        optional site path of the related research line page
 #   iris           optional verified IRIS Sapienza handle URL(s)
+#   pdf_file       optional: file name of the PDF to mirror when the record has several
+#   alphaxiv       optional: verified alphaXiv page (discussion channel, not archival)
 #
 # Only facts verified at the source go here. Bibliographic data (title,
 # authors, dates, abstract, DOIs, licence) is NOT entered by hand: it is
@@ -120,6 +122,16 @@ papers:
     concept: 24167399
     bibtex_key: bragetti2026neuralcausallaws
     research_line: Causal Laws & Antecedent Closure
+
+  # Published and approved by the author on 2026-11-29 (version 1.1). The record carries the essay and a
+  # technical supplement; the essay is mirrored. alphaXiv PDF checked byte-identical to the Zenodo essay.
+  - slug: understanding-versus-complexity
+    concept: 24661640
+    pdf_file: Understanding_versus_Complexity.pdf
+    bibtex_key: bragetti2026understanding
+    research_line: MCK Properties
+    project: /research/mck-properties/
+    alphaxiv: https://www.alphaxiv.org/abs/2611.understanding-complexity-computational-frontiers
 
 # Zenodo concepts found under the author's name that are deliberately NOT
 # given a scholarly page. Reason codes are reported by the sync script.
