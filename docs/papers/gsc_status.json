@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-22T10:52:39Z",
+ "generated": "2026-12-01T15:40:58Z",
  "property": "https://l3ragio.github.io/",
  "property_access": {
   "accessible": true,
@@ -9,11 +9,11 @@
   "sitemap": {
    "http_status": 200,
    "content_type": "application/xml",
-   "bytes": 9610,
+   "bytes": 10743,
    "xml_ok": true,
    "root": "{http://www.sitemaps.org/schemas/sitemap/0.9}urlset",
-   "urls": 100,
-   "unique": 100,
+   "urls": 110,
+   "unique": 110,
    "foreign": [],
    "papers_missing": []
   },
@@ -115,6 +115,18 @@
     "pdf": 200,
     "pdf_type": "application/pdf",
     "noindex": false
+   },
+   "understanding-versus-complexity": {
+    "html": 200,
+    "pdf": 200,
+    "pdf_type": "application/pdf",
+    "noindex": false
+   },
+   "verification-policies-semantic-decoding": {
+    "html": 200,
+    "pdf": 200,
+    "pdf_type": "application/pdf",
+    "noindex": false
    }
   }
  },
@@ -122,7 +134,7 @@
   "path": "https://l3ragio.github.io/sitemap.xml",
   "api": {
    "path": "https://l3ragio.github.io/sitemap.xml",
-   "lastSubmitted": "2026-11-22T10:49:11.451Z",
+   "lastSubmitted": "2026-12-01T15:40:53.530Z",
    "isPending": true,
    "isSitemapsIndex": false,
    "errors": "0",
@@ -140,7 +152,7 @@
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
-   "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://l3ragio.github.io/&id=T-EM7F-8OSu3XgeKt23xjg&utm_medium=link&utm_source=api",
+   "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://l3ragio.github.io/&id=Y1DHGryUa-ojQwiVubykMQ&utm_medium=link&utm_source=api",
    "state": "unknown_to_google"
   },
   "touch-and-crossing": {
@@ -149,7 +161,7 @@
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
-   "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://l3ragio.github.io/&id=ntPpFc4l3svu1uYSPdkmyw&utm_medium=link&utm_source=api",
+   "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://l3ragio.github.io/&id=cS0k8EWZepW1fKQtGt2HPg&utm_medium=link&utm_source=api",
    "state": "unknown_to_google"
   },
   "observation-relative-monitorability": {
@@ -158,7 +170,7 @@
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
-   "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://l3ragio.github.io/&id=YPbf2mBLDQlDBb6KJiG-Ew&utm_medium=link&utm_source=api",
+   "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://l3ragio.github.io/&id=Mji80o6rLCJMJq0jgZLABQ&utm_medium=link&utm_source=api",
    "state": "unknown_to_google"
   },
   "observation-class-control": {
@@ -167,7 +179,7 @@
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
-   "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://l3ragio.github.io/&id=krkEjaoodvXcohdYTDP00w&utm_medium=link&utm_source=api",
+   "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://l3ragio.github.io/&id=pvytJzrmfdeeB8fzfXsZuA&utm_medium=link&utm_source=api",
    "state": "unknown_to_google"
   },
   "meaning-opacity-function": {
@@ -176,17 +188,21 @@
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
-   "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://l3ragio.github.io/&id=uirrq9Sm6DO_CWX146np5A&utm_medium=link&utm_source=api",
+   "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://l3ragio.github.io/&id=ElUfgA11tX5zBoj1T55T9Q&utm_medium=link&utm_source=api",
    "state": "unknown_to_google"
   },
   "mck-region-transitions": {
-   "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
-   "indexingState": "INDEXING_STATE_UNSPECIFIED",
-   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
-   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
-   "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://l3ragio.github.io/&id=p3FOpUmXApVCeu6AycxFEw&utm_medium=link&utm_source=api",
-   "state": "unknown_to_google"
+   "verdict": "PASS",
+   "coverageState": "Submitted and indexed",
+   "indexingState": "INDEXING_ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "robotsTxtState": "ALLOWED",
+   "lastCrawlTime": "2026-11-26T10:37:42Z",
+   "googleCanonical": "https://l3ragio.github.io/research/papers/mck-region-transitions/",
+   "userCanonical": "https://l3ragio.github.io/research/papers/mck-region-transitions/",
+   "crawledAs": "MOBILE",
+   "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://l3ragio.github.io/&id=Xn8QEBMAIqmzpe95H5tj8A&utm_medium=link&utm_source=api",
+   "state": "indexed"
   },
   "refinement-confirmation-liveness": {
    "verdict": "NEUTRAL",
@@ -194,7 +210,7 @@
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
-   "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://l3ragio.github.io/&id=5ka5ZwCz0EGF60q0tqB7kA&utm_medium=link&utm_source=api",
+   "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://l3ragio.github.io/&id=Z62PjvX8B1PWGi8M15Y0SA&utm_medium=link&utm_source=api",
    "state": "unknown_to_google"
   },
   "transactional-games-temporal-signatures": {
@@ -203,7 +219,7 @@
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
-   "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://l3ragio.github.io/&id=ibT40Ia4AnDMImG4-kTBkw&utm_medium=link&utm_source=api",
+   "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://l3ragio.github.io/&id=Ch9THljAbuKqWcH5h4x9rw&utm_medium=link&utm_source=api",
    "state": "unknown_to_google"
   },
   "agent-self-attribution": {
@@ -212,7 +228,7 @@
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
-   "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://l3ragio.github.io/&id=I0_4jPRh-AXI2GyZM26U6g&utm_medium=link&utm_source=api",
+   "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://l3ragio.github.io/&id=Rw6X0wHykO4yKTK-klLBIg&utm_medium=link&utm_source=api",
    "state": "unknown_to_google"
   },
   "typed-agent-action-framework": {
@@ -221,7 +237,7 @@
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
-   "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://l3ragio.github.io/&id=0A_q3HW23HYeui79QVn_QQ&utm_medium=link&utm_source=api",
+   "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://l3ragio.github.io/&id=rOcRM8_tnY0L7gNY6a4Tag&utm_medium=link&utm_source=api",
    "state": "unknown_to_google"
   },
   "intentional-semantic-geometry": {
@@ -230,7 +246,7 @@
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
-   "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://l3ragio.github.io/&id=0VSVd4K7InNS2SBYHIvbvg&utm_medium=link&utm_source=api",
+   "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://l3ragio.github.io/&id=qGzrpG0hgqjapG-x8oHBjg&utm_medium=link&utm_source=api",
    "state": "unknown_to_google"
   },
   "one-number-per-cell": {
@@ -239,7 +255,7 @@
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
-   "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://l3ragio.github.io/&id=5QmPDUSnd2Z2Yg7FSjJT1w&utm_medium=link&utm_source=api",
+   "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://l3ragio.github.io/&id=7GIWaGQ7EEhd1gkjE66F5A&utm_medium=link&utm_source=api",
    "state": "unknown_to_google"
   },
   "autoimmune-rationalization": {
@@ -248,7 +264,7 @@
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
-   "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://l3ragio.github.io/&id=NAz3hgB2F38tcKK8hAjiGA&utm_medium=link&utm_source=api",
+   "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://l3ragio.github.io/&id=o2OIie788zbUVN2ER8Waig&utm_medium=link&utm_source=api",
    "state": "unknown_to_google"
   },
   "closure-of-causal-antecedents": {
@@ -257,7 +273,7 @@
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
-   "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://l3ragio.github.io/&id=VMMR7iicYcD5CGAJXjGTYw&utm_medium=link&utm_source=api",
+   "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://l3ragio.github.io/&id=OfXLlUYt3EnvjaNzWTJd2g&utm_medium=link&utm_source=api",
    "state": "unknown_to_google"
   },
   "neural-causal-law-synthesis": {
@@ -266,7 +282,27 @@
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
-   "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://l3ragio.github.io/&id=FntkIRvsRbwFnlMl75qjUg&utm_medium=link&utm_source=api",
+   "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://l3ragio.github.io/&id=EgmE1jz-yoQywwnn6_B8rw&utm_medium=link&utm_source=api",
+   "state": "unknown_to_google"
+  },
+  "understanding-versus-complexity": {
+   "verdict": "NEUTRAL",
+   "coverageState": "Crawled - currently not indexed",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "pageFetchState": "SUCCESSFUL",
+   "robotsTxtState": "ALLOWED",
+   "lastCrawlTime": "2026-12-01T15:02:41Z",
+   "crawledAs": "MOBILE",
+   "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://l3ragio.github.io/&id=3Xap-bJfU9Ym-gSQwufOcg&utm_medium=link&utm_source=api",
+   "state": "crawled_not_indexed"
+  },
+  "verification-policies-semantic-decoding": {
+   "verdict": "NEUTRAL",
+   "coverageState": "URL is unknown to Google",
+   "indexingState": "INDEXING_STATE_UNSPECIFIED",
+   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
+   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+   "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://l3ragio.github.io/&id=JApfCjEpiTcXrHhZDhiKsQ&utm_medium=link&utm_source=api",
    "state": "unknown_to_google"
   }
  },
@@ -281,10 +317,12 @@
    "googleCanonical": "https://l3ragio.github.io/",
    "userCanonical": "https://l3ragio.github.io/",
    "referringUrls": [
+    "https://www.alphaxiv.org/pdf/2611.understanding-complexity-computational-frontiers",
+    "https://www.alphaxiv.org/pdf/2611.verification-policies-semantic-decoding-mckv2",
     "https://medium.com/@dbragetti/about"
    ],
    "crawledAs": "MOBILE",
-   "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://l3ragio.github.io/&id=An61Sy5f0Rt2SJuWvpQqQA&utm_medium=link&utm_source=api",
+   "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://l3ragio.github.io/&id=3CloSGZ9LiSq7T1nyzzcnA&utm_medium=link&utm_source=api",
    "state": "indexed"
   },
   "https://l3ragio.github.io/research/": {
@@ -293,17 +331,21 @@
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
-   "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://l3ragio.github.io/&id=PAnTvNA4usuDpgRyns_V9w&utm_medium=link&utm_source=api",
+   "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://l3ragio.github.io/&id=wFuj_R9X_UeoZuoSgfWxxg&utm_medium=link&utm_source=api",
    "state": "unknown_to_google"
   },
   "https://l3ragio.github.io/research/papers/": {
-   "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
-   "indexingState": "INDEXING_STATE_UNSPECIFIED",
-   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
-   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
-   "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://l3ragio.github.io/&id=Ci76FjN_Ay5gxii2cNr25g&utm_medium=link&utm_source=api",
-   "state": "unknown_to_google"
+   "verdict": "PASS",
+   "coverageState": "Submitted and indexed",
+   "indexingState": "INDEXING_ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "robotsTxtState": "ALLOWED",
+   "lastCrawlTime": "2026-11-29T19:01:48Z",
+   "googleCanonical": "https://l3ragio.github.io/research/papers/",
+   "userCanonical": "https://l3ragio.github.io/research/papers/",
+   "crawledAs": "MOBILE",
+   "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://l3ragio.github.io/&id=5RnC5PAiQcxr68FBijpRqA&utm_medium=link&utm_source=api",
+   "state": "indexed"
   },
   "https://l3ragio.github.io/sitemap.xml": {
    "verdict": "PASS",
@@ -311,40 +353,59 @@
    "indexingState": "INDEXING_ALLOWED",
    "pageFetchState": "SUCCESSFUL",
    "robotsTxtState": "ALLOWED",
-   "lastCrawlTime": "2026-11-21T14:04:52Z",
+   "lastCrawlTime": "2026-11-26T10:36:32Z",
    "googleCanonical": "https://l3ragio.github.io/sitemap.xml",
    "crawledAs": "MOBILE",
-   "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://l3ragio.github.io/&id=xFNTyL--2IrQQz-MMsyo2w&utm_medium=link&utm_source=api",
+   "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://l3ragio.github.io/&id=aA20-iOs1mwrCLav3Rfpgw&utm_medium=link&utm_source=api",
    "state": "indexed"
   }
  },
  "performance": {
   "requested_interval": [
-   "2026-08-24",
-   "2026-11-22"
+   "2026-09-02",
+   "2026-12-01"
   ],
   "data_dates": [
    "2026-11-20",
-   "2026-11-22"
+   "2026-12-01"
   ],
   "site": {
    "clicks": 0,
-   "impressions": 1,
+   "impressions": 21,
    "ctr": 0,
-   "position": 10
+   "position": 12.619047619047619
   },
-  "paper_pages": {},
-  "paper_query_count": 0
+  "paper_pages": {
+   "https://l3ragio.github.io/research/papers/": {
+    "clicks": 0,
+    "impressions": 9,
+    "ctr": 0,
+    "position": 23.333333333333332
+   },
+   "https://l3ragio.github.io/research/papers/mck-region-transitions/": {
+    "clicks": 0,
+    "impressions": 4,
+    "ctr": 0,
+    "position": 5.25
+   }
+  },
+  "paper_query_count": 2
  },
  "changes_since_previous": {
-  "previous_generated": "2026-11-22T10:49:12Z",
+  "previous_generated": "2026-12-01T15:04:11Z",
   "changes": [
    {
+    "what": "sitemap",
+    "field": "lastSubmitted",
+    "before": "2026-12-01T15:03:59.254Z",
+    "after": "2026-12-01T15:40:53.530Z"
+   },
+   {
     "what": "url",
-    "url": "https://l3ragio.github.io/sitemap.xml",
+    "url": "https://l3ragio.github.io/research/papers/verification-policies-semantic-decoding/",
     "field": "state",
     "before": "not inspected",
-    "after": "indexed"
+    "after": "unknown_to_google"
    }
   ],
   "progress": {
