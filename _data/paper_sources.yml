@@ -133,6 +133,17 @@ papers:
     project: /research/mck-properties/
     alphaxiv: https://www.alphaxiv.org/abs/2611.understanding-complexity-computational-frontiers
 
+  # Approved by the author on 2026-12-01 (version 1.0, three authors). The record also carries a
+  # LaTeX source archive; only the single PDF is mirrored. Discussed in the blog post
+  # /posts/two-facts-beyond-the-verdict/. alphaXiv copy checked on title, authors, version label,
+  # abstract and page count (not byte for byte).
+  - slug: verification-policies-semantic-decoding
+    concept: 24470586
+    bibtex_key: bragetti2026verification
+    research_line: MCK Properties
+    project: /research/mck-properties/
+    alphaxiv: https://www.alphaxiv.org/abs/2611.verification-policies-semantic-decoding-mck
+
 # Zenodo concepts found under the author's name that are deliberately NOT
 # given a scholarly page. Reason codes are reported by the sync script.
 excluded:
@@ -142,3 +153,5 @@ excluded:
     reason: "Access restricted, no public file. Second concept carrying the title of the Intersection Algebra paper (whose open concept is 20155195) plus a 2003-11 version titled 'Toward a Four-Family Classification...'; flagged as a duplicate identity."
   - concept: 23220351
     reason: "Software (reproducibility artifact, Apache-2.0), not a scholarly paper. The paper it supports is not on Zenodo."
+  - concept: 24470588
+    reason: "Technical supplement (software, Apache-2.0) of concept 24470586, not a standalone paper; the paper page of 24470586 is the scholarly representation."

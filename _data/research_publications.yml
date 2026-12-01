@@ -10,6 +10,14 @@
 # An entry without `paper:` may still carry title / authors / year / abstract /
 # pdf / doi / bibtex directly (the include falls back to them).
 
+- id: verification-policies
+  paper: verification-policies-semantic-decoding
+  featured: true
+  research_line: "MCK Properties"
+  status: "Preprint"
+  venue: "Zenodo preprint, version 1.0"
+  description: "Five rules for accepting a message with several admissible interpretations, stated in the MCK classification. Two regional facts beyond the verdicts decide them, and the operations a verifier admits fix when finite evidence settles whether a rule always, or eventually, accepts."
+
 - id: understanding-versus-complexity
   paper: understanding-versus-complexity
   featured: true
