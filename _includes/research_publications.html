@@ -25,7 +25,7 @@
         <p class="pub-venue">{{ pub.venue }}</p>
       {% endif %}
       <p>{{ pub.description }}</p>
-      <div class="pub-actions" aria-label="Publication controls">
+      <div class="pub-actions" role="group" aria-label="Publication controls">
         {% if paper %}
           <a href="{{ paper.url | relative_url }}">Paper page</a>
           <details class="pub-disclosure">

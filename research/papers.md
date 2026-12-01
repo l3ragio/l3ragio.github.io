@@ -21,12 +21,13 @@ The doctoral thesis these papers feed into is a different kind of document and h
 
 {% assign papers = site.papers | sort: "first_published" | reverse %}
 <section class="publication-list paper-index" aria-label="All papers">
+  <h2 class="outline-heading" data-toc-skip>All papers</h2>
   {% for paper in papers %}
   <article class="publication">
     <p class="pub-status">{{ paper.publication_type }}, {{ paper.year }}{% if paper.research_line %} / {{ paper.research_line }}{% endif %}</p>
     <h3><a href="{{ paper.url | relative_url }}">{{ paper.title }}</a></h3>
     <p class="pub-authors">{{ paper.authors_display | join: "; " }}</p>
-    <div class="pub-actions" aria-label="Paper links">
+    <div class="pub-actions" role="group" aria-label="Paper links">
       <a href="{{ paper.url | relative_url }}">Paper page</a>
       <a href="{{ paper.url | append: paper.pdf.file | relative_url }}">PDF</a>
       <a href="https://doi.org/{{ paper.concept_doi }}">DOI</a>

@@ -22,7 +22,7 @@ layout: page
   <p class="paper-authors"><span class="paper-author">{{ t.author_display }}</span></p>
   <p class="pub-venue">{{ t.institution }}</p>
 
-  <div class="pub-actions paper-actions" aria-label="Thesis links">
+  <div class="pub-actions paper-actions" role="group" aria-label="Thesis links">
     <a href="{{ t.iris_url }}">IRIS record</a>
     <a href="{{ censored.url }}" type="application/pdf">Censored edition (PDF)</a>
     <a href="#cite">Cite</a>

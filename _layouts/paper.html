@@ -26,7 +26,7 @@ layout: page
     {%- endfor -%}
   </p>
 
-  <div class="pub-actions paper-actions" aria-label="Paper links">
+  <div class="pub-actions paper-actions" role="group" aria-label="Paper links">
     <a href="{{ pdf_url }}" type="application/pdf">PDF (full text)</a>
     <a href="https://doi.org/{{ p.concept_doi }}">DOI {{ p.concept_doi }}</a>
     <a href="https://zenodo.org/records/{{ p.zenodo_record }}">Zenodo record</a>
