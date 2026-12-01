@@ -26,7 +26,7 @@
         <p class="research-question">{{ project.question }}</p>
         <p class="research-description">{{ project.description }}</p>
         {% assign project_methods = project.methods | split: ';' %}
-        <span class="research-method-tags" aria-label="Methods">
+        <span class="research-method-tags" role="group" aria-label="Methods">
           {% for method in project_methods %}
             <span>{{ method | strip }}</span>
           {% endfor %}

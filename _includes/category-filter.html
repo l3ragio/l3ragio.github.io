@@ -19,7 +19,8 @@
       {%- if parts[0] == slug -%}{%- assign already = true -%}{%- endif -%}
     {%- endfor -%}
     {%- unless already -%}
-      {%- assign cat_pairs = cat_pairs | push: slug | append: '|' | append: c -%}
+      {%- assign pair = slug | append: '|' | append: c -%}
+      {%- assign cat_pairs = cat_pairs | push: pair -%}
     {%- endunless -%}
   {%- endfor -%}
 {%- endfor -%}

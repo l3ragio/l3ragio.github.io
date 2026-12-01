@@ -1100,6 +1100,67 @@
           "title": null
         }
       ]
+    },
+    {
+      "slug": "verification-policies-semantic-decoding",
+      "title": "Verification Policies under Semantic Decoding in MCK",
+      "authors": [
+        "Bragetti, Davide",
+        "Micali, Silvio",
+        "Cremers, Cas"
+      ],
+      "type": "Preprint",
+      "concept_record": 24470586,
+      "concept_doi": "10.5281/zenodo.24470586",
+      "preferred_record": 24470587,
+      "preferred_doi": "10.5281/zenodo.24470587",
+      "preferred_version": "1.0",
+      "publication_date": "2026-11-23",
+      "first_published": "2026-11-23",
+      "deposited": "2026-11-23",
+      "license": "cc-by-4.0",
+      "keywords": [
+        "MCK",
+        "semantic decoding",
+        "verification policy",
+        "safety",
+        "cosafety",
+        "liveness",
+        "coliveness",
+        "finite evidence",
+        "runtime verification"
+      ],
+      "zenodo_pdf": "https://zenodo.org/records/24470587/files/FINAL_PUBLIC_MANUSCRIPT.pdf?download=1",
+      "site_page": "https://l3ragio.github.io/research/papers/verification-policies-semantic-decoding/",
+      "site_pdf": "https://l3ragio.github.io/research/papers/verification-policies-semantic-decoding/paper.pdf",
+      "pdf_bytes": 547943,
+      "pdf_sha256": "96609acc5adf91d9ba0c25e89c96e06fab5afbada548e11c82c127974ab7e6cf",
+      "pdf_md5_matches_zenodo": true,
+      "pdf_under_5MB": true,
+      "pdf_checks": {
+        "pages": 10,
+        "text_extractable": true,
+        "first_page_title": true,
+        "first_page_title_words": "5/5",
+        "first_page_authors": {
+          "Bragetti": true,
+          "Micali": true,
+          "Cremers": true
+        },
+        "references_section": true
+      },
+      "iris": [],
+      "alphaxiv": "https://www.alphaxiv.org/abs/2611.verification-policies-semantic-decoding-mck",
+      "versions": [
+        {
+          "record": 24470587,
+          "doi": "10.5281/zenodo.24470587",
+          "version": "1.0",
+          "date": "2026-11-23",
+          "access": "open",
+          "title": null
+        }
+      ]
     }
   ],
   "excluded": [
@@ -1148,20 +1209,20 @@
           "type": "Software"
         }
       ]
-    }
-  ],
-  "unlisted_new_concepts": [
-    {
-      "concept_record": 24470586,
-      "titles": [
-        "Verification Policies under Semantic Decoding in MCK"
-      ]
     },
     {
       "concept_record": 24470588,
-      "titles": [
-        "Verification Policies under Semantic Decoding in MCK: technical supplement (checks, data, extended version, Lean 4 formalization)"
+      "reason": "Technical supplement (software, Apache-2.0) of concept 24470586, not a standalone paper; the paper page of 24470586 is the scholarly representation.",
+      "records": [
+        {
+          "record": 24470589,
+          "title": "Verification Policies under Semantic Decoding in MCK: technical supplement (checks, data, extended version, Lean 4 formalization)",
+          "date": "2026-11-23",
+          "access": "open",
+          "type": "Software"
+        }
       ]
     }
-  ]
+  ],
+  "unlisted_new_concepts": []
 }

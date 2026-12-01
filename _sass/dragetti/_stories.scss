@@ -1,0 +1,98 @@
+// Moved out of inline <style> blocks in the page body.
+
+/* Visual Stories index */
+.visual-stories-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(260px,1fr));
+  gap:18px
+}
+.vs-card{
+  border:1px solid var(--border-color);
+  border-radius:12px;
+  background:var(--card-bg);
+  overflow:hidden;
+}
+.vs-link{ display:block; color:inherit; text-decoration:none; }
+.vs-thumb{
+  width:100%;
+  aspect-ratio:4/3;
+  background-image:var(--vs-thumb);
+  background-size:cover;
+  background-position:center;
+  background-repeat:no-repeat;
+}
+.vs-meta{ padding:12px; }
+.vs-meta h3{ margin:.2rem 0 .1rem; font-size:1.05rem; }
+.vs-meta p{ margin:0; color:var(--text-muted); }
+
+/* Visual Story page */
+.vs-article { max-width: 1100px; margin: 0 auto; padding: 0 1rem; }
+.vs-header { margin: 0 0 var(--space-3, 1.5rem) 0; }
+.vs-title { margin: 0; }
+
+.vs-panels {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-3, 1.25rem);
+}
+
+.vs-panel {
+  margin: 0;
+  border: 1px solid var(--border-color, rgba(255,255,255,0.08));
+  border-radius: 12px;
+  overflow: hidden;
+  background: var(--card-bg, transparent);
+}
+
+.vs-image { display: block; }
+.vs-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* Story gallery inside a post */
+  .story-gallery {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.6rem;
+    margin: 1rem 0 1.25rem;
+  }
+  .story-gallery a.img-link {
+    display: block;
+    aspect-ratio: 4 / 5;
+    overflow: hidden;
+    border-radius: 8px;
+    border-bottom: 0 !important;
+  }
+  .story-gallery img {
+    display: block;
+    width: 100%;
+    height: 100% !important;
+    object-fit: cover;
+    margin: 0 !important;
+    border-radius: 8px;
+    transition: transform 0.2s ease;
+  }
+  .story-gallery a.img-link:hover img { transform: scale(1.03); }
+
+/* Headings that give list pages a complete outline without changing their look.
+   The theme's purged CSS has no .visually-hidden. */
+.outline-heading {
+  position: absolute !important;
+  width: 1px;
+  height: 1px;
+  margin: -1px !important;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* The post header image wrapper is a <figure> (see _plugins/html-validity-hook.rb);
+   keep the geometry of the <div> it replaces. */
+figure.post-header-figure {
+  margin-left: 0;
+  margin-right: 0;
+}
