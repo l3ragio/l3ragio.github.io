@@ -216,6 +216,14 @@ def pdf_checks(path: Path, title: str, authors: list[str]) -> dict:
     }
 
 
+def keep_recorded_checks(checks: dict, previous: dict | None, sha256: str) -> dict:
+    """A run without PyMuPDF must not erase the checks recorded for the same file."""
+    if "pages" in checks or not previous or previous.get("pdf_sha256") != sha256:
+        return checks
+    recorded = previous.get("pdf_checks") or {}
+    return recorded if "pages" in recorded else checks
+
+
 def short_description(text: str, limit: int = 300) -> str:
     """Leading words of the abstract for <meta name="description"> (truncated, never reworded)."""
     if len(text) <= limit:
@@ -277,6 +285,9 @@ def build(write: bool) -> int:
     changed: list[str] = []
     inventory_works = []
 
+    recorded = {w["slug"]: w for w in json.loads(INVENTORY.read_text(encoding="utf-8"))["works"]} \
+        if INVENTORY.exists() else {}
+
     slugs = [p["slug"] for p in papers]
     if len(slugs) != len(set(slugs)):
         problems.append("duplicate slug in paper_sources.yml")
@@ -337,6 +348,7 @@ def build(write: bool) -> int:
         sha256 = hashlib.sha256(have).hexdigest()
         size = len(have)
         checks = pdf_checks(local, title, creators) if local.exists() else {"text_checks": "not run (--check)"}
+        checks = keep_recorded_checks(checks, recorded.get(slug), sha256)
         if size > SCHOLAR_PDF_LIMIT:
             problems.append(f"{slug}: PDF {size} bytes exceeds the 5 MB Scholar limit")
 

@@ -15,6 +15,9 @@ site (default: ./_site) or against the live site (--live):
   * ScholarlyArticle JSON-LD parses and agrees with the visible title;
   * the PDF exists, starts with %PDF, is <= 5 MB, and its SHA-256 equals the
     inventory value (i.e. it is the Zenodo file, byte for byte);
+  * the inventory records, for that file, a text layer, the title and every
+    author family name on page 1, and a references section (measured by
+    sync_zenodo_papers.py with PyMuPDF; "not run" fails);
   * the sitemap lists every page; /research/papers/ and /research/ link to
     every page;
   * crawl paths without JavaScript (plain <a href> in the served HTML):
@@ -147,6 +150,23 @@ class Source:
 
 def norm_ws(s: str) -> str:
     return re.sub(r"\s+", " ", s).strip()
+
+
+def pdf_check_problems(checks: dict) -> list[str]:
+    """Scholar PDF requirements, as recorded by sync_zenodo_papers.py."""
+    if "pages" not in checks:
+        return ["PDF text checks not recorded; run sync_zenodo_papers.py where PyMuPDF is installed"]
+    out = []
+    if not checks.get("text_extractable"):
+        out.append("PDF has no extractable text")
+    if not checks.get("first_page_title"):
+        out.append("title not found on PDF page 1")
+    missing = [n for n, found in (checks.get("first_page_authors") or {}).items() if not found]
+    if missing or not checks.get("first_page_authors"):
+        out.append(f"author(s) not found on PDF page 1: {missing}")
+    if not checks.get("references_section"):
+        out.append("PDF has no recognisable references section")
+    return out
 
 
 THESIS_YML = ROOT / "_data" / "thesis.yml"
@@ -330,6 +350,9 @@ def main() -> int:
             err(f"{slug}: expected one ScholarlyArticle JSON-LD, found {len(articles)}")
         elif articles[0].get("headline") != w["title"] or articles[0]["encoding"]["contentUrl"] != pdf_abs:
             err(f"{slug}: JSON-LD disagrees with the page")
+
+        for problem in pdf_check_problems(w.get("pdf_checks") or {}):
+            err(f"{slug}: {problem}")
 
         pdf = src.get(path + "paper.pdf")
         if pdf is None:

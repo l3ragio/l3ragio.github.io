@@ -28,6 +28,8 @@ BASE = "https://example.test"
 PAGE = "/research/papers/example/"
 PDF = PAGE + "paper.pdf"
 PDF_BYTES = b"%PDF-1.4 fixture"
+PDF_CHECKS = {"pages": 1, "text_extractable": True, "first_page_title": True,
+              "first_page_authors": {"One": True}, "references_section": True}
 
 
 def page_html(pdf_link: bool) -> str:
@@ -48,7 +50,7 @@ def page_html(pdf_link: bool) -> str:
 
 
 class CrawlPathChecks(unittest.TestCase):
-    def build(self, root: Path, **drop: bool) -> Path:
+    def build(self, root: Path, checks: dict = PDF_CHECKS, **drop: bool) -> Path:
         site = root / "site"
         (root / "_papers").mkdir()
         (root / "_papers" / "example.md").write_text("---\n---\n", encoding="utf-8")
@@ -56,7 +58,7 @@ class CrawlPathChecks(unittest.TestCase):
         (root / "inventory.json").write_text(json.dumps({"works": [{
             "slug": "example", "title": "A paper", "authors": ["One, Author"],
             "publication_date": "2026-11-15", "concept_doi": "10.5281/zenodo.123",
-            "pdf_sha256": hashlib.sha256(PDF_BYTES).hexdigest(),
+            "pdf_sha256": hashlib.sha256(PDF_BYTES).hexdigest(), "pdf_checks": checks,
         }]}), encoding="utf-8")
         d = site / "research" / "papers" / "example"
         d.mkdir(parents=True)
@@ -71,10 +73,10 @@ class CrawlPathChecks(unittest.TestCase):
         (site / "robots.txt").write_text(f"Sitemap: {BASE}/sitemap.xml\n", encoding="utf-8")
         return site
 
-    def run_validator(self, **drop: bool) -> tuple[int, str]:
+    def run_validator(self, checks: dict = PDF_CHECKS, **drop: bool) -> tuple[int, str]:
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
-            site = self.build(root, **drop)
+            site = self.build(root, checks, **drop)
             out = io.StringIO()
             with patch.object(validator, "ROOT", root), \
                     patch.object(validator, "INVENTORY", root / "inventory.json"), \
@@ -100,6 +102,21 @@ class CrawlPathChecks(unittest.TestCase):
                 code, out = self.run_validator(**{edge: True})
                 self.assertEqual(code, 1, out)
                 self.assertIn("FAIL: " + message, out)
+                self.assertEqual(out.count("FAIL:"), 1, out)
+
+    def test_unrecorded_or_failed_pdf_checks_are_reported(self):
+        cases = [
+            ({"text_checks": "not run (PyMuPDF unavailable)"}, "PDF text checks not recorded"),
+            ({**PDF_CHECKS, "text_extractable": False}, "no extractable text"),
+            ({**PDF_CHECKS, "first_page_title": False}, "title not found on PDF page 1"),
+            ({**PDF_CHECKS, "first_page_authors": {"One": False}}, "not found on PDF page 1: ['One']"),
+            ({**PDF_CHECKS, "references_section": False}, "no recognisable references section"),
+        ]
+        for checks, message in cases:
+            with self.subTest(message=message):
+                code, out = self.run_validator(checks)
+                self.assertEqual(code, 1, out)
+                self.assertIn(message, out)
                 self.assertEqual(out.count("FAIL:"), 1, out)
 
     def test_live_redirect_is_recorded(self):
