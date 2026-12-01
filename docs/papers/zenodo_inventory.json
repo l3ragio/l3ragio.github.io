@@ -2,8 +2,8 @@
   "generated_by": "scripts/sync_zenodo_papers.py",
   "source": "Zenodo public REST API (anonymous), queries by ORCID and by creator name, all versions",
   "orcid": "0009-0008-7645-8241",
-  "concepts_found": 21,
-  "records_found": 41,
+  "concepts_found": 22,
+  "records_found": 42,
   "works": [
     {
       "slug": "intersection-algebra-ltl",
@@ -1157,6 +1157,65 @@
           "doi": "10.5281/zenodo.24470587",
           "version": "1.0",
           "date": "2026-11-23",
+          "access": "open",
+          "title": null
+        }
+      ]
+    },
+    {
+      "slug": "dynamic-profiles-observer-system-interactions",
+      "title": "Dynamic Profiles of Observer–System Interactions",
+      "authors": [
+        "Bragetti, Davide",
+        "Baldetti, Pier Luca"
+      ],
+      "type": "Preprint",
+      "concept_record": 24726424,
+      "concept_doi": "10.5281/zenodo.24726424",
+      "preferred_record": 24726425,
+      "preferred_doi": "10.5281/zenodo.24726425",
+      "preferred_version": "1.0",
+      "publication_date": "2026-12-01",
+      "first_published": "2026-12-01",
+      "deposited": "2026-12-01",
+      "license": "cc-by-4.0",
+      "keywords": [
+        "observer-system interaction",
+        "dynamic profiles",
+        "formal methods",
+        "observation",
+        "state transitions",
+        "automata",
+        "noninterference",
+        "abstraction",
+        "composition"
+      ],
+      "zenodo_pdf": "https://zenodo.org/records/24726425/files/paper.pdf?download=1",
+      "site_page": "https://l3ragio.github.io/research/papers/dynamic-profiles-observer-system-interactions/",
+      "site_pdf": "https://l3ragio.github.io/research/papers/dynamic-profiles-observer-system-interactions/paper.pdf",
+      "pdf_bytes": 679875,
+      "pdf_sha256": "5bfbdd2c2fac8b86d824f0383b253ab906c76cc899b725da79e4ea09fed128f9",
+      "pdf_md5_matches_zenodo": true,
+      "pdf_under_5MB": true,
+      "pdf_checks": {
+        "pages": 18,
+        "text_extractable": true,
+        "first_page_title": true,
+        "first_page_title_words": "5/5",
+        "first_page_authors": {
+          "Bragetti": true,
+          "Baldetti": true
+        },
+        "references_section": true
+      },
+      "iris": [],
+      "alphaxiv": "https://www.alphaxiv.org/abs/2612.dynamic-profiles-observer-system-interactions",
+      "versions": [
+        {
+          "record": 24726425,
+          "doi": "10.5281/zenodo.24726425",
+          "version": "1.0",
+          "date": "2026-12-01",
           "access": "open",
           "title": null
         }

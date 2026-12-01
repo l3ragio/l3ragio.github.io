@@ -144,6 +144,15 @@ papers:
     project: /research/mck-properties/
     alphaxiv: https://www.alphaxiv.org/abs/2611.verification-policies-semantic-decoding-mck
 
+  # Published on 2026-12-01 (version 1.0, two authors); page requested by the author on 2026-12-01.
+  # The record carries the paper, a technical supplement (44 pp) and two archives; the paper
+  # (paper.pdf) is mirrored. alphaXiv PDF checked byte-identical to the Zenodo paper.pdf.
+  - slug: dynamic-profiles-observer-system-interactions
+    concept: 24726424
+    pdf_file: paper.pdf
+    bibtex_key: bragetti2026dynamicprofiles
+    alphaxiv: https://www.alphaxiv.org/abs/2612.dynamic-profiles-observer-system-interactions
+
 # Zenodo concepts found under the author's name that are deliberately NOT
 # given a scholarly page. Reason codes are reported by the sync script.
 excluded:

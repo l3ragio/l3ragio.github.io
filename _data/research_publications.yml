@@ -10,6 +10,13 @@
 # An entry without `paper:` may still carry title / authors / year / abstract /
 # pdf / doi / bibtex directly (the include falls back to them).
 
+- id: dynamic-profiles
+  paper: dynamic-profiles-observer-system-interactions
+  featured: true
+  status: "Preprint"
+  venue: "Zenodo preprint, version 1.0"
+  description: "Classifies a single observation by whether the system's declared state changes, the observer's does, both or neither, and summarizes each participant over a declared set of interactions as static, partially dynamic or totally dynamic. An integrative, expository synthesis: it claims no result as original."
+
 - id: verification-policies
   paper: verification-policies-semantic-decoding
   featured: true
