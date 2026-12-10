@@ -12,8 +12,9 @@ description: "Every public paper by Davide Bragetti deposited on Zenodo, each wi
 <p class="research-lede">Every public paper, one page each: full abstract, full-text PDF, DOI, version history and citation.</p>
 
 Each paper is archived on [Zenodo](https://zenodo.org/search?q=metadata.creators.person_or_org.name%3A%22Bragetti%2C%20Davide%22),
-which assigns its DOI. The PDF on each page here is a byte-identical copy of
-the Zenodo file. The concept DOI always resolves to the latest version.
+which assigns its DOI. Each PDF is a byte-identical copy of the Zenodo file.
+The citation uses the DOI for the PDF's exact version. The concept DOI
+identifies the work across versions.
 
 The doctoral thesis these papers feed into is a different kind of document and has its own page: [Doctoral thesis]({{ '/research/thesis/' | relative_url }}).
 
@@ -30,7 +31,10 @@ The doctoral thesis these papers feed into is a different kind of document and h
     <div class="pub-actions" role="group" aria-label="Paper links">
       <a href="{{ paper.url | relative_url }}">Paper page</a>
       <a href="{{ paper.url | append: paper.pdf.file | relative_url }}">PDF</a>
-      <a href="https://doi.org/{{ paper.concept_doi }}">DOI</a>
+      <a href="https://doi.org/{{ paper.version_doi }}">DOI</a>
+      {% if paper.alphaxiv %}
+        <a href="{{ paper.alphaxiv | escape }}">alphaXiv</a>
+      {% endif %}
     </div>
   </article>
   {% endfor %}

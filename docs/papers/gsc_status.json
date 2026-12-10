@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T15:40:58Z",
+ "generated": "2026-12-10T00:19:50Z",
  "property": "https://l3ragio.github.io/",
  "property_access": {
   "accessible": true,
@@ -9,11 +9,11 @@
   "sitemap": {
    "http_status": 200,
    "content_type": "application/xml",
-   "bytes": 10743,
+   "bytes": 10901,
    "xml_ok": true,
    "root": "{http://www.sitemaps.org/schemas/sitemap/0.9}urlset",
-   "urls": 110,
-   "unique": 110,
+   "urls": 111,
+   "unique": 111,
    "foreign": [],
    "papers_missing": []
   },
@@ -127,6 +127,12 @@
     "pdf": 200,
     "pdf_type": "application/pdf",
     "noindex": false
+   },
+   "dynamic-profiles-observer-system-interactions": {
+    "html": 200,
+    "pdf": 200,
+    "pdf_type": "application/pdf",
+    "noindex": false
    }
   }
  },
@@ -134,7 +140,7 @@
   "path": "https://l3ragio.github.io/sitemap.xml",
   "api": {
    "path": "https://l3ragio.github.io/sitemap.xml",
-   "lastSubmitted": "2026-12-01T15:40:53.530Z",
+   "lastSubmitted": "2026-12-07T09:59:08.964Z",
    "isPending": true,
    "isSitemapsIndex": false,
    "errors": "0",
@@ -147,13 +153,16 @@
  },
  "inspections": {
   "intersection-algebra-ltl": {
-   "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
-   "indexingState": "INDEXING_STATE_UNSPECIFIED",
-   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
-   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
-   "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://l3ragio.github.io/&id=Y1DHGryUa-ojQwiVubykMQ&utm_medium=link&utm_source=api",
-   "state": "unknown_to_google"
+   "verdict": "PASS",
+   "coverageState": "Submitted and indexed",
+   "indexingState": "INDEXING_ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "robotsTxtState": "ALLOWED",
+   "lastCrawlTime": "2026-12-01T18:25:25Z",
+   "googleCanonical": "https://l3ragio.github.io/research/papers/intersection-algebra-ltl/",
+   "userCanonical": "https://l3ragio.github.io/research/papers/intersection-algebra-ltl/",
+   "crawledAs": "MOBILE",
+   "state": "indexed"
   },
   "touch-and-crossing": {
    "verdict": "NEUTRAL",
@@ -161,7 +170,6 @@
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
-   "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://l3ragio.github.io/&id=cS0k8EWZepW1fKQtGt2HPg&utm_medium=link&utm_source=api",
    "state": "unknown_to_google"
   },
   "observation-relative-monitorability": {
@@ -170,7 +178,6 @@
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
-   "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://l3ragio.github.io/&id=Mji80o6rLCJMJq0jgZLABQ&utm_medium=link&utm_source=api",
    "state": "unknown_to_google"
   },
   "observation-class-control": {
@@ -179,7 +186,6 @@
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
-   "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://l3ragio.github.io/&id=pvytJzrmfdeeB8fzfXsZuA&utm_medium=link&utm_source=api",
    "state": "unknown_to_google"
   },
   "meaning-opacity-function": {
@@ -188,7 +194,6 @@
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
-   "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://l3ragio.github.io/&id=ElUfgA11tX5zBoj1T55T9Q&utm_medium=link&utm_source=api",
    "state": "unknown_to_google"
   },
   "mck-region-transitions": {
@@ -197,11 +202,10 @@
    "indexingState": "INDEXING_ALLOWED",
    "pageFetchState": "SUCCESSFUL",
    "robotsTxtState": "ALLOWED",
-   "lastCrawlTime": "2026-11-26T10:37:42Z",
+   "lastCrawlTime": "2026-12-01T18:25:25Z",
    "googleCanonical": "https://l3ragio.github.io/research/papers/mck-region-transitions/",
    "userCanonical": "https://l3ragio.github.io/research/papers/mck-region-transitions/",
    "crawledAs": "MOBILE",
-   "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://l3ragio.github.io/&id=Xn8QEBMAIqmzpe95H5tj8A&utm_medium=link&utm_source=api",
    "state": "indexed"
   },
   "refinement-confirmation-liveness": {
@@ -210,7 +214,6 @@
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
-   "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://l3ragio.github.io/&id=Z62PjvX8B1PWGi8M15Y0SA&utm_medium=link&utm_source=api",
    "state": "unknown_to_google"
   },
   "transactional-games-temporal-signatures": {
@@ -219,17 +222,19 @@
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
-   "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://l3ragio.github.io/&id=Ch9THljAbuKqWcH5h4x9rw&utm_medium=link&utm_source=api",
    "state": "unknown_to_google"
   },
   "agent-self-attribution": {
-   "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
-   "indexingState": "INDEXING_STATE_UNSPECIFIED",
-   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
-   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
-   "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://l3ragio.github.io/&id=Rw6X0wHykO4yKTK-klLBIg&utm_medium=link&utm_source=api",
-   "state": "unknown_to_google"
+   "verdict": "PASS",
+   "coverageState": "Submitted and indexed",
+   "indexingState": "INDEXING_ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "robotsTxtState": "ALLOWED",
+   "lastCrawlTime": "2026-12-07T10:13:11Z",
+   "googleCanonical": "https://l3ragio.github.io/research/papers/agent-self-attribution/",
+   "userCanonical": "https://l3ragio.github.io/research/papers/agent-self-attribution/",
+   "crawledAs": "MOBILE",
+   "state": "indexed"
   },
   "typed-agent-action-framework": {
    "verdict": "NEUTRAL",
@@ -237,17 +242,19 @@
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
-   "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://l3ragio.github.io/&id=rOcRM8_tnY0L7gNY6a4Tag&utm_medium=link&utm_source=api",
    "state": "unknown_to_google"
   },
   "intentional-semantic-geometry": {
-   "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
-   "indexingState": "INDEXING_STATE_UNSPECIFIED",
-   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
-   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
-   "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://l3ragio.github.io/&id=qGzrpG0hgqjapG-x8oHBjg&utm_medium=link&utm_source=api",
-   "state": "unknown_to_google"
+   "verdict": "PASS",
+   "coverageState": "Submitted and indexed",
+   "indexingState": "INDEXING_ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "robotsTxtState": "ALLOWED",
+   "lastCrawlTime": "2026-12-01T18:33:08Z",
+   "googleCanonical": "https://l3ragio.github.io/research/papers/intentional-semantic-geometry/",
+   "userCanonical": "https://l3ragio.github.io/research/papers/intentional-semantic-geometry/",
+   "crawledAs": "MOBILE",
+   "state": "indexed"
   },
   "one-number-per-cell": {
    "verdict": "NEUTRAL",
@@ -255,35 +262,43 @@
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
-   "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://l3ragio.github.io/&id=7GIWaGQ7EEhd1gkjE66F5A&utm_medium=link&utm_source=api",
    "state": "unknown_to_google"
   },
   "autoimmune-rationalization": {
-   "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
-   "indexingState": "INDEXING_STATE_UNSPECIFIED",
-   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
-   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
-   "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://l3ragio.github.io/&id=o2OIie788zbUVN2ER8Waig&utm_medium=link&utm_source=api",
-   "state": "unknown_to_google"
+   "verdict": "PASS",
+   "coverageState": "Submitted and indexed",
+   "indexingState": "INDEXING_ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "robotsTxtState": "ALLOWED",
+   "lastCrawlTime": "2026-12-03T08:57:45Z",
+   "googleCanonical": "https://l3ragio.github.io/research/papers/autoimmune-rationalization/",
+   "userCanonical": "https://l3ragio.github.io/research/papers/autoimmune-rationalization/",
+   "crawledAs": "MOBILE",
+   "state": "indexed"
   },
   "closure-of-causal-antecedents": {
-   "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
-   "indexingState": "INDEXING_STATE_UNSPECIFIED",
-   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
-   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
-   "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://l3ragio.github.io/&id=OfXLlUYt3EnvjaNzWTJd2g&utm_medium=link&utm_source=api",
-   "state": "unknown_to_google"
+   "verdict": "PASS",
+   "coverageState": "Submitted and indexed",
+   "indexingState": "INDEXING_ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "robotsTxtState": "ALLOWED",
+   "lastCrawlTime": "2026-12-01T18:30:44Z",
+   "googleCanonical": "https://l3ragio.github.io/research/papers/closure-of-causal-antecedents/",
+   "userCanonical": "https://l3ragio.github.io/research/papers/closure-of-causal-antecedents/",
+   "crawledAs": "MOBILE",
+   "state": "indexed"
   },
   "neural-causal-law-synthesis": {
-   "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
-   "indexingState": "INDEXING_STATE_UNSPECIFIED",
-   "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
-   "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
-   "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://l3ragio.github.io/&id=EgmE1jz-yoQywwnn6_B8rw&utm_medium=link&utm_source=api",
-   "state": "unknown_to_google"
+   "verdict": "PASS",
+   "coverageState": "Submitted and indexed",
+   "indexingState": "INDEXING_ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "robotsTxtState": "ALLOWED",
+   "lastCrawlTime": "2026-12-01T17:52:57Z",
+   "googleCanonical": "https://l3ragio.github.io/research/papers/neural-causal-law-synthesis/",
+   "userCanonical": "https://l3ragio.github.io/research/papers/neural-causal-law-synthesis/",
+   "crawledAs": "MOBILE",
+   "state": "indexed"
   },
   "understanding-versus-complexity": {
    "verdict": "NEUTRAL",
@@ -293,16 +308,26 @@
    "robotsTxtState": "ALLOWED",
    "lastCrawlTime": "2026-12-01T15:02:41Z",
    "crawledAs": "MOBILE",
-   "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://l3ragio.github.io/&id=3Xap-bJfU9Ym-gSQwufOcg&utm_medium=link&utm_source=api",
    "state": "crawled_not_indexed"
   },
   "verification-policies-semantic-decoding": {
+   "verdict": "PASS",
+   "coverageState": "Submitted and indexed",
+   "indexingState": "INDEXING_ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "robotsTxtState": "ALLOWED",
+   "lastCrawlTime": "2026-12-01T17:56:52Z",
+   "googleCanonical": "https://l3ragio.github.io/research/papers/verification-policies-semantic-decoding/",
+   "userCanonical": "https://l3ragio.github.io/research/papers/verification-policies-semantic-decoding/",
+   "crawledAs": "MOBILE",
+   "state": "indexed"
+  },
+  "dynamic-profiles-observer-system-interactions": {
    "verdict": "NEUTRAL",
    "coverageState": "URL is unknown to Google",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
-   "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://l3ragio.github.io/&id=JApfCjEpiTcXrHhZDhiKsQ&utm_medium=link&utm_source=api",
    "state": "unknown_to_google"
   }
  },
@@ -322,7 +347,6 @@
     "https://medium.com/@dbragetti/about"
    ],
    "crawledAs": "MOBILE",
-   "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://l3ragio.github.io/&id=3CloSGZ9LiSq7T1nyzzcnA&utm_medium=link&utm_source=api",
    "state": "indexed"
   },
   "https://l3ragio.github.io/research/": {
@@ -331,7 +355,6 @@
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
-   "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://l3ragio.github.io/&id=wFuj_R9X_UeoZuoSgfWxxg&utm_medium=link&utm_source=api",
    "state": "unknown_to_google"
   },
   "https://l3ragio.github.io/research/papers/": {
@@ -344,7 +367,6 @@
    "googleCanonical": "https://l3ragio.github.io/research/papers/",
    "userCanonical": "https://l3ragio.github.io/research/papers/",
    "crawledAs": "MOBILE",
-   "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://l3ragio.github.io/&id=5RnC5PAiQcxr68FBijpRqA&utm_medium=link&utm_source=api",
    "state": "indexed"
   },
   "https://l3ragio.github.io/sitemap.xml": {
@@ -356,60 +378,453 @@
    "lastCrawlTime": "2026-11-26T10:36:32Z",
    "googleCanonical": "https://l3ragio.github.io/sitemap.xml",
    "crawledAs": "MOBILE",
-   "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://l3ragio.github.io/&id=aA20-iOs1mwrCLav3Rfpgw&utm_medium=link&utm_source=api",
    "state": "indexed"
   }
  },
  "performance": {
   "requested_interval": [
-   "2026-09-02",
-   "2026-12-01"
+   "2026-09-11",
+   "2026-12-10"
   ],
   "data_dates": [
    "2026-11-20",
-   "2026-12-01"
+   "2026-12-09"
   ],
   "site": {
-   "clicks": 0,
-   "impressions": 21,
-   "ctr": 0,
-   "position": 12.619047619047619
+   "clicks": 1,
+   "impressions": 75,
+   "ctr": 0.013333333333333334,
+   "position": 11.386666666666667
   },
   "paper_pages": {
    "https://l3ragio.github.io/research/papers/": {
     "clicks": 0,
+    "impressions": 11,
+    "ctr": 0,
+    "position": 20.545454545454547
+   },
+   "https://l3ragio.github.io/research/papers/autoimmune-rationalization/": {
+    "clicks": 0,
+    "impressions": 2,
+    "ctr": 0,
+    "position": 10.5
+   },
+   "https://l3ragio.github.io/research/papers/closure-of-causal-antecedents/": {
+    "clicks": 0,
     "impressions": 9,
     "ctr": 0,
-    "position": 23.333333333333332
+    "position": 11.666666666666666
+   },
+   "https://l3ragio.github.io/research/papers/intentional-semantic-geometry/": {
+    "clicks": 0,
+    "impressions": 2,
+    "ctr": 0,
+    "position": 10
+   },
+   "https://l3ragio.github.io/research/papers/intersection-algebra-ltl/": {
+    "clicks": 0,
+    "impressions": 9,
+    "ctr": 0,
+    "position": 25
    },
    "https://l3ragio.github.io/research/papers/mck-region-transitions/": {
     "clicks": 0,
-    "impressions": 4,
+    "impressions": 11,
     "ctr": 0,
-    "position": 5.25
+    "position": 6.181818181818182
+   },
+   "https://l3ragio.github.io/research/papers/neural-causal-law-synthesis/": {
+    "clicks": 0,
+    "impressions": 7,
+    "ctr": 0,
+    "position": 7.857142857142857
+   },
+   "https://l3ragio.github.io/research/papers/verification-policies-semantic-decoding/": {
+    "clicks": 0,
+    "impressions": 2,
+    "ctr": 0,
+    "position": 6
    }
   },
-  "paper_query_count": 2
+  "paper_query_count": 3
  },
  "changes_since_previous": {
-  "previous_generated": "2026-12-01T15:04:11Z",
+  "previous_generated": "2026-12-01T15:40:58Z",
   "changes": [
    {
     "what": "sitemap",
     "field": "lastSubmitted",
-    "before": "2026-12-01T15:03:59.254Z",
-    "after": "2026-12-01T15:40:53.530Z"
+    "before": "2026-12-01T15:40:53.530Z",
+    "after": "2026-12-07T09:59:08.964Z"
+   },
+   {
+    "what": "url",
+    "url": "https://l3ragio.github.io/research/papers/intersection-algebra-ltl/",
+    "field": "state",
+    "before": "unknown_to_google",
+    "after": "indexed"
+   },
+   {
+    "what": "url",
+    "url": "https://l3ragio.github.io/research/papers/intersection-algebra-ltl/",
+    "field": "coverageState",
+    "before": "URL is unknown to Google",
+    "after": "Submitted and indexed"
+   },
+   {
+    "what": "url",
+    "url": "https://l3ragio.github.io/research/papers/intersection-algebra-ltl/",
+    "field": "lastCrawlTime",
+    "before": null,
+    "after": "2026-12-01T18:25:25Z"
+   },
+   {
+    "what": "url",
+    "url": "https://l3ragio.github.io/research/papers/intersection-algebra-ltl/",
+    "field": "googleCanonical",
+    "before": null,
+    "after": "https://l3ragio.github.io/research/papers/intersection-algebra-ltl/"
+   },
+   {
+    "what": "url",
+    "url": "https://l3ragio.github.io/research/papers/intersection-algebra-ltl/",
+    "field": "pageFetchState",
+    "before": "PAGE_FETCH_STATE_UNSPECIFIED",
+    "after": "SUCCESSFUL"
+   },
+   {
+    "what": "url",
+    "url": "https://l3ragio.github.io/research/papers/intersection-algebra-ltl/",
+    "field": "robotsTxtState",
+    "before": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "after": "ALLOWED"
+   },
+   {
+    "what": "url",
+    "url": "https://l3ragio.github.io/research/papers/intersection-algebra-ltl/",
+    "field": "indexingState",
+    "before": "INDEXING_STATE_UNSPECIFIED",
+    "after": "INDEXING_ALLOWED"
+   },
+   {
+    "what": "url",
+    "url": "https://l3ragio.github.io/research/papers/mck-region-transitions/",
+    "field": "lastCrawlTime",
+    "before": "2026-11-26T10:37:42Z",
+    "after": "2026-12-01T18:25:25Z"
+   },
+   {
+    "what": "url",
+    "url": "https://l3ragio.github.io/research/papers/agent-self-attribution/",
+    "field": "state",
+    "before": "unknown_to_google",
+    "after": "indexed"
+   },
+   {
+    "what": "url",
+    "url": "https://l3ragio.github.io/research/papers/agent-self-attribution/",
+    "field": "coverageState",
+    "before": "URL is unknown to Google",
+    "after": "Submitted and indexed"
+   },
+   {
+    "what": "url",
+    "url": "https://l3ragio.github.io/research/papers/agent-self-attribution/",
+    "field": "lastCrawlTime",
+    "before": null,
+    "after": "2026-12-07T10:13:11Z"
+   },
+   {
+    "what": "url",
+    "url": "https://l3ragio.github.io/research/papers/agent-self-attribution/",
+    "field": "googleCanonical",
+    "before": null,
+    "after": "https://l3ragio.github.io/research/papers/agent-self-attribution/"
+   },
+   {
+    "what": "url",
+    "url": "https://l3ragio.github.io/research/papers/agent-self-attribution/",
+    "field": "pageFetchState",
+    "before": "PAGE_FETCH_STATE_UNSPECIFIED",
+    "after": "SUCCESSFUL"
+   },
+   {
+    "what": "url",
+    "url": "https://l3ragio.github.io/research/papers/agent-self-attribution/",
+    "field": "robotsTxtState",
+    "before": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "after": "ALLOWED"
+   },
+   {
+    "what": "url",
+    "url": "https://l3ragio.github.io/research/papers/agent-self-attribution/",
+    "field": "indexingState",
+    "before": "INDEXING_STATE_UNSPECIFIED",
+    "after": "INDEXING_ALLOWED"
+   },
+   {
+    "what": "url",
+    "url": "https://l3ragio.github.io/research/papers/intentional-semantic-geometry/",
+    "field": "state",
+    "before": "unknown_to_google",
+    "after": "indexed"
+   },
+   {
+    "what": "url",
+    "url": "https://l3ragio.github.io/research/papers/intentional-semantic-geometry/",
+    "field": "coverageState",
+    "before": "URL is unknown to Google",
+    "after": "Submitted and indexed"
+   },
+   {
+    "what": "url",
+    "url": "https://l3ragio.github.io/research/papers/intentional-semantic-geometry/",
+    "field": "lastCrawlTime",
+    "before": null,
+    "after": "2026-12-01T18:33:08Z"
+   },
+   {
+    "what": "url",
+    "url": "https://l3ragio.github.io/research/papers/intentional-semantic-geometry/",
+    "field": "googleCanonical",
+    "before": null,
+    "after": "https://l3ragio.github.io/research/papers/intentional-semantic-geometry/"
+   },
+   {
+    "what": "url",
+    "url": "https://l3ragio.github.io/research/papers/intentional-semantic-geometry/",
+    "field": "pageFetchState",
+    "before": "PAGE_FETCH_STATE_UNSPECIFIED",
+    "after": "SUCCESSFUL"
+   },
+   {
+    "what": "url",
+    "url": "https://l3ragio.github.io/research/papers/intentional-semantic-geometry/",
+    "field": "robotsTxtState",
+    "before": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "after": "ALLOWED"
+   },
+   {
+    "what": "url",
+    "url": "https://l3ragio.github.io/research/papers/intentional-semantic-geometry/",
+    "field": "indexingState",
+    "before": "INDEXING_STATE_UNSPECIFIED",
+    "after": "INDEXING_ALLOWED"
+   },
+   {
+    "what": "url",
+    "url": "https://l3ragio.github.io/research/papers/autoimmune-rationalization/",
+    "field": "state",
+    "before": "unknown_to_google",
+    "after": "indexed"
+   },
+   {
+    "what": "url",
+    "url": "https://l3ragio.github.io/research/papers/autoimmune-rationalization/",
+    "field": "coverageState",
+    "before": "URL is unknown to Google",
+    "after": "Submitted and indexed"
+   },
+   {
+    "what": "url",
+    "url": "https://l3ragio.github.io/research/papers/autoimmune-rationalization/",
+    "field": "lastCrawlTime",
+    "before": null,
+    "after": "2026-12-03T08:57:45Z"
+   },
+   {
+    "what": "url",
+    "url": "https://l3ragio.github.io/research/papers/autoimmune-rationalization/",
+    "field": "googleCanonical",
+    "before": null,
+    "after": "https://l3ragio.github.io/research/papers/autoimmune-rationalization/"
+   },
+   {
+    "what": "url",
+    "url": "https://l3ragio.github.io/research/papers/autoimmune-rationalization/",
+    "field": "pageFetchState",
+    "before": "PAGE_FETCH_STATE_UNSPECIFIED",
+    "after": "SUCCESSFUL"
+   },
+   {
+    "what": "url",
+    "url": "https://l3ragio.github.io/research/papers/autoimmune-rationalization/",
+    "field": "robotsTxtState",
+    "before": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "after": "ALLOWED"
+   },
+   {
+    "what": "url",
+    "url": "https://l3ragio.github.io/research/papers/autoimmune-rationalization/",
+    "field": "indexingState",
+    "before": "INDEXING_STATE_UNSPECIFIED",
+    "after": "INDEXING_ALLOWED"
+   },
+   {
+    "what": "url",
+    "url": "https://l3ragio.github.io/research/papers/closure-of-causal-antecedents/",
+    "field": "state",
+    "before": "unknown_to_google",
+    "after": "indexed"
+   },
+   {
+    "what": "url",
+    "url": "https://l3ragio.github.io/research/papers/closure-of-causal-antecedents/",
+    "field": "coverageState",
+    "before": "URL is unknown to Google",
+    "after": "Submitted and indexed"
+   },
+   {
+    "what": "url",
+    "url": "https://l3ragio.github.io/research/papers/closure-of-causal-antecedents/",
+    "field": "lastCrawlTime",
+    "before": null,
+    "after": "2026-12-01T18:30:44Z"
+   },
+   {
+    "what": "url",
+    "url": "https://l3ragio.github.io/research/papers/closure-of-causal-antecedents/",
+    "field": "googleCanonical",
+    "before": null,
+    "after": "https://l3ragio.github.io/research/papers/closure-of-causal-antecedents/"
+   },
+   {
+    "what": "url",
+    "url": "https://l3ragio.github.io/research/papers/closure-of-causal-antecedents/",
+    "field": "pageFetchState",
+    "before": "PAGE_FETCH_STATE_UNSPECIFIED",
+    "after": "SUCCESSFUL"
+   },
+   {
+    "what": "url",
+    "url": "https://l3ragio.github.io/research/papers/closure-of-causal-antecedents/",
+    "field": "robotsTxtState",
+    "before": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "after": "ALLOWED"
+   },
+   {
+    "what": "url",
+    "url": "https://l3ragio.github.io/research/papers/closure-of-causal-antecedents/",
+    "field": "indexingState",
+    "before": "INDEXING_STATE_UNSPECIFIED",
+    "after": "INDEXING_ALLOWED"
+   },
+   {
+    "what": "url",
+    "url": "https://l3ragio.github.io/research/papers/neural-causal-law-synthesis/",
+    "field": "state",
+    "before": "unknown_to_google",
+    "after": "indexed"
+   },
+   {
+    "what": "url",
+    "url": "https://l3ragio.github.io/research/papers/neural-causal-law-synthesis/",
+    "field": "coverageState",
+    "before": "URL is unknown to Google",
+    "after": "Submitted and indexed"
+   },
+   {
+    "what": "url",
+    "url": "https://l3ragio.github.io/research/papers/neural-causal-law-synthesis/",
+    "field": "lastCrawlTime",
+    "before": null,
+    "after": "2026-12-01T17:52:57Z"
+   },
+   {
+    "what": "url",
+    "url": "https://l3ragio.github.io/research/papers/neural-causal-law-synthesis/",
+    "field": "googleCanonical",
+    "before": null,
+    "after": "https://l3ragio.github.io/research/papers/neural-causal-law-synthesis/"
+   },
+   {
+    "what": "url",
+    "url": "https://l3ragio.github.io/research/papers/neural-causal-law-synthesis/",
+    "field": "pageFetchState",
+    "before": "PAGE_FETCH_STATE_UNSPECIFIED",
+    "after": "SUCCESSFUL"
+   },
+   {
+    "what": "url",
+    "url": "https://l3ragio.github.io/research/papers/neural-causal-law-synthesis/",
+    "field": "robotsTxtState",
+    "before": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "after": "ALLOWED"
+   },
+   {
+    "what": "url",
+    "url": "https://l3ragio.github.io/research/papers/neural-causal-law-synthesis/",
+    "field": "indexingState",
+    "before": "INDEXING_STATE_UNSPECIFIED",
+    "after": "INDEXING_ALLOWED"
    },
    {
     "what": "url",
     "url": "https://l3ragio.github.io/research/papers/verification-policies-semantic-decoding/",
+    "field": "state",
+    "before": "unknown_to_google",
+    "after": "indexed"
+   },
+   {
+    "what": "url",
+    "url": "https://l3ragio.github.io/research/papers/verification-policies-semantic-decoding/",
+    "field": "coverageState",
+    "before": "URL is unknown to Google",
+    "after": "Submitted and indexed"
+   },
+   {
+    "what": "url",
+    "url": "https://l3ragio.github.io/research/papers/verification-policies-semantic-decoding/",
+    "field": "lastCrawlTime",
+    "before": null,
+    "after": "2026-12-01T17:56:52Z"
+   },
+   {
+    "what": "url",
+    "url": "https://l3ragio.github.io/research/papers/verification-policies-semantic-decoding/",
+    "field": "googleCanonical",
+    "before": null,
+    "after": "https://l3ragio.github.io/research/papers/verification-policies-semantic-decoding/"
+   },
+   {
+    "what": "url",
+    "url": "https://l3ragio.github.io/research/papers/verification-policies-semantic-decoding/",
+    "field": "pageFetchState",
+    "before": "PAGE_FETCH_STATE_UNSPECIFIED",
+    "after": "SUCCESSFUL"
+   },
+   {
+    "what": "url",
+    "url": "https://l3ragio.github.io/research/papers/verification-policies-semantic-decoding/",
+    "field": "robotsTxtState",
+    "before": "ROBOTS_TXT_STATE_UNSPECIFIED",
+    "after": "ALLOWED"
+   },
+   {
+    "what": "url",
+    "url": "https://l3ragio.github.io/research/papers/verification-policies-semantic-decoding/",
+    "field": "indexingState",
+    "before": "INDEXING_STATE_UNSPECIFIED",
+    "after": "INDEXING_ALLOWED"
+   },
+   {
+    "what": "url",
+    "url": "https://l3ragio.github.io/research/papers/dynamic-profiles-observer-system-interactions/",
     "field": "state",
     "before": "not inspected",
     "after": "unknown_to_google"
    }
   ],
   "progress": {
-   "advanced": [],
+   "advanced": [
+    "https://l3ragio.github.io/research/papers/intersection-algebra-ltl/",
+    "https://l3ragio.github.io/research/papers/agent-self-attribution/",
+    "https://l3ragio.github.io/research/papers/intentional-semantic-geometry/",
+    "https://l3ragio.github.io/research/papers/autoimmune-rationalization/",
+    "https://l3ragio.github.io/research/papers/closure-of-causal-antecedents/",
+    "https://l3ragio.github.io/research/papers/neural-causal-law-synthesis/",
+    "https://l3ragio.github.io/research/papers/verification-policies-semantic-decoding/"
+   ],
    "regressed": []
   }
  }

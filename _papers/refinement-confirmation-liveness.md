@@ -45,8 +45,8 @@ versions:
   access: open
   title: null
 bibtex_key: bragetti2026refinementliveness
-bibtex: "@misc{bragetti2026refinementliveness,\n  title = {Refinement-Based Confirmation of Liveness Properties from Monitor Verdict Traces: A Hensel-Newton Approach},\n  author = {Bragetti, Davide},\n  year = {2026},\n  month = aug,\n  doi = {10.5281/zenodo.22028018},\n  publisher = {Zenodo},\n  note = {Preprint}\n}\n"
+bibtex: "@misc{bragetti2026refinementliveness,\n  title = {Refinement-Based Confirmation of Liveness Properties from Monitor Verdict Traces: A Hensel-Newton Approach},\n  author = {Bragetti, Davide},\n  year = {2026},\n  month = aug,\n  doi = {10.5281/zenodo.22028019},\n  publisher = {Zenodo},\n  note = {Preprint}\n}\n"
 research_line: Temporal Evaluation
 project: /research/ltl-evaluation/
-last_modified_at: '2026-11-09T11:14:38+00:00'
+last_modified_at: '2026-12-10T00:27:11+00:00'
 ---

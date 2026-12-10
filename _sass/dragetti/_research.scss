@@ -230,24 +230,20 @@ article > .content:has(.research-page) {
       );
     }
 
-    &:focus-visible {
-      outline: none;
-    }
-
     &:hover .research-line-card,
-    &:focus-visible .research-line-card {
+    &:focus-within .research-line-card {
       border-color: color-mix(in srgb, var(--accent) 48%, var(--border-subtle));
       box-shadow: var(--shadow-sm), 0 0 0 1px color-mix(in srgb, var(--accent) 10%, transparent);
       transform: translateY(-2px);
     }
 
     &:hover .research-open-mark,
-    &:focus-visible .research-open-mark {
+    &:focus-within .research-open-mark {
       color: var(--accent);
       transform: translate(2px, -2px);
     }
 
-    &:focus-visible .research-line-card {
+    &:focus-within .research-line-card {
       outline: 2px solid var(--accent);
       outline-offset: 3px;
     }
@@ -376,11 +372,18 @@ article > .content:has(.research-page) {
     line-height: 1.55;
     color: var(--text-muted);
 
-    strong {
+    .research-project-link {
       color: var(--accent);
+      font-weight: 600;
       letter-spacing: 0.06em;
       text-transform: uppercase;
       white-space: nowrap;
+
+      &::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+      }
     }
   }
 
@@ -474,8 +477,8 @@ article > .content:has(.research-page) {
   .timeline-evidence a {
     display: inline-flex;
     align-items: center;
-    min-height: 2rem;
-    padding: 0.15rem 0.7rem;
+    min-height: 2.5rem;
+    padding: 0.25rem 0.7rem;
     border: 1px solid var(--border-subtle);
     border-radius: 999px;
     font-family: var(--font-mono);
@@ -751,7 +754,7 @@ article > .content:has(.research-page) {
       align-self: center;
       width: fit-content;
       padding-left: var(--space-2);
-      color: var(--text-subtle);
+      color: var(--text-muted);
     }
   }
 
@@ -939,8 +942,13 @@ article > .content:has(.research-page) {
   }
 
   .paper-versions {
-    min-width: 32rem;
+    width: 100%;
     font-size: var(--text-sm);
+    overflow-wrap: anywhere;
+
+    :is(th, td) {
+      white-space: normal;
+    }
 
     tr.is-current td {
       background: var(--accent-soft);

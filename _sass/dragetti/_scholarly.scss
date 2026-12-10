@@ -1,0 +1,47 @@
+.scholarly-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1);
+  margin: 0 0 var(--space-3);
+
+  .scholarly-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    box-sizing: border-box;
+    min-height: 2.75rem;
+    padding: 0.25rem 0.55rem;
+    border: 1px solid var(--border-strong);
+    border-radius: var(--radius-sm);
+    background: var(--bg-secondary);
+    color: var(--text-primary);
+    font-family: var(--font-sans);
+    font-size: var(--text-sm);
+    text-decoration: none;
+
+    &:hover,
+    &:focus-visible {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+  }
+
+  .scholarly-icon {
+    width: 1.15rem;
+    height: 1.15rem;
+    flex: none;
+    background: currentColor;
+    mask: var(--scholarly-icon) center / contain no-repeat;
+  }
+}
+
+#tail-wrapper > footer {
+  .scholarly-links {
+    justify-content: center;
+    margin-bottom: var(--space-2);
+  }
+
+  .scholarly-link {
+    background: transparent;
+  }
+}

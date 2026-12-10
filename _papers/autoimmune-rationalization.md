@@ -68,6 +68,6 @@ versions:
   access: open
   title: null
 bibtex_key: bragetti2026autoimmune
-bibtex: "@misc{bragetti2026autoimmune,\n  title = {Autoimmune Rationalization: A Protective-Systems Analogy and a Formal Mechanism for Self-Defeating Epistemic Protection},\n  author = {Bragetti, Davide},\n  year = {2026},\n  month = nov,\n  doi = {10.5281/zenodo.24039575},\n  publisher = {Zenodo},\n  note = {Preprint}\n}\n"
-last_modified_at: '2026-11-09T11:14:46+00:00'
+bibtex: "@misc{bragetti2026autoimmune,\n  title = {Autoimmune Rationalization: A Protective-Systems Analogy and a Formal Mechanism for Self-Defeating Epistemic Protection},\n  author = {Bragetti, Davide},\n  year = {2026},\n  month = nov,\n  doi = {10.5281/zenodo.24054353},\n  publisher = {Zenodo},\n  note = {Preprint}\n}\n"
+last_modified_at: '2026-12-10T00:27:14+00:00'
 ---

@@ -132,14 +132,16 @@ Language versions: hreflang alternates and the EN | IT toggle.
      (tags, dates, code), Cormorant Garamond italic (verse epigraphs). Loaded async via preload-then-swap. -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Spectral:wght@400;500;600&family=Cormorant+Garamond:ital,wght@1,400;1,500&display=swap" onload="this.onload=null;this.rel='stylesheet'">
-<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Spectral:wght@400;500;600&family=Cormorant+Garamond:ital,wght@1,400;1,500&display=swap"></noscript>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Spectral:wght@400;500;600&family=Cormorant+Garamond:ital,wght@1,400;1,500&display=optional" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Spectral:wght@400;500;600&family=Cormorant+Garamond:ital,wght@1,400;1,500&display=optional"></noscript>
 
-<script defer src="{{ '/assets/js/data/orbs-bg.js' | relative_url }}"></script>
 <script defer src="{{ '/assets/js/data/dedup-post-dates.js' | relative_url }}"></script>
 <script defer src="{{ '/assets/js/data/notification-update.js' | relative_url }}"></script>
+{% if page.layout == 'home' %}
+<noscript><style>#category-filter, #sort-toggle { display: none; }</style></noscript>
 <script defer src="{{ '/assets/js/data/category-filter.js' | relative_url }}"></script>
 <script defer src="{{ '/assets/js/data/sort-toggle.js' | relative_url }}"></script>
+{% endif %}
 <script defer src="{{ '/assets/js/data/inline-toc.js' | relative_url }}"></script>
 <script defer src="{{ '/assets/js/data/toc-collapse.js' | relative_url }}"></script>
 <script defer src="{{ '/assets/js/data/gallery-lightbox.js' | relative_url }}"></script>

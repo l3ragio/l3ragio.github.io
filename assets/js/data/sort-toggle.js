@@ -68,16 +68,19 @@
         writeMode(mode);
         syncCapsulesUI(mode);
         applyMode(mode);
+        document.getElementById('sort-toggle').dispatchEvent(new Event('post-sort-change'));
       });
     });
   }
 
   function run() {
-    if (!document.getElementById('sort-toggle')) return;
+    var control = document.getElementById('sort-toggle');
+    if (!control) return;
     var mode = readMode();
     syncCapsulesUI(mode);
     applyMode(mode);
     bindCapsules();
+    control.dispatchEvent(new Event('post-sort-change'));
   }
 
   if (document.readyState === 'loading') {

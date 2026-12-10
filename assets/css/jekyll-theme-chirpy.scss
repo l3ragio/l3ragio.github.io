@@ -20,6 +20,7 @@
 @import 'dragetti/tabs';
 @import 'dragetti/stories';
 @import 'dragetti/research';
+@import 'dragetti/scholarly';
 @import 'dragetti/filter';
 @import 'dragetti/about';
 @import 'dragetti/flourishes';
@@ -29,20 +30,6 @@
 @import 'dragetti/share';
 @import 'dragetti/notification';
 @import 'dragetti/motion';
-
-:root {
-  --orb-rgb: 0, 255, 198;
-}
-
-#orbs-bg {
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 100vw;
-  height: 100vh;
-  z-index: -1;
-  pointer-events: none;
-}
 
 /* Sidebar: more breathing room between the avatar and the site title.
    Default Chirpy stacks them too tightly when the avatar is 112px. */

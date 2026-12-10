@@ -38,7 +38,7 @@
   featured: true
   research_line: "MCK Properties"
   status: "Preprint"
-  venue: "Zenodo preprint, version 3"
+  venue: "Zenodo preprint"
   description: "Develops the MCK self-attribution layer with a two-layer state separating structural carriers from semantic content, then studies continuity, viability, and owned branching as property signatures."
 
 - id: mck-transitions

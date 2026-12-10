@@ -11,8 +11,9 @@ permalink: /visual-stories/
   {% for s in stories %}
     <article class="vs-card">
       <a class="vs-link" href="{{ s.url | relative_url }}">
+        {% assign story_hero = s.hero | default: s.panels[0].img %}
         <div class="vs-thumb"
-             style="--vs-thumb:url('{{ (s.hero | default: s.panels[0].img) | relative_url }}')"></div>
+             style="--vs-thumb:url('{{ story_hero | relative_url }}')"></div>
         <div class="vs-meta">
           <h3>{{ s.title }}</h3>
           {% if s.subtitle %}<p>{{ s.subtitle }}</p>{% endif %}

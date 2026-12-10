@@ -1,0 +1,224 @@
+﻿import assert from 'node:assert/strict';
+import { mkdir } from 'node:fs/promises';
+import { join } from 'node:path';
+import { chromium } from 'playwright';
+
+const [site, screenshots] = process.argv.slice(2);
+if (!site) {
+  console.error('Usage: node scripts/browser_smoke.mjs SITE_URL [SCREENSHOT_DIR]');
+  process.exit(2);
+}
+
+const widths = [320, 360, 375, 390, 430, 768, 1024, 1440];
+const screenshotWidths = [390, 768, 1440];
+const paths = {
+  home: '/',
+  research: '/research/',
+  catalogue: '/research/papers/',
+  paper: '/research/papers/verification-policies-semantic-decoding/',
+  thesis: '/research/thesis/',
+  about: '/about/',
+  categories: '/categories/',
+  archives: '/archives/',
+  post: '/posts/two-facts-beyond-the-verdict/',
+  legacy: '/posts/a7953a82fd2b/',
+  story: '/posts/the-gazelle-and-the-lion/',
+  tags: '/tags/',
+};
+const platforms = new Map([
+  ['Zenodo', 'https://zenodo.org/search?q=metadata.creators.person_or_org.name%3A%22Bragetti%2C%20Davide%22&l=list&p=1&s=30&sort=newest'],
+  ['alphaXiv', 'https://www.alphaxiv.org/@davide-bragetti'],
+  ['Google Scholar', 'https://scholar.google.com/citations?user=Fs4CwvwAAAAJ'],
+]);
+
+const browser = await chromium.launch({ executablePath: process.env.CHROME_PATH });
+const failures = [];
+let passed = 0;
+
+async function check(label, run) {
+  try {
+    await run();
+    passed++;
+  } catch (error) {
+    failures.push(label);
+    console.error(`${label}: ${error.message}`);
+  }
+}
+
+async function open(page, path) {
+  const response = await page.goto(new URL(path, site).href, { waitUntil: 'load' });
+  assert.equal(response?.status(), 200, path);
+  await page.locator('main').waitFor();
+}
+
+async function snapshot(locator, name) {
+  if (screenshots) await locator.screenshot({ path: join(screenshots, name), animations: 'disabled' });
+}
+
+async function testSearch(page, mobile) {
+  if (mobile) await page.locator('#search-trigger').tap();
+  const input = page.locator('#search-input');
+  await input.waitFor();
+  await input.pressSequentially('Kerberos');
+  await page.locator('#search-results a[href="/posts/a7953a82fd2b/"]').waitFor();
+  assert.equal(await page.locator('#post-list').isVisible(), false);
+  if (mobile) {
+    await page.locator('#search-cancel').tap();
+    await page.locator('#post-list').waitFor();
+    assert.equal(await input.isVisible(), false);
+  } else {
+    await input.fill('');
+    await page.locator('#post-list').waitFor();
+  }
+}
+
+try {
+  if (screenshots) await mkdir(screenshots, { recursive: true });
+
+  for (const width of widths) {
+    const mobile = width <= 768;
+    const context = await browser.newContext({
+      viewport: { width, height: width <= 430 ? 844 : 960 },
+      hasTouch: mobile,
+      isMobile: mobile,
+      deviceScaleFactor: 1,
+      reducedMotion: 'reduce',
+    });
+    try {
+      await Promise.all(Object.entries(paths).map(([name, path]) => check(`${path} at ${width}px`, async () => {
+        const page = await context.newPage();
+        const errors = [];
+        page.on('pageerror', error => errors.push(error.message));
+        try {
+          await open(page, path);
+          await page.evaluate(() => document.fonts.ready);
+          const size = await page.evaluate(() => ({
+            viewport: document.documentElement.clientWidth,
+            scroll: document.documentElement.scrollWidth,
+          }));
+          assert.equal(size.viewport, width);
+          assert.ok(size.scroll <= width + 1, `document scroll width is ${size.scroll}px`);
+          assert.deepEqual(errors, []);
+          if (screenshots && screenshotWidths.includes(width)) {
+            await snapshot(page, `${name}-${width}.png`);
+          }
+        } finally {
+          await page.close();
+        }
+      })));
+    } finally {
+      await context.close();
+    }
+  }
+
+  const mobile = await browser.newContext({
+    viewport: { width: 390, height: 844 },
+    hasTouch: true,
+    isMobile: true,
+    reducedMotion: 'reduce',
+  });
+  const page = await mobile.newPage();
+  await check('mobile drawer, category selection, and browser history', async () => {
+    await open(page, paths.home);
+    const menu = page.locator('#sidebar');
+    const trigger = page.locator('#sidebar-trigger');
+    assert.equal(await menu.isVisible(), false, 'closed drawer is hidden');
+    await trigger.tap();
+    await menu.waitFor();
+    const categories = menu.locator('a[href="/categories/"]');
+    await categories.waitFor();
+    await snapshot(page, 'mobile-navigation.png');
+    await categories.tap();
+    await page.waitForURL('**/categories/');
+    const formalMethods = page.locator('main a[href="/categories/formal-methods/"]').first();
+    await formalMethods.tap();
+    await page.waitForURL('**/categories/formal-methods/');
+    await page.goBack();
+    assert.equal(new URL(page.url()).pathname, paths.categories);
+    await page.goForward();
+    assert.equal(new URL(page.url()).pathname, '/categories/formal-methods/');
+  });
+
+  await check('home filter, keyboard focus, saved selection, and reset', async () => {
+    await open(page, paths.home);
+    const filter = page.locator('#category-filter button[data-category="formal-methods"]');
+    const cards = page.locator('#post-list .card-wrapper:visible');
+    const before = await cards.count();
+    assert.ok(before > 0);
+    await filter.focus();
+    await page.keyboard.press('Space');
+    assert.equal(await filter.getAttribute('aria-pressed'), 'false');
+    assert.ok(await cards.count() < before);
+    assert.ok(await filter.evaluate(button => button.matches(':focus-visible')));
+    await page.reload({ waitUntil: 'load' });
+    assert.equal(await filter.getAttribute('aria-pressed'), 'false');
+    await page.locator('#filter-reset').tap();
+    assert.equal(await cards.count(), before);
+  });
+
+  await check('touch search, visible results, and cancel', async () => {
+    await open(page, paths.home);
+    await testSearch(page, true);
+  });
+  await mobile.close();
+
+  const desktop = await browser.newContext({ viewport: { width: 1440, height: 960 } });
+  const desktopPage = await desktop.newPage();
+  await check('desktop search and clear', async () => {
+    await open(desktopPage, paths.home);
+    await testSearch(desktopPage, false);
+  });
+
+  await check('catalogue navigation, article PDF, DOI, and scholarly profile links', async () => {
+    await open(desktopPage, paths.research);
+    const catalogueLink = desktopPage.locator('main a[href="/research/papers/"]:visible').first();
+    await catalogueLink.click();
+    await desktopPage.waitForURL('**/research/papers/');
+    const paperLink = desktopPage.locator(`main a[href="${paths.paper}"]:visible`).first();
+    await paperLink.click();
+    await desktopPage.waitForURL(`**${paths.paper}`);
+    const main = desktopPage.locator('main');
+    const pdf = main.getByRole('link', { name: 'PDF (full text)' });
+    const pdfUrl = new URL(await pdf.getAttribute('href'), site);
+    assert.equal(pdfUrl.pathname, paths.paper + 'paper.pdf');
+    const pdfResponse = await desktop.request.get(pdfUrl.href);
+    assert.equal(pdfResponse.status(), 200);
+    assert.match(pdfResponse.headers()['content-type'], /^application\/pdf\b/);
+    const body = await pdfResponse.body();
+    assert.equal(body.subarray(0, 5).toString(), '%PDF-');
+    const doi = await main.locator('a[href^="https://doi.org/"]').first().getAttribute('href');
+    assert.match(doi, /^https:\/\/doi\.org\/10\.5281\/zenodo\.\d+$/);
+    const footer = desktopPage.locator('footer').getByRole('navigation', { name: 'Scholarly profiles' });
+    for (const [label, href] of platforms) {
+      const link = footer.getByRole('link', { name: label, exact: true });
+      await link.waitFor();
+      assert.equal(await link.getAttribute('href'), href);
+      assert.ok(await link.evaluate(el => el.getBoundingClientRect().height >= 24));
+    }
+    await snapshot(footer, 'footer-scholarly-profiles.png');
+  });
+  await desktop.close();
+
+  const noScript = await browser.newContext({
+    javaScriptEnabled: false,
+    viewport: { width: 390, height: 844 },
+  });
+  const crawl = await noScript.newPage();
+  await check('home, paper and PDF access with JavaScript disabled', async () => {
+    await open(crawl, paths.home);
+    assert.equal(await crawl.locator('#category-filter').isVisible(), false);
+    await crawl.locator('#post-list .card-wrapper a').first().waitFor();
+    await open(crawl, paths.catalogue);
+    await crawl.locator(`main a[href="${paths.paper}"]`).first().click();
+    await crawl.waitForURL(`**${paths.paper}`);
+    await crawl.getByRole('heading', { name: 'Abstract', exact: true }).waitFor();
+    assert.ok((await crawl.locator('.paper-abstract').innerText()).trim().length > 100);
+    await crawl.getByRole('link', { name: 'PDF (full text)' }).waitFor();
+  });
+  await noScript.close();
+} finally {
+  await browser.close();
+}
+
+console.log(`Browser smoke checks: ${passed} passed, ${failures.length} failed.`);
+process.exitCode = Number(failures.length > 0);

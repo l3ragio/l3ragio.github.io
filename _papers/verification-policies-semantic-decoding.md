@@ -50,9 +50,9 @@ versions:
   access: open
   title: null
 bibtex_key: bragetti2026verification
-bibtex: "@misc{bragetti2026verification,\n  title = {Verification Policies under Semantic Decoding in MCK},\n  author = {Bragetti, Davide and Micali, Silvio and Cremers, Cas},\n  year = {2026},\n  month = nov,\n  doi = {10.5281/zenodo.24470586},\n  publisher = {Zenodo},\n  note = {Preprint}\n}\n"
+bibtex: "@misc{bragetti2026verification,\n  title = {Verification Policies under Semantic Decoding in MCK},\n  author = {Bragetti, Davide and Micali, Silvio and Cremers, Cas},\n  year = {2026},\n  month = nov,\n  doi = {10.5281/zenodo.24470587},\n  publisher = {Zenodo},\n  note = {Preprint}\n}\n"
 research_line: MCK Properties
 project: /research/mck-properties/
 alphaxiv: https://www.alphaxiv.org/abs/2611.verification-policies-semantic-decoding-mck
-last_modified_at: '2026-12-01T15:29:29+00:00'
+last_modified_at: '2026-12-10T00:27:15+00:00'
 ---

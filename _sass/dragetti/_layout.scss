@@ -4,25 +4,31 @@
 // The principle is one: every margin and padding pulls from --space-*.
 // No hardcoded rem values that bypass the scale.
 
-// ── Page canvas: html paints, body transparent ───────────────────────
-// Move the page background from body to html so the orbs canvas
-// (z-index:-1 inside body, position:fixed) can render in front of
-// the page color and become visible page-wide. body transparent so
-// the canvas is not painted over before reaching elements above.
+// A fixed CSS texture keeps the site's rings visible without a canvas loop.
 html {
   background: var(--bg-primary);
-  // Belt against horizontal overflow from any source (orbs canvas,
-  // long code lines, runaway columns). Use overflow-x:clip instead
-  // of hidden: with `hidden`, browsers silently promote overflow-y
-  // from `visible` to `auto` and that creates a redundant interior
-  // scrollbar alongside the normal page scrollbar. `clip` is the
-  // modern equivalent that does not trigger that promotion.
   overflow-x: clip;
 }
 
 body {
   background: transparent !important;
   overflow-x: clip;
+
+  &::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    --ring: color-mix(in srgb, var(--accent) 25%, transparent);
+    background:
+      radial-gradient(circle at 8% 22%, transparent 30px, var(--ring) 31px, transparent 32px),
+      radial-gradient(circle at 20% 65%, transparent 55px, var(--ring) 56px, transparent 57px),
+      radial-gradient(circle at 41% 14%, transparent 20px, var(--ring) 21px, transparent 22px),
+      radial-gradient(circle at 62% 79%, transparent 37px, var(--ring) 38px, transparent 39px),
+      radial-gradient(circle at 79% 33%, transparent 44px, var(--ring) 45px, transparent 46px),
+      radial-gradient(circle at 94% 67%, transparent 27px, var(--ring) 28px, transparent 29px);
+  }
 }
 
 // min-width: 0 + flex-shrink: 1 + max-width: 100% on flex children

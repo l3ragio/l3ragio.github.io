@@ -29,20 +29,20 @@
         {% if paper %}
           <a href="{{ paper.url | relative_url }}">Paper page</a>
           <details class="pub-disclosure">
-            <summary>ABS</summary>
+            <summary>Abstract</summary>
             <div class="pub-disclosure-body">
               {{ paper.abstract_html }}
             </div>
           </details>
           <details class="pub-disclosure pub-citation">
-            <summary>CITE</summary>
+            <summary>Cite</summary>
             <pre><code>{{ paper.bibtex | escape }}</code></pre>
           </details>
           <a href="{{ paper.url | append: paper.pdf.file | relative_url }}">PDF</a>
         {% else %}
           {% if pub.abstract %}
             <details class="pub-disclosure">
-              <summary>ABS</summary>
+              <summary>Abstract</summary>
               <div class="pub-disclosure-body">
                 {{ pub.abstract | markdownify }}
               </div>
@@ -50,7 +50,7 @@
           {% endif %}
           {% if pub.bibtex %}
             <details class="pub-disclosure pub-citation">
-              <summary>CITE</summary>
+              <summary>Cite</summary>
               <pre><code>{{ pub.bibtex | escape }}</code></pre>
             </details>
           {% endif %}
@@ -65,7 +65,10 @@
           <a href="{{ pub.project }}">PROJECT</a>
         {% endif %}
         {% if paper %}
-          <a href="https://doi.org/{{ paper.concept_doi }}">DOI</a>
+          <a href="https://doi.org/{{ paper.version_doi }}">DOI</a>
+          {% if paper.alphaxiv %}
+            <a href="{{ paper.alphaxiv | escape }}">alphaXiv</a>
+          {% endif %}
         {% elsif pub.doi %}
           <a href="https://doi.org/{{ pub.doi }}">DOI</a>
         {% endif %}

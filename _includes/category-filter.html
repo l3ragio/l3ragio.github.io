@@ -1,6 +1,5 @@
 {%- comment -%}
-  Category filter capsules. Sticky on the right side at lg+, collapses
-  to a horizontal scroller above the post-list at narrow widths.
+  Wrapping category filters above the post feed.
   Default state: every category active. Toggling a capsule hides
   posts whose categories are entirely outside the active set. State
   persists in localStorage via assets/js/data/category-filter.js.
@@ -25,7 +24,7 @@
   {%- endfor -%}
 {%- endfor -%}
 
-<aside id="category-filter" aria-label="Filter posts by category">
+<div id="category-filter" role="group" aria-label="Filter posts by category">
   <div class="filter-heading">Filter</div>
   <div class="filter-capsules">
     {%- for entry in cat_pairs -%}
@@ -39,6 +38,8 @@
         aria-pressed="true"
       >{{ label }}</button>
     {%- endfor -%}
+    <button type="button" id="filter-reset" class="filter-reset" aria-label="Show all categories">All</button>
   </div>
-  <button type="button" id="filter-reset" class="filter-reset" aria-label="Reset filter to all categories">All</button>
-</aside>
+</div>
+<p id="filter-status" role="status" class="visually-hidden"></p>
+<p id="filter-empty" class="filter-empty" hidden>No posts match these categories. Select All to reset the filter.</p>

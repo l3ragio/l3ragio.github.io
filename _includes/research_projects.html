@@ -4,10 +4,8 @@
     <span>Foundation &rarr; application</span>
   </div>
   {% for project in site.data.research_projects %}
-    <a class="research-line{% if project.id == 'chronospec' or project.id == 'ltl-triangles' or project.id == 'ltl-evaluation' %} is-current{% endif %}"
-       id="project-{{ project.id }}"
-       href="{{ project.url | relative_url }}"
-       aria-label="Open the {{ project.title }} project page">
+    <div class="research-line{% if project.id == 'chronospec' or project.id == 'ltl-triangles' or project.id == 'ltl-evaluation' %} is-current{% endif %}"
+         id="project-{{ project.id }}">
       <span class="research-stage" aria-hidden="true">
         <span class="research-index">0{{ forloop.index }}</span>
         <span class="research-layer">{{ project.layer }}</span>
@@ -33,10 +31,12 @@
         </span>
         <span class="research-card-footer">
           <span>{{ project.current_state }}</span>
-          <strong>View project</strong>
+          <a class="research-project-link"
+             href="{{ project.url | relative_url }}"
+             aria-label="View project: {{ project.title | escape }}">View project</a>
         </span>
       </article>
-    </a>
+    </div>
     {% unless forloop.last %}
       <div class="pipeline-arrow" aria-hidden="true"><span>feeds</span></div>
     {% endunless %}

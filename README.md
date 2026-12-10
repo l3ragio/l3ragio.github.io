@@ -89,3 +89,7 @@ Some Medium-imported PNG assets contain `*` in their filename (illegal
 on NTFS). The repo can still be cloned on Windows using sparse-checkout
 to skip those directories - see [`CLAUDE.md`](CLAUDE.md) for the exact
 recipe.
+
+### Homepage thumbnails
+
+Native posts with a local hero under `assets/img/heroes/` can use a smaller WebP on the homepage. After adding or replacing a hero, run `python -m pip install Pillow` and `python scripts/generate_card_images.py`. Commit the updated thumbnail in `assets/img/cards/` and the generated `_data/card_images.json`. The post continues to use its original hero. The homepage falls back to the original for images without a generated thumbnail.
