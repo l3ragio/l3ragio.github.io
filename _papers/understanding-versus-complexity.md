@@ -53,9 +53,9 @@ versions:
   access: open
   title: null
 bibtex_key: bragetti2026understanding
-bibtex: "@misc{bragetti2026understanding,\n  title = {Understanding versus Complexity: On the Disappearance, Inversion and Reconstitution of Computational Frontiers},\n  author = {Bragetti, Davide},\n  year = {2026},\n  month = nov,\n  doi = {10.5281/zenodo.24661640},\n  publisher = {Zenodo},\n  note = {Preprint}\n}\n"
+bibtex: "@misc{bragetti2026understanding,\n  title = {Understanding versus Complexity: On the Disappearance, Inversion and Reconstitution of Computational Frontiers},\n  author = {Bragetti, Davide},\n  year = {2026},\n  month = nov,\n  doi = {10.5281/zenodo.24664519},\n  publisher = {Zenodo},\n  note = {Preprint}\n}\n"
 research_line: MCK Properties
 project: /research/mck-properties/
 alphaxiv: https://www.alphaxiv.org/abs/2611.understanding-complexity-computational-frontiers
-last_modified_at: '2026-11-29T23:02:08+00:00'
+last_modified_at: '2026-12-10T00:27:14+00:00'
 ---

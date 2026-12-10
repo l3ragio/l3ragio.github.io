@@ -18,7 +18,7 @@ layout: page
 <div class="content">
 <div class="research-page paper-page">
 
-  <p class="pub-status">{{ p.publication_type }} &middot; {{ p.year }}{% if p.research_line %} / {{ p.research_line }}{% endif %}</p>
+  <p class="pub-status">{{ p.publication_type }} &middot; <time datetime="{{ p.publication_date }}">{{ p.publication_date | date: "%-d %B %Y" }}</time>{% if p.research_line %} / {{ p.research_line }}{% endif %}</p>
 
   <p class="paper-authors">
     {%- for a in p.authors_display -%}
@@ -28,7 +28,7 @@ layout: page
 
   <div class="pub-actions paper-actions" role="group" aria-label="Paper links">
     <a href="{{ pdf_url }}" type="application/pdf">PDF (full text)</a>
-    <a href="https://doi.org/{{ p.concept_doi }}">DOI {{ p.concept_doi }}</a>
+    <a href="https://doi.org/{{ p.version_doi }}">Version DOI</a>
     <a href="https://zenodo.org/records/{{ p.zenodo_record }}">Zenodo record</a>
     {%- for iris in p.iris %}
     <a href="{{ iris }}">IRIS Sapienza</a>
@@ -43,6 +43,11 @@ layout: page
   <div class="paper-abstract">
     {{ p.abstract_html }}
   </div>
+  {% if p.abstract_pdf_page %}
+  <p class="pub-venue">The abstract begins on page {{ p.abstract_pdf_page }} of the PDF.
+    <a href="https://zenodo.org/records/{{ p.zenodo_record }}">Zenodo record description and release notes</a>
+  </p>
+  {% endif %}
 
   {% if p.keywords %}
   <p class="paper-keywords"><span class="dossier-label">Keywords</span> {{ p.keywords | join: " &middot; " }}</p>
@@ -65,7 +70,13 @@ layout: page
     {% endif %}
 
     <dt>Concept DOI</dt>
-    <dd><a href="https://doi.org/{{ p.concept_doi }}">doi:{{ p.concept_doi }}</a> (always resolves to the latest version)</dd>
+    <dd>
+      {% if p.concept_doi_pending %}
+        {{ p.concept_doi }} (currently unresolved)
+      {% else %}
+        <a href="https://doi.org/{{ p.concept_doi }}">doi:{{ p.concept_doi }}</a> (resolves to the latest version)
+      {% endif %}
+    </dd>
 
     <dt>Full text</dt>
     <dd>
@@ -84,7 +95,7 @@ layout: page
 
     {% if p.alphaxiv %}
     <dt>Discussion</dt>
-    <dd><a href="{{ p.alphaxiv }}">alphaXiv</a>: an additional channel for reading and discussing the paper; cite the Zenodo DOI.</dd>
+    <dd><a href="{{ p.alphaxiv }}">alphaXiv</a>: an additional channel for reading and discussing the paper; cite the Zenodo version DOI.</dd>
     {% endif %}
 
     {% if p.project %}
@@ -97,7 +108,7 @@ layout: page
   <p class="paper-citation">
     {{ p.authors_display | join: ", " }} ({{ p.year }}).
     <em>{{ p.title }}</em>. {{ p.publication_type }}, Zenodo.
-    <a href="https://doi.org/{{ p.concept_doi }}">https://doi.org/{{ p.concept_doi }}</a>
+    <a href="https://doi.org/{{ p.version_doi }}">https://doi.org/{{ p.version_doi }}</a>
   </p>
   <div class="pub-citation">
     <pre><code>{{ p.bibtex | escape }}</code></pre>
@@ -106,6 +117,7 @@ layout: page
   <h2 id="versions">Versions</h2>
   <div class="formal-table-wrap">
     <table class="paper-versions">
+      <caption class="visually-hidden">Zenodo versions and access status</caption>
       <thead>
         <tr><th scope="col">Date</th><th scope="col">Version</th><th scope="col">DOI</th><th scope="col">Access</th></tr>
       </thead>

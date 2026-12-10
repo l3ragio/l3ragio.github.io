@@ -1,0 +1,9 @@
+- id: zenodo
+  name: Zenodo
+  url: "https://zenodo.org/search?q=metadata.creators.person_or_org.name%3A%22Bragetti%2C%20Davide%22&l=list&p=1&s=30&sort=newest"
+- id: alphaxiv
+  name: alphaXiv
+  url: "https://www.alphaxiv.org/@davide-bragetti"
+- id: google-scholar
+  name: Google Scholar
+  url: "https://scholar.google.com/citations?user=Fs4CwvwAAAAJ"

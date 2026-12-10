@@ -1,0 +1,9 @@
+<nav class="scholarly-links" aria-label="Scholarly profiles">
+  {% for profile in site.data.scholarly_profiles %}
+    {% assign icon = '/assets/img/scholar/' | append: profile.id | append: '.svg' | relative_url %}
+    <a class="scholarly-link" href="{{ profile.url | escape }}">
+      <span class="scholarly-icon" style="--scholarly-icon: url('{{ icon }}')" aria-hidden="true"></span>
+      {{ profile.name }}
+    </a>
+  {% endfor %}
+</nav>

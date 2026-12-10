@@ -67,10 +67,10 @@ versions:
   access: open
   title: null
 bibtex_key: bragetti2026meaningopacityfunction
-bibtex: "@misc{bragetti2026meaningopacityfunction,\n  title = {Meaning, Opacity, and Function: An Observer-Relative Classification of Artifacts},\n  author = {Bragetti, Davide and Asaro, Carmelo and Italiano, Giuseppe Francesco},\n  year = {2026},\n  month = aug,\n  doi = {10.5281/zenodo.21772772},\n  publisher = {Zenodo},\n  note = {Preprint}\n}\n"
+bibtex: "@misc{bragetti2026meaningopacityfunction,\n  title = {Meaning, Opacity, and Function: An Observer-Relative Classification of Artifacts},\n  author = {Bragetti, Davide and Asaro, Carmelo and Italiano, Giuseppe Francesco},\n  year = {2026},\n  month = aug,\n  doi = {10.5281/zenodo.22016203},\n  publisher = {Zenodo},\n  note = {Preprint}\n}\n"
 research_line: MCK Properties
 project: /research/mck-properties/
 iris:
 - https://iris.uniroma1.it/handle/11573/1772494
-last_modified_at: '2026-11-09T11:14:36+00:00'
+last_modified_at: '2026-12-10T00:27:10+00:00'
 ---

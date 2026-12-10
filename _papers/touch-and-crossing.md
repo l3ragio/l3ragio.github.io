@@ -52,10 +52,10 @@ versions:
   access: open
   title: null
 bibtex_key: bragetti2026touchcrossing
-bibtex: "@misc{bragetti2026touchcrossing,\n  title = {Touch and Crossing: Dual Primitive Modalities of Threshold Monitors},\n  author = {Bragetti, Davide},\n  year = {2026},\n  month = sep,\n  doi = {10.5281/zenodo.21078483},\n  publisher = {Zenodo},\n  note = {Preprint}\n}\n"
+bibtex: "@misc{bragetti2026touchcrossing,\n  title = {Touch and Crossing: Dual Primitive Modalities of Threshold Monitors},\n  author = {Bragetti, Davide},\n  year = {2026},\n  month = sep,\n  doi = {10.5281/zenodo.23041651},\n  publisher = {Zenodo},\n  note = {Preprint}\n}\n"
 research_line: Temporal Evaluation
 project: /research/ltl-evaluation/
 iris:
 - https://iris.uniroma1.it/handle/11573/1770547
-last_modified_at: '2026-11-09T11:14:32+00:00'
+last_modified_at: '2026-12-10T00:27:08+00:00'
 ---

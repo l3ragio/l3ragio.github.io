@@ -46,6 +46,7 @@ import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
 SOURCES = ROOT / "_data" / "paper_sources.yml"
+ABSTRACTS = ROOT / "_data" / "paper_abstracts.json"
 PAPERS_DIR = ROOT / "_papers"
 PDF_ROOT = ROOT / "research" / "papers"
 INVENTORY = ROOT / "docs" / "papers" / "zenodo_inventory.json"
@@ -111,13 +112,17 @@ def search_all(query: str) -> list[dict]:
 ALLOWED_TAGS = {"p", "br", "em", "i", "strong", "b", "sub", "sup", "ul", "ol", "li", "code", "a"}
 
 
+MATH_TAGS = {"math", "mi", "mo", "mover"}
+
+
 class _Sanitiser(HTMLParser):
-    def __init__(self) -> None:
+    def __init__(self, allowed_tags: set[str]) -> None:
         super().__init__(convert_charrefs=False)
         self.out: list[str] = []
+        self.allowed_tags = allowed_tags
 
     def handle_starttag(self, tag, attrs):
-        if tag not in ALLOWED_TAGS:
+        if tag not in self.allowed_tags:
             return
         if tag == "a":
             href = dict(attrs).get("href", "")
@@ -129,7 +134,7 @@ class _Sanitiser(HTMLParser):
             self.out.append(f"<{tag}>")
 
     def handle_endtag(self, tag):
-        if tag in ALLOWED_TAGS and tag != "br":
+        if tag in self.allowed_tags and tag != "br":
             self.out.append(f"</{tag}>")
 
     def handle_data(self, data):
@@ -142,7 +147,7 @@ class _Sanitiser(HTMLParser):
         self.out.append(f"&#{name};")
 
 
-def abstract_html(description: str) -> str:
+def abstract_html(description: str, *, pdf_abstract: bool = False) -> str:
     """Faithful HTML rendering of the Zenodo description.
 
     HTML descriptions are reduced to a small inline whitelist. Plain-text
@@ -152,7 +157,7 @@ def abstract_html(description: str) -> str:
     """
     desc = description.strip()
     if re.search(r"<(p|br|div)\b", desc, re.I):
-        s = _Sanitiser()
+        s = _Sanitiser(ALLOWED_TAGS | MATH_TAGS if pdf_abstract else ALLOWED_TAGS)
         s.feed(desc)
         s.close()
         return re.sub(r"\s+", " ", "".join(s.out)).strip()
@@ -240,7 +245,7 @@ def ymd(date: str) -> str:
     return date.replace("-", "/")
 
 
-def bibtex(key, title, authors, year, month, cdoi, type_label) -> str:
+def bibtex(key, title, authors, year, month, doi, type_label) -> str:
     months = ["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"]
     lines = [
         f"@misc{{{key},",
@@ -251,7 +256,7 @@ def bibtex(key, title, authors, year, month, cdoi, type_label) -> str:
     if month:
         lines.append(f"  month = {months[int(month) - 1]},")
     lines += [
-        f"  doi = {{{cdoi}}},",
+        f"  doi = {{{doi}}},",
         "  publisher = {Zenodo},",
         f"  note = {{{type_label}}}",
         "}",
@@ -264,6 +269,10 @@ def bibtex(key, title, authors, year, month, cdoi, type_label) -> str:
 def build(write: bool) -> int:
     sources = yaml.safe_load(SOURCES.read_text(encoding="utf-8"))
     papers = sources.get("papers", [])
+    overrides = json.loads(ABSTRACTS.read_text(encoding="utf-8")) if ABSTRACTS.exists() else {}
+    unknown = overrides.keys() - {p["slug"] for p in papers}
+    if unknown:
+        sys.exit(f"Abstract overrides without a paper source: {', '.join(sorted(unknown))}")
     excluded = {int(e["concept"]): e["reason"] for e in sources.get("excluded", [])}
 
     # Discovery: everything under the ORCID, plus everything under the name
@@ -313,6 +322,12 @@ def build(write: bool) -> int:
         else:
             problems.append(f"{slug}: no open version with exactly one PDF")
             continue
+        record = int(pref["id"])
+        override = overrides.get(slug)
+        if override and override["record"] != record:
+            problems.append(f"{slug}: PDF abstract is pinned to record {override['record']}; recheck it for record {record}")
+            continue
+
         m = pref["metadata"]
         rtype = m.get("resource_type", {})
         subtype = rtype.get("subtype") or rtype.get("type")
@@ -352,7 +367,10 @@ def build(write: bool) -> int:
         if size > SCHOLAR_PDF_LIMIT:
             problems.append(f"{slug}: PDF {size} bytes exceeds the 5 MB Scholar limit")
 
-        abs_html = abstract_html(m.get("description", ""))
+        abs_html = (
+            abstract_html(override["abstract_html"], pdf_abstract=True)
+            if override else abstract_html(m.get("description", ""))
+        )
         version_list = []
         for v in versions:
             vm = v["metadata"]
@@ -368,6 +386,7 @@ def build(write: bool) -> int:
         pub_date = m["publication_date"]
         year, month = pub_date[:4], (pub_date[5:7] if len(pub_date) >= 7 else None)
         cdoi = pref.get("conceptdoi") or concept_doi(concept)
+        version_doi = pref.get("doi") or f"10.5281/zenodo.{record}"
 
         fm = {
             "title": title,
@@ -381,19 +400,21 @@ def build(write: bool) -> int:
             "online_date": pref.get("created", "")[:10],
             "year": year,
             "concept_doi": cdoi,
-            "version_doi": pref.get("doi"),
+            "version_doi": version_doi,
+            "concept_doi_pending": src.get("concept_doi_pending"),
             "version": m.get("version"),
             "zenodo_record": int(pref["id"]),
             "zenodo_concept": concept,
             "license": (m.get("license") or {}).get("id"),
             "keywords": m.get("keywords", []),
             "abstract_html": abs_html,
+            "abstract_pdf_page": override["pdf_page"] if override else None,
             "description": short_description(abstract_text(abs_html)),
             "pdf": {"file": "paper.pdf", "bytes": size, "sha256": sha256, "md5": want_md5,
                     "zenodo_file": pdf["key"], "zenodo_url": pdf_url_zenodo},
             "versions": version_list,
             "bibtex_key": src["bibtex_key"],
-            "bibtex": bibtex(src["bibtex_key"], title, creators, year, month, cdoi, type_label),
+            "bibtex": bibtex(src["bibtex_key"], title, creators, year, month, version_doi, type_label),
             "research_line": src.get("research_line"),
             "project": src.get("project"),
             "iris": src.get("iris", []),
@@ -421,7 +442,8 @@ def build(write: bool) -> int:
         inventory_works.append({
             "slug": slug, "title": title, "authors": creators, "type": type_label,
             "concept_record": concept, "concept_doi": cdoi,
-            "preferred_record": int(pref["id"]), "preferred_doi": pref.get("doi"),
+            "preferred_record": int(pref["id"]), "preferred_doi": version_doi,
+            **({"concept_doi_pending": True} if src.get("concept_doi_pending") else {}),
             "preferred_version": m.get("version"), "publication_date": pub_date,
             "first_published": first_date, "deposited": pref.get("created", "")[:10],
             "license": fm.get("license"), "keywords": m.get("keywords", []),
@@ -430,6 +452,7 @@ def build(write: bool) -> int:
             "site_pdf": f"https://l3ragio.github.io/research/papers/{slug}/paper.pdf",
             "pdf_bytes": size, "pdf_sha256": sha256, "pdf_md5_matches_zenodo": True,
             "pdf_under_5MB": size <= SCHOLAR_PDF_LIMIT, "pdf_checks": checks,
+            **({"abstract_pdf_page": override["pdf_page"]} if override else {}),
             "iris": src.get("iris", []),
             **({"alphaxiv": src["alphaxiv"]} if src.get("alphaxiv") else {}),
             "versions": version_list,

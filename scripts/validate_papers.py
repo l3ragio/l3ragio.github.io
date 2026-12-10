@@ -7,7 +7,7 @@ site (default: ./_site) or against the live site (--live):
   * exactly one landing page per work, and no citation_* tags elsewhere;
   * Highwire tags: one citation_title (= Zenodo title), citation_author tags
     equal to the Zenodo creators in order, citation_publication_date in
-    YYYY/MM/DD, citation_doi = concept DOI, citation_pdf_url absolute and in
+    YYYY/MM/DD, citation_doi = registered concept DOI or exact version DOI, citation_pdf_url absolute and in
     the same directory as the page;
   * self-canonical URL, no robots noindex;
   * the full abstract is in the initial HTML and not inside <details>,
@@ -56,6 +56,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 INVENTORY = ROOT / "docs" / "papers" / "zenodo_inventory.json"
 PAPERS_SRC = ROOT / "_papers"
+ABSTRACTS = ROOT / "_data" / "paper_abstracts.json"
 LIMIT = 5 * 1024 * 1024
 UA = "l3ragio.github.io paper validator"
 
@@ -271,6 +272,7 @@ def main() -> int:
     src = Source(None if args.live else Path(args.site), base)
     inv = json.loads(INVENTORY.read_text(encoding="utf-8"))
     works = inv["works"]
+    overrides = json.loads(ABSTRACTS.read_text(encoding="utf-8")) if ABSTRACTS.exists() else {}
     errors: list[str] = []
     ok = 0
 
@@ -316,8 +318,9 @@ def main() -> int:
         d = one("citation_publication_date")
         if d != w["publication_date"].replace("-", "/") or not re.fullmatch(r"\d{4}(/\d{2}(/\d{2})?)?", d or ""):
             err(f"{slug}: citation_publication_date {d!r}")
-        if one("citation_doi") != w["concept_doi"]:
-            err(f"{slug}: citation_doi != concept DOI {w['concept_doi']}")
+        expected_doi = w["preferred_doi"] if w.get("concept_doi_pending") else w["concept_doi"]
+        if one("citation_doi") != expected_doi:
+            err(f"{slug}: citation_doi != {expected_doi}")
         pu = one("citation_pdf_url")
         if pu != pdf_abs or pu.rsplit("/", 1)[0] != page_abs.rstrip("/"):
             err(f"{slug}: citation_pdf_url {pu!r} is not {pdf_abs} (same directory as the page)")
@@ -331,12 +334,23 @@ def main() -> int:
             err(f"{slug}: robots meta {robots!r}")
         if path + "paper.pdf" not in p.links and pdf_abs not in p.links:
             err(f"{slug}: no plain link from the paper page to its PDF")
+        if f"https://doi.org/{w['preferred_doi']}" not in p.links:
+            err(f"{slug}: no link to exact version DOI {w['preferred_doi']}")
+        if w.get("alphaxiv") and w["alphaxiv"] not in p.links:
+            err(f"{slug}: missing the verified alphaXiv link")
         if not p.abstract_found:
             err(f"{slug}: no div.paper-abstract in the HTML")
         elif p.abstract_hidden:
             err(f"{slug}: abstract is inside details/script/noscript/template")
         elif len(norm_ws("".join(p.abstract_text))) < 200:
             err(f"{slug}: abstract text too short ({len(norm_ws(''.join(p.abstract_text)))} chars)")
+        if override := overrides.get(slug):
+            if override["record"] != w["preferred_record"]:
+                err(f"{slug}: PDF abstract override is for a different version")
+            expected = Page()
+            expected.feed(f'<div class="paper-abstract">{override["abstract_html"]}</div>')
+            if norm_ws("".join(p.abstract_text)) != norm_ws("".join(expected.abstract_text)):
+                err(f"{slug}: visible abstract differs from the verified PDF abstract")
         articles = []
         for block in p.jsonld:
             try:

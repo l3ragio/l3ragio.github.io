@@ -40,10 +40,14 @@ layout: default
   {% assign all_curated = '' | split: '' %}
 {% endif %}
 
+<h1 class="visually-hidden">{{ site.title | escape }}</h1>
+{% if paginator.page == 1 %}
+  {% include scholarly-links.html %}
+{% endif %}
 {% include category-filter.html %}
 
 {% if paginator.page == 1 and all_curated.size > 0 %}
-  <div id="sort-toggle" role="tablist" aria-label="Sort posts">
+  <div id="sort-toggle" role="group" aria-label="Sort posts">
     <span class="sort-heading">Sort</span>
     <button
       type="button"
@@ -62,7 +66,7 @@ layout: default
 
 <div id="post-list" class="flex-grow-1 px-xl-1">
   {% for post in posts %}
-    {% include home-post-card.html post=post %}
+    {% include home-post-card.html post=post priority=forloop.first %}
   {% endfor %}
 </div>
 

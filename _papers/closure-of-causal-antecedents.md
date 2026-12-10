@@ -53,7 +53,8 @@ versions:
   access: open
   title: null
 bibtex_key: bragetti2026closurecausal
-bibtex: "@misc{bragetti2026closurecausal,\n  title = {On the Closure of Causal Antecedents},\n  author = {Bragetti, Davide},\n  year = {2026},\n  month = nov,\n  doi = {10.5281/zenodo.24217158},\n  publisher = {Zenodo},\n  note = {Preprint}\n}\n"
+bibtex: "@misc{bragetti2026closurecausal,\n  title = {On the Closure of Causal Antecedents},\n  author = {Bragetti, Davide},\n  year = {2026},\n  month = nov,\n  doi = {10.5281/zenodo.24538897},\n  publisher = {Zenodo},\n  note = {Preprint}\n}\n"
 research_line: Causal Laws & Antecedent Closure
-last_modified_at: '2026-11-26T11:37:44+00:00'
+alphaxiv: https://www.alphaxiv.org/abs/2611.closure-causal-antecedents
+last_modified_at: '2026-12-10T00:27:14+00:00'
 ---

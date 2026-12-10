@@ -11,7 +11,7 @@
     <a
       href="{{ site.baseurl }}{{ page.previous.url }}"
       class="btn btn-outline-primary"
-      aria-label="{{ previous }}"
+      aria-label="{{ previous | escape }}: {{ page.previous.title | escape }}"
     >
       <p>{{ page.previous.title }}</p>
     </a>
@@ -25,7 +25,7 @@
     <a
       href="{{ site.baseurl }}{{page.next.url}}"
       class="btn btn-outline-primary"
-      aria-label="{{ next }}"
+      aria-label="{{ next | escape }}: {{ page.next.title | escape }}"
     >
       <p>{{ page.next.title }}</p>
     </a>

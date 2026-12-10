@@ -1,5 +1,7 @@
 # Google Scholar readiness and indexing operations
 
+For current results, see the [10 December publication reconciliation](PUBLICATION_RECONCILIATION_2026-12-10.md) and [Search Console checklist](GSC_INDEXING_CHECKLIST.md).
+
 Audit of 2026-12-01, repository `main` at f3ddfc1 (live site, after PR #17).
 It covers the 17 paper pages. Google Search facts come from the Search Console API. Google
 Scholar has no API: nothing here claims that any copy hosted on this site is

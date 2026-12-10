@@ -195,6 +195,7 @@
         },
         "references_section": true
       },
+      "abstract_pdf_page": 2,
       "iris": [
         "https://iris.uniroma1.it/handle/11573/1772220"
       ],
@@ -272,6 +273,7 @@
         },
         "references_section": true
       },
+      "abstract_pdf_page": 2,
       "iris": [
         "https://iris.uniroma1.it/handle/11573/1772243"
       ],
@@ -557,6 +559,7 @@
         },
         "references_section": true
       },
+      "abstract_pdf_page": 1,
       "iris": [],
       "versions": [
         {
@@ -618,6 +621,7 @@
         },
         "references_section": true
       },
+      "abstract_pdf_page": 1,
       "iris": [],
       "versions": [
         {
@@ -692,6 +696,7 @@
         },
         "references_section": true
       },
+      "abstract_pdf_page": 1,
       "iris": [],
       "versions": [
         {
@@ -760,6 +765,7 @@
         },
         "references_section": true
       },
+      "abstract_pdf_page": 1,
       "iris": [],
       "versions": [
         {
@@ -818,6 +824,7 @@
         },
         "references_section": true
       },
+      "abstract_pdf_page": 1,
       "iris": [],
       "versions": [
         {
@@ -960,6 +967,7 @@
         "references_section": true
       },
       "iris": [],
+      "alphaxiv": "https://www.alphaxiv.org/abs/2611.closure-causal-antecedents",
       "versions": [
         {
           "record": 24217159,
@@ -1174,6 +1182,7 @@
       "concept_doi": "10.5281/zenodo.24726424",
       "preferred_record": 24726425,
       "preferred_doi": "10.5281/zenodo.24726425",
+      "concept_doi_pending": true,
       "preferred_version": "1.0",
       "publication_date": "2026-12-01",
       "first_published": "2026-12-01",
@@ -1208,6 +1217,7 @@
         },
         "references_section": true
       },
+      "abstract_pdf_page": 1,
       "iris": [],
       "alphaxiv": "https://www.alphaxiv.org/abs/2612.dynamic-profiles-observer-system-interactions",
       "versions": [

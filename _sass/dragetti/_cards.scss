@@ -30,6 +30,10 @@
 .post-preview {
   text-decoration: none !important;
 
+  &:focus-visible {
+    outline-offset: -3px;
+  }
+
   .card-body {
     padding: var(--space-3);
     display: flex;

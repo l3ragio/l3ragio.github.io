@@ -13,6 +13,7 @@ preferred version's PDF byte for byte and points to Zenodo for every version.
 | Path | Role | Edited by |
 |------|------|-----------|
 | `_data/paper_sources.yml` | the gate: which Zenodo concepts get a page, slug, BibTeX key, research line, verified IRIS handles, explicit exclusions | hand |
+| `_data/paper_abstracts.json` | verified PDF abstracts, keyed by slug and pinned to the exact Zenodo version record | hand |
 | `scripts/sync_zenodo_papers.py` | Zenodo API -> `_papers/*.md` + PDFs + inventory | - |
 | `_papers/<slug>.md` | generated front matter (title, authors, dates, DOIs, abstract, versions, BibTeX, PDF hash) | **never by hand** |
 | `research/papers/<slug>/paper.pdf` | byte-identical copy of the Zenodo PDF | sync only |
@@ -22,13 +23,16 @@ preferred version's PDF byte for byte and points to Zenodo for every version.
 | `_data/research_publications.yml` | editorial cards on `/research/` (`paper:` links to a generated page) | hand |
 | `docs/papers/zenodo_inventory.json` | machine-readable inventory: works, versions, hashes, PDF checks, exclusions, new records | sync only |
 | `scripts/validate_papers.py` | compliance and completeness checks (CI and `--live`) | - |
-| `docs/papers/SCHOLAR_RECONCILIATION.md` | Zenodo / IRIS / Scholar mapping and the profile to-do list | hand |
+| `docs/papers/PUBLICATION_RECONCILIATION_2026-12-10.md` | dated Zenodo, alphaXiv, GitHub Pages and Google Scholar reconciliation with PDF and citation checks | hand |
+| `docs/papers/SCHOLAR_RECONCILIATION.md` | historical Zenodo, IRIS and Scholar mapping and the profile to-do list | hand |
+| `docs/papers/GSC_INDEXING_CHECKLIST.md` | live Search Console baseline and post-deployment URL shortlist | hand |
 
 ## Publishing a new Zenodo paper
 
-1. Publish the paper on Zenodo (open access, CC BY 4.0, one PDF). Check the
-   description and the PDF first: `SCHOLAR_READINESS.md`, "Releasing a future
-   paper".
+1. Release the approved paper on Zenodo as open access under CC BY 4.0. Use
+   its complete author-written abstract in the description. Verify the title,
+   ordered authors, publication date, version and public PDF against the record.
+   See [Google Scholar's inclusion guidelines](https://scholar.google.com/intl/en/scholar/inclusion.html).
 2. Run the sync in report mode. A record that is not yet in the gate is
    listed as `NEW` and is **not** published:
 
@@ -36,35 +40,49 @@ preferred version's PDF byte for byte and points to Zenodo for every version.
    python scripts/sync_zenodo_papers.py --check
    ```
 
-3. Add the concept record id to `_data/paper_sources.yml` with a new kebab-case
-   slug (the slug becomes the permanent URL) and a BibTeX key.
-4. Run the sync. It selects the latest open version that has exactly one
-   PDF, verifies the download against Zenodo's MD5, records the SHA-256,
-   checks the PDF (size <= 5 MB, text layer, title and authors on page 1, a
-   references section) and writes the page:
+3. Add the Zenodo **concept record ID** to `_data/paper_sources.yml` with a
+   permanent kebab-case `slug` and `bibtex_key`. The sync reads the concept and
+   version DOIs from Zenodo. Use `record` to pin a confirmed version when
+   needed. If a record carries both a paper and a supplement, set `pdf_file`
+   to the exact manuscript filename. Set `alphaxiv` to the verified paper
+   permalink when available. Check the title, ordered authors and manuscript
+   version against the linked record before adding it.
+4. Run the sync with PyYAML and PyMuPDF installed. It resolves the approved
+   public record, verifies the PDF against Zenodo's MD5, records its SHA-256,
+   checks the PDF's size, text layer, title words and author surnames on page 1,
+   and references section. It then writes the landing page and inventory.
 
    ```bash
    python scripts/sync_zenodo_papers.py
    ```
 
-   Exit code 1 means a `PROBLEM:` line needs attention (wrong licence,
-   journal/conference type needing venue review, oversized PDF, ...).
-5. Optionally add an editorial card to `_data/research_publications.yml`
-   with `paper: <slug>`.
-6. Build and validate (WSL has the Ruby toolchain on this machine):
+   Resolve each `PROBLEM:` before opening the PR. Review the diff for unexpected
+   changes to existing papers and verify the selected PDF, complete abstract
+   and version DOI.
+5. A generated paper automatically appears in `/research/papers/` and the
+   sitemap. Add an editorial card to `_data/research_publications.yml` with
+   `paper: <slug>` when the paper belongs in a featured research line.
+6. Build and validate with Ruby and Bundler (available in WSL on this machine).
 
    ```bash
-   JEKYLL_ENV=production bundle exec jekyll b -d ~/l3build
+   ruby scripts/apply_post_overrides.rb
+   JEKYLL_ENV=production bundle exec jekyll build -d ~/l3build
+   bundle exec htmlproofer ~/l3build --disable-external --no-enforce-https --ignore-empty-alt
    python3 scripts/validate_papers.py --site ~/l3build
    ```
 
-7. Commit and push to `main`. CI builds, runs html-proofer **and**
-   `validate_papers.py`, then deploys. A failed check blocks the deploy.
-8. After deployment: `python scripts/validate_papers.py --live`, then the
-   Scholar profile step in `SCHOLAR_RECONCILIATION.md`.
+7. Push a branch and open a PR against `main`. Review the diff and wait for
+   **Validate pull request** to pass. Merging triggers **Build and Deploy**,
+   which runs the build and site checks again, publishes to `gh-pages`, and
+   triggers the Pages deployment. Check both workflow results before treating
+   the change as live.
+8. Validate the public result with `python scripts/validate_papers.py --live`.
+   Check the live sitemap and follow the [Search Console checklist](GSC_INDEXING_CHECKLIST.md).
+   Record any later Scholar discovery in the publication reconciliation.
 
-A new Zenodo version of an existing paper needs only steps 4, 6 and 7. The
-sync replaces the PDF and updates the version table and `last_modified_at`.
+For an approved Zenodo version of an existing paper, review any pinned `record`
+and repeat the sync, PR and live validation on the existing slug. The sync
+updates the PDF, version table and `last_modified_at` after version verification.
 
 The sync is idempotent. A second run with nothing new on Zenodo prints
 `No changes.` and touches no file, so the sitemap `lastmod` moves only on
@@ -95,11 +113,17 @@ its own `last_modified_at`.
 
 ## Metadata decisions
 
-- `citation_doi` and every DOI button use the **concept** DOI. It always
-  resolves to the latest version and it is the DOI the IRIS Sapienza records
-  carry, so the Zenodo, IRIS and site representations share one identifier.
-  The version DOI of the hosted PDF is shown on the page and in the version
-  table.
+- Highwire `citation_doi` and the JSON-LD identifier ordinarily keep the
+  established **concept** DOI. The visible citation and BibTeX use the
+  **version** DOI for the hosted PDF. Both identifiers appear on the page.
+- If Zenodo lists a concept DOI that has yet to resolve, keep its concept
+  identity in `_data/paper_sources.yml` and set `concept_doi_pending: true`
+  after checking the resolver and registry. The Highwire and JSON-LD fields
+  then use the verified version DOI. Dynamic Profiles is the current case.
+  The resolver and DataCite both returned HTTP 404 for `10.5281/zenodo.24726424`
+  on 10 December 2026. Its hosted version `10.5281/zenodo.24726425` resolved
+  successfully. Recheck the concept DOI before clearing the flag, then rerun
+  the sync and validator. [DataCite version record](https://api.datacite.org/dois/10.5281/zenodo.24726425)
 - `citation_publication_date` is the Zenodo publication date of the hosted
   version. `citation_online_date` is its Zenodo deposit date. The first
   public version's date is shown on the page.
@@ -110,23 +134,32 @@ its own `last_modified_at`.
   Zenodo: the page must stay eligible for Google Search in its own right,
   and the DOI relation is carried by `citation_doi`, the JSON-LD `sameAs`
   and the visible links.
-- The abstract is the Zenodo description, unchanged. HTML is reduced to a
-  small whitelist; plain text is split into paragraphs. It is visible in the
-  initial HTML and not inside `<details>`.
+- The author-written abstract is visible in the initial HTML. Before release,
+  compare the Zenodo description with the selected PDF, including mathematical
+  notation. If the Zenodo description differs, add a verified transcription
+  to `_data/paper_abstracts.json`, keyed by slug, with the Zenodo version
+  `record`, one-based `pdf_page` and `abstract_html`. Keep the author wording
+  and notation, using normal paragraphs, emphasis, subscripts and superscripts.
+  The sync checks the version association and filters the HTML. The validator
+  compares the rendered abstract to the recorded transcription. Eight papers
+  use this mechanism after the December audit. Reverify the entry on a new
+  version, or remove it once the corresponding Zenodo record carries the
+  complete PDF abstract.
 
 ## Monitoring (repeat after the crawler has had time, about 2 to 6 weeks)
 
 1. `python scripts/validate_papers.py --live`: everything deployed and compliant.
-2. Search Console -> Pages / URL inspection for `/research/papers/<slug>/`:
-   Google Search indexing (`GOOGLE_SEARCH_INDEXED`). This is **not** evidence
-   of Scholar inclusion.
-3. In a normal browser, search Google Scholar for the exact title in quotes.
-   If the result lists `l3ragio.github.io` among its versions ("All N
-   versions"), record `SCHOLAR_INDEXED` and `SCHOLAR_GITHUB_VERSION_RECOGNIZED`
-   in `SCHOLAR_RECONCILIATION.md`. Do not script Scholar searches: Scholar
-   serves a bot-verification challenge to automated requests.
-4. In the Scholar profile, add newly indexed works from "Add articles"
-   instead of creating manual entries (see `SCHOLAR_RECONCILIATION.md`).
+2. Use Search Console URL inspection for each canonical paper URL to track its
+   Google Search state. Record any interface-confirmed indexing request in the
+   [Search Console checklist](GSC_INDEXING_CHECKLIST.md).
+3. In a normal browser, search Scholar for the exact title in quotes. Check the
+   citation title and author order, then inspect **All versions** for the
+   GitHub Pages, Zenodo and IRIS copies. Record profile inclusion, Scholar
+   discovery, version grouping and citation extraction individually in the
+   publication reconciliation. [Google Scholar profile](https://scholar.google.com/citations?user=Fs4CwvwAAAAJ)
+4. For a Scholar result missing from the author profile, use **Add articles**
+   to select the matching record. Compare related versions before merging
+   entries or editing citation fields.
 
 ## Search Console (API)
 
@@ -136,21 +169,24 @@ client and token in `%USERPROFILE%\.secrets\gsc` (outside the repository;
 the token is encrypted with Windows DPAPI) and its own environment
 (`scripts/requirements-gsc.txt`).
 
-```bash
-PY=C:/Users/Davide/.venvs/l3ragio-gsc/Scripts/python.exe
-$PY scripts/gsc_client.py doctor                 # libraries, client file, token refresh, property access
-$PY scripts/gsc_client.py audit --all --write    # read-only; updates gsc_status.json and GSC_STATUS.md
-python3 scripts/indexing_report.py --write       # picks up the Google Search state from gsc_status.json
-$PY scripts/gsc_client.py auth login --login-hint <owner account>   # when the token is rejected
+```powershell
+$gscPython = Join-Path $env:USERPROFILE '.venvs/l3ragio-gsc/Scripts/python.exe'
+& $gscPython scripts/gsc_client.py doctor
+& $gscPython scripts/gsc_client.py sitemaps status
+& $gscPython scripts/gsc_client.py audit --all --write
+python scripts/indexing_report.py --write
 ```
 
-The OAuth app is in Testing status, so Google expires its refresh token after
-7 days; `doctor` then reports `invalid_grant` and `auth login` (one browser
-consent) restores access. `auth logout` deletes the local token; the grant is
-revoked at https://myaccount.google.com/permissions. The only write operation
-is `sitemaps submit --confirm`. The API has no live URL test and no
-"Request indexing": those stay in the Search Console UI. Search Console covers
-Google Search only, never Google Scholar.
+The OAuth app is in Testing status. When the seven-day refresh token expires,
+`doctor` reports `invalid_grant`. Run `auth login` with the owner account and
+complete browser consent to restore access. `auth logout` removes the local
+copy. Revoke the grant in [Google account permissions](https://myaccount.google.com/permissions).
+
+Use `sitemaps status` to check the existing registration and processing state.
+The sitemap is generated from the site build. After a meaningful change to
+its canonical URL set, validate the deployed XML and submit it once with
+`sitemaps submit --confirm` if warranted. Individual URL requests and live tests
+are available in the Search Console interface. [Google recrawl documentation](https://developers.google.com/search/docs/crawling-indexing/ask-google-to-recrawl)
 
 Each audit also inspects the navigation pages (`/`, `/research/`,
 `/research/papers/`) and the `sitemap.xml` URL itself (whether Googlebot
@@ -170,9 +206,9 @@ errors, live-site failures) from URLs Google has simply not reached yet.
 
 ## Search Console chronology (hand-written; `GSC_STATUS.md` is generated)
 
-Sanitized: no query strings, no account data. Raw API output stays in
-`.secrets\gsc\raw\`. Every entry is Google Search only; Google Scholar has
-no API and stays UNKNOWN for all 15 papers.
+Raw API output stays in `.secrets\gsc\raw\`. This chronology covers Google
+Search. See the [publication reconciliation](PUBLICATION_RECONCILIATION_2026-12-10.md)
+for current Google Scholar observations.
 
 - 2026-11-21: property verified; sitemap submitted 13:59 UTC; Googlebot
   fetched `/sitemap.xml` 14:04 UTC (URL Inspection: "Submitted and indexed").
@@ -254,3 +290,9 @@ no API and stays UNKNOWN for all 15 papers.
   report still pending, 0 errors. The new page is "unknown to Google"; other
   states unchanged; all 17 PDFs unknown. No indexing request was made (no
   authenticated browser).
+- 2026-12-10: the owner-authorized audit found 8 of 18 paper pages indexed,
+  1 in the "Crawled - currently not indexed" state, and 9 unknown. All 18 papers and their
+  PDFs were publicly accessible, and all canonical paper pages were listed in
+  the valid sitemap. The existing sitemap registration is still pending from
+  7 December, with zero reported errors and warnings. See the [current GSC
+  checklist](GSC_INDEXING_CHECKLIST.md).

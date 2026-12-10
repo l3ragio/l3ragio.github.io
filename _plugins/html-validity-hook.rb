@@ -15,6 +15,11 @@ module HtmlValidity
   # Post header image: <figcaption> must sit inside a <figure>.
   HEADER_FIGURE = %r{<div class="mt-3 mb-3">((?:(?!</?div\b).)*?<figcaption class="text-center pt-2 pb-2">(?:(?!</figcaption>).)*</figcaption>)\s*</div>}m.freeze
 
+  VIEWPORT = /(<meta\b[^>]*\bname="viewport"[^>]*\bcontent=")[^"]*"/.freeze
+  ANCHOR = /<a href="#([^"]+)" class="anchor text-muted">/.freeze
+  TOC_BUTTON = /<button type="button" class="toc-trigger btn me-1">/.freeze
+  PRIORITY_IMAGE = /<img\b[^>]*\bfetchpriority="high"[^>]*>/.freeze
+
   def self.repair(html)
     html = html.sub(HTML_ATTRS, '\1 \2')
     html = html.gsub(TIME_TAG) do
@@ -23,6 +28,19 @@ module HtmlValidity
       %(<time datetime="#{stamp}"#{attrs})
     end
     html = html.gsub(LQIP, '\1data-lqip-src="')
+    html = html.sub(VIEWPORT, '\1width=device-width, initial-scale=1, viewport-fit=cover"')
+    html = html.gsub(ANCHOR) do |tag|
+      section = Regexp.last_match(1).tr('-', ' ')
+      tag.sub(/>\z/, %( aria-label="Permalink to #{section}">))
+    end
+    html = html.gsub(TOC_BUTTON, '<button type="button" class="toc-trigger btn me-1" aria-label="Table of contents" aria-controls="toc-popup">')
+    # Chirpy adds lazy loading to content images, including a post's primary image.
+    html = html.sub(%r{<article[^>]*data-toc="[^"]*"[^>]*>\s*<header>.*?</header>}m) do |header|
+      header.sub(/<img\b[^>]*\bloading="lazy"[^>]*>/) do |img|
+        img.sub(' loading="lazy"', ' fetchpriority="high"')
+      end
+    end
+    html = html.gsub(PRIORITY_IMAGE) { |img| img.sub(' loading="lazy"', '') }
     html.gsub(HEADER_FIGURE, '<figure class="mt-3 mb-3 post-header-figure">\1</figure>')
   end
 end

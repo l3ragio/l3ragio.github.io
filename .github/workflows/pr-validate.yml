@@ -64,3 +64,22 @@ jobs:
         # the no-JavaScript crawl paths (/ -> /research/ -> /research/papers/
         # -> paper page and PDF).
         run: python3 scripts/validate_papers.py --site _site
+
+      - name: Validate browser interactions
+        run: |
+          npm install --no-save --package-lock=false playwright@1.65.2
+          npx playwright install --with-deps chromium
+          python3 -m http.server 4011 --bind 127.0.0.1 --directory _site &
+          server_pid=$!
+          trap 'kill "$server_pid"' EXIT
+          curl --retry 5 --retry-connrefused --retry-delay 1 --fail --silent \
+            --output /dev/null http://127.0.0.1:4011/
+          node scripts/browser_smoke.mjs http://127.0.0.1:4011 "$RUNNER_TEMP/site-screenshots"
+
+      - name: Upload browser screenshots
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: site-screenshots
+          path: ${{ runner.temp }}/site-screenshots
+          if-no-files-found: ignore

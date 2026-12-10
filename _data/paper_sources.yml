@@ -115,6 +115,7 @@ papers:
     concept: 24217158
     bibtex_key: bragetti2026closurecausal
     research_line: Causal Laws & Antecedent Closure
+    alphaxiv: https://www.alphaxiv.org/abs/2611.closure-causal-antecedents
 
   # Approved by the author on 2026-11-22. The record also carries a LaTeX
   # source archive; only the single PDF is mirrored.
@@ -135,8 +136,7 @@ papers:
 
   # Approved by the author on 2026-12-01 (version 1.0, three authors). The record also carries a
   # LaTeX source archive; only the single PDF is mirrored. Discussed in the blog post
-  # /posts/two-facts-beyond-the-verdict/. alphaXiv copy checked on title, authors, version label,
-  # abstract and page count (not byte for byte).
+  # /posts/two-facts-beyond-the-verdict/. The alphaXiv PDF also matches the Zenodo bytes.
   - slug: verification-policies-semantic-decoding
     concept: 24470586
     bibtex_key: bragetti2026verification
@@ -149,6 +149,8 @@ papers:
   # (paper.pdf) is mirrored. alphaXiv PDF checked byte-identical to the Zenodo paper.pdf.
   - slug: dynamic-profiles-observer-system-interactions
     concept: 24726424
+    # Publicly reserved at Zenodo, but doi.org returned 404 on 2026-12-10.
+    concept_doi_pending: true
     pdf_file: paper.pdf
     bibtex_key: bragetti2026dynamicprofiles
     alphaxiv: https://www.alphaxiv.org/abs/2612.dynamic-profiles-observer-system-interactions

@@ -10,10 +10,15 @@
       page, hence <page url>/paper.pdf;
     - no journal / conference / institution tags: these are Zenodo
       preprints, working papers and reports, and none is invented.
-  citation_doi carries the concept DOI, the identifier IRIS Sapienza also
-  uses for these works, so all representations share one DOI.
+  Established records retain the concept DOI used for grouping.
+  When a concept DOI is reserved and does not resolve, use the exact
+  version DOI that identifies the publicly available PDF.
 {%- endcomment -%}
 {%- assign p = page -%}
+{%- assign doi = p.concept_doi -%}
+{%- if p.concept_doi_pending -%}
+  {%- assign doi = p.version_doi -%}
+{%- endif -%}
 {%- assign page_abs = p.url | absolute_url -%}
 {%- assign pdf_abs = p.url | append: p.pdf.file | absolute_url -%}
 <meta name="citation_title" content="{{ p.title | escape }}">
@@ -22,7 +27,7 @@
 {%- endfor %}
 <meta name="citation_publication_date" content="{{ p.publication_date | replace: '-', '/' }}">
 <meta name="citation_online_date" content="{{ p.online_date | replace: '-', '/' }}">
-<meta name="citation_doi" content="{{ p.concept_doi }}">
+<meta name="citation_doi" content="{{ doi }}">
 <meta name="citation_pdf_url" content="{{ pdf_abs }}">
 <meta name="citation_abstract_html_url" content="{{ page_abs }}">
 <meta name="citation_language" content="en">
@@ -57,8 +62,8 @@
   {%- if p.license == "cc-by-4.0" %}
   "license": "https://creativecommons.org/licenses/by/4.0/",
   {%- endif %}
-  "identifier": {"@type": "PropertyValue", "propertyID": "DOI", "value": {{ p.concept_doi | jsonify }}},
-  "sameAs": [{{ p.concept_doi | prepend: "https://doi.org/" | jsonify }}, {{ p.zenodo_record | prepend: "https://zenodo.org/records/" | jsonify }}],
+  "identifier": {"@type": "PropertyValue", "propertyID": "DOI", "value": {{ doi | jsonify }}},
+  "sameAs": [{{ doi | prepend: "https://doi.org/" | jsonify }}, {{ p.zenodo_record | prepend: "https://zenodo.org/records/" | jsonify }}],
   "publisher": {"@type": "Organization", "name": "Zenodo"},
   "encoding": {
     "@type": "MediaObject",

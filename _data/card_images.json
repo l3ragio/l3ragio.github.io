@@ -1,0 +1,47 @@
+{
+  "/assets/img/heroes/autoimmune-rationalization.png": {
+    "src": "/assets/img/cards/autoimmune-rationalization.png.webp",
+    "width": 768,
+    "height": 512
+  },
+  "/assets/img/heroes/closure-of-causal-antecedents.jpg": {
+    "src": "/assets/img/cards/closure-of-causal-antecedents.jpg.webp",
+    "width": 768,
+    "height": 432
+  },
+  "/assets/img/heroes/does-safe-ai-equal-safe-world.png": {
+    "src": "/assets/img/cards/does-safe-ai-equal-safe-world.png.webp",
+    "width": 768,
+    "height": 512
+  },
+  "/assets/img/heroes/gazelle-and-lion.jpg": {
+    "src": "/assets/img/cards/gazelle-and-lion.jpg.webp",
+    "width": 768,
+    "height": 403
+  },
+  "/assets/img/heroes/kipling-if-as-ltl.png": {
+    "src": "/assets/img/cards/kipling-if-as-ltl.png.webp",
+    "width": 768,
+    "height": 512
+  },
+  "/assets/img/heroes/misalignment-by-reaction.png": {
+    "src": "/assets/img/cards/misalignment-by-reaction.png.webp",
+    "width": 768,
+    "height": 512
+  },
+  "/assets/img/heroes/the-mask-is-the-person-v2.jpg": {
+    "src": "/assets/img/cards/the-mask-is-the-person-v2.jpg.webp",
+    "width": 768,
+    "height": 513
+  },
+  "/assets/img/heroes/to-be-or-to-game.png": {
+    "src": "/assets/img/cards/to-be-or-to-game.png.webp",
+    "width": 768,
+    "height": 432
+  },
+  "/assets/img/heroes/two-facts-beyond-the-verdict.jpg": {
+    "src": "/assets/img/cards/two-facts-beyond-the-verdict.jpg.webp",
+    "width": 768,
+    "height": 403
+  }
+}

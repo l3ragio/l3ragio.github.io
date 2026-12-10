@@ -1,0 +1,1715 @@
+{
+  "browser": "158.0.8127.108",
+  "lighthouse": {
+    "baseline-local": [
+      {
+        "name": "home",
+        "formFactor": "mobile",
+        "version": "12.8.2",
+        "scores": {
+          "performance": 0.69,
+          "accessibility": 0.94,
+          "best-practices": 1,
+          "seo": 1
+        },
+        "metrics": {
+          "first-contentful-paint": 3110.838,
+          "largest-contentful-paint": 18137.169250000003,
+          "speed-index": 3384.509351960569,
+          "total-blocking-time": 12.5,
+          "cumulative-layout-shift": 0.002827001461351181,
+          "mainthread-work-breakdown": 1845.795999999996,
+          "bootup-time": 658.888000000001,
+          "total-byte-weight": 17803870
+        },
+        "failures": [
+          "meta-viewport"
+        ],
+        "observedLcpMs": 830,
+        "throttling": {
+          "rttMs": 150,
+          "throughputKbps": 1638.4,
+          "requestLatencyMs": 562.5,
+          "downloadThroughputKbps": 1474.5600000000002,
+          "uploadThroughputKbps": 675,
+          "cpuSlowdownMultiplier": 4
+        },
+        "throttlingMethod": "simulate"
+      },
+      {
+        "name": "research",
+        "formFactor": "mobile",
+        "version": "12.8.2",
+        "scores": {
+          "performance": 0.78,
+          "accessibility": 0.86,
+          "best-practices": 1,
+          "seo": 1
+        },
+        "metrics": {
+          "first-contentful-paint": 2856.40447913563,
+          "largest-contentful-paint": 4657.411262444135,
+          "speed-index": 2856.40447913563,
+          "total-blocking-time": 22.5,
+          "cumulative-layout-shift": 0,
+          "mainthread-work-breakdown": 1580.3000000000156,
+          "bootup-time": 308.20399999999944,
+          "total-byte-weight": 1430702
+        },
+        "failures": [
+          "color-contrast",
+          "label-content-name-mismatch",
+          "link-name",
+          "meta-viewport"
+        ],
+        "observedLcpMs": 547,
+        "throttling": {
+          "rttMs": 150,
+          "throughputKbps": 1638.4,
+          "requestLatencyMs": 562.5,
+          "downloadThroughputKbps": 1474.5600000000002,
+          "uploadThroughputKbps": 675,
+          "cpuSlowdownMultiplier": 4
+        },
+        "throttlingMethod": "simulate"
+      },
+      {
+        "name": "paper",
+        "formFactor": "mobile",
+        "version": "12.8.2",
+        "scores": {
+          "performance": 0.84,
+          "accessibility": 0.95,
+          "best-practices": 1,
+          "seo": 1
+        },
+        "metrics": {
+          "first-contentful-paint": 2406.8606,
+          "largest-contentful-paint": 4057.91165,
+          "speed-index": 2406.8606,
+          "total-blocking-time": 14.500000000000455,
+          "cumulative-layout-shift": 0,
+          "mainthread-work-breakdown": 1317.8800000000012,
+          "bootup-time": 248.86399999999963,
+          "total-byte-weight": 1318690
+        },
+        "failures": [
+          "meta-viewport"
+        ],
+        "observedLcpMs": 536,
+        "throttling": {
+          "rttMs": 150,
+          "throughputKbps": 1638.4,
+          "requestLatencyMs": 562.5,
+          "downloadThroughputKbps": 1474.5600000000002,
+          "uploadThroughputKbps": 675,
+          "cpuSlowdownMultiplier": 4
+        },
+        "throttlingMethod": "simulate"
+      },
+      {
+        "name": "story",
+        "formFactor": "mobile",
+        "version": "12.8.2",
+        "scores": {
+          "performance": 0.68,
+          "accessibility": 0.84,
+          "best-practices": 1,
+          "seo": 1
+        },
+        "metrics": {
+          "first-contentful-paint": 2556.638186047805,
+          "largest-contentful-paint": 9307.023151165178,
+          "speed-index": 3089.632944031371,
+          "total-blocking-time": 8.5,
+          "cumulative-layout-shift": 0.1148183326090674,
+          "mainthread-work-breakdown": 1450.680000000003,
+          "bootup-time": 277.1999999999995,
+          "total-byte-weight": 3346074
+        },
+        "failures": [
+          "button-name",
+          "label-content-name-mismatch",
+          "link-name",
+          "meta-viewport"
+        ],
+        "observedLcpMs": 661,
+        "throttling": {
+          "rttMs": 150,
+          "throughputKbps": 1638.4,
+          "requestLatencyMs": 562.5,
+          "downloadThroughputKbps": 1474.5600000000002,
+          "uploadThroughputKbps": 675,
+          "cpuSlowdownMultiplier": 4
+        },
+        "throttlingMethod": "simulate"
+      },
+      {
+        "name": "home",
+        "formFactor": "desktop",
+        "version": "12.8.2",
+        "scores": {
+          "performance": 0.78,
+          "accessibility": 0.85,
+          "best-practices": 1,
+          "seo": 1
+        },
+        "metrics": {
+          "first-contentful-paint": 1282.0213767600846,
+          "largest-contentful-paint": 3200.5554876624087,
+          "speed-index": 1282.0213767600846,
+          "total-blocking-time": 0,
+          "cumulative-layout-shift": 0.0024984427179516773,
+          "mainthread-work-breakdown": 308.6289999999995,
+          "bootup-time": 65.35800000000008,
+          "total-byte-weight": 17805549
+        },
+        "failures": [
+          "color-contrast",
+          "meta-viewport",
+          "target-size"
+        ],
+        "observedLcpMs": 777,
+        "throttling": {
+          "rttMs": 40,
+          "throughputKbps": 10240,
+          "requestLatencyMs": 562.5,
+          "downloadThroughputKbps": 1474.5600000000002,
+          "uploadThroughputKbps": 675,
+          "cpuSlowdownMultiplier": 1
+        },
+        "throttlingMethod": "simulate"
+      },
+      {
+        "name": "research",
+        "formFactor": "desktop",
+        "version": "12.8.2",
+        "scores": {
+          "performance": 0.87,
+          "accessibility": 0.86,
+          "best-practices": 1,
+          "seo": 1
+        },
+        "metrics": {
+          "first-contentful-paint": 1374.7513308439525,
+          "largest-contentful-paint": 1906.978494398893,
+          "speed-index": 1374.7513308439525,
+          "total-blocking-time": 0,
+          "cumulative-layout-shift": 0.001362896500205191,
+          "mainthread-work-breakdown": 467.5150000000018,
+          "bootup-time": 98.31500000000004,
+          "total-byte-weight": 1432333
+        },
+        "failures": [
+          "color-contrast",
+          "label-content-name-mismatch",
+          "meta-viewport",
+          "target-size"
+        ],
+        "observedLcpMs": 734,
+        "throttling": {
+          "rttMs": 40,
+          "throughputKbps": 10240,
+          "requestLatencyMs": 562.5,
+          "downloadThroughputKbps": 1474.5600000000002,
+          "uploadThroughputKbps": 675,
+          "cpuSlowdownMultiplier": 1
+        },
+        "throttlingMethod": "simulate"
+      },
+      {
+        "name": "paper",
+        "formFactor": "desktop",
+        "version": "12.8.2",
+        "scores": {
+          "performance": 0.97,
+          "accessibility": 0.88,
+          "best-practices": 1,
+          "seo": 1
+        },
+        "metrics": {
+          "first-contentful-paint": 1031.8022,
+          "largest-contentful-paint": 1031.8022,
+          "speed-index": 1031.8022,
+          "total-blocking-time": 0,
+          "cumulative-layout-shift": 0.0020675683864265926,
+          "mainthread-work-breakdown": 281.83500000000015,
+          "bootup-time": 43.063999999999936,
+          "total-byte-weight": 1318733
+        },
+        "failures": [
+          "color-contrast",
+          "meta-viewport",
+          "target-size"
+        ],
+        "observedLcpMs": 533,
+        "throttling": {
+          "rttMs": 40,
+          "throughputKbps": 10240,
+          "requestLatencyMs": 562.5,
+          "downloadThroughputKbps": 1474.5600000000002,
+          "uploadThroughputKbps": 675,
+          "cpuSlowdownMultiplier": 1
+        },
+        "throttlingMethod": "simulate"
+      },
+      {
+        "name": "story",
+        "formFactor": "desktop",
+        "version": "12.8.2",
+        "scores": {
+          "performance": 0.73,
+          "accessibility": 0.9,
+          "best-practices": 1,
+          "seo": 1
+        },
+        "metrics": {
+          "first-contentful-paint": 1474.1660499999998,
+          "largest-contentful-paint": 2740.2104499999996,
+          "speed-index": 1474.1660499999998,
+          "total-blocking-time": 0,
+          "cumulative-layout-shift": 0.1562271283311532,
+          "mainthread-work-breakdown": 458.0540000000011,
+          "bootup-time": 126.30999999999992,
+          "total-byte-weight": 3346076
+        },
+        "failures": [
+          "color-contrast",
+          "label-content-name-mismatch",
+          "meta-viewport"
+        ],
+        "observedLcpMs": 859,
+        "throttling": {
+          "rttMs": 40,
+          "throughputKbps": 10240,
+          "requestLatencyMs": 562.5,
+          "downloadThroughputKbps": 1474.5600000000002,
+          "uploadThroughputKbps": 675,
+          "cpuSlowdownMultiplier": 1
+        },
+        "throttlingMethod": "simulate"
+      }
+    ],
+    "candidate-verified": [
+      {
+        "name": "home",
+        "formFactor": "mobile",
+        "version": "12.8.2",
+        "scores": {
+          "performance": 0.62,
+          "accessibility": 1,
+          "best-practices": 1,
+          "seo": 1
+        },
+        "metrics": {
+          "first-contentful-paint": 5167.8354,
+          "largest-contentful-paint": 10796.955399999999,
+          "speed-index": 5167.8354,
+          "total-blocking-time": 6,
+          "cumulative-layout-shift": 0.002827001461351181,
+          "mainthread-work-breakdown": 848.3320000000027,
+          "bootup-time": 165.96399999999971,
+          "total-byte-weight": 2308080
+        },
+        "failures": [],
+        "observedLcpMs": 734,
+        "throttling": {
+          "rttMs": 150,
+          "throughputKbps": 1638.4,
+          "requestLatencyMs": 562.5,
+          "downloadThroughputKbps": 1474.5600000000002,
+          "uploadThroughputKbps": 675,
+          "cpuSlowdownMultiplier": 4
+        },
+        "throttlingMethod": "simulate"
+      },
+      {
+        "name": "research",
+        "formFactor": "mobile",
+        "version": "12.8.2",
+        "scores": {
+          "performance": 0.68,
+          "accessibility": 1,
+          "best-practices": 1,
+          "seo": 1
+        },
+        "metrics": {
+          "first-contentful-paint": 4206.458879064032,
+          "largest-contentful-paint": 5935.124879064032,
+          "speed-index": 4206.458879064032,
+          "total-blocking-time": 4,
+          "cumulative-layout-shift": 0,
+          "mainthread-work-breakdown": 1056.2120000000034,
+          "bootup-time": 164.51999999999964,
+          "total-byte-weight": 1433959
+        },
+        "failures": [],
+        "observedLcpMs": 573,
+        "throttling": {
+          "rttMs": 150,
+          "throughputKbps": 1638.4,
+          "requestLatencyMs": 562.5,
+          "downloadThroughputKbps": 1474.5600000000002,
+          "uploadThroughputKbps": 675,
+          "cpuSlowdownMultiplier": 4
+        },
+        "throttlingMethod": "simulate"
+      },
+      {
+        "name": "paper",
+        "formFactor": "mobile",
+        "version": "12.8.2",
+        "scores": {
+          "performance": 0.84,
+          "accessibility": 1,
+          "best-practices": 1,
+          "seo": 1
+        },
+        "metrics": {
+          "first-contentful-paint": 2405.9444000000003,
+          "largest-contentful-paint": 3981.8075,
+          "speed-index": 2405.9444000000003,
+          "total-blocking-time": 1.5,
+          "cumulative-layout-shift": 0,
+          "mainthread-work-breakdown": 735.156,
+          "bootup-time": 151.11599999999976,
+          "total-byte-weight": 1312181
+        },
+        "failures": [],
+        "observedLcpMs": 485,
+        "throttling": {
+          "rttMs": 150,
+          "throughputKbps": 1638.4,
+          "requestLatencyMs": 562.5,
+          "downloadThroughputKbps": 1474.5600000000002,
+          "uploadThroughputKbps": 675,
+          "cpuSlowdownMultiplier": 4
+        },
+        "throttlingMethod": "simulate"
+      },
+      {
+        "name": "story",
+        "formFactor": "mobile",
+        "version": "12.8.2",
+        "scores": {
+          "performance": 0.61,
+          "accessibility": 1,
+          "best-practices": 1,
+          "seo": 1
+        },
+        "metrics": {
+          "first-contentful-paint": 5341.846647091985,
+          "largest-contentful-paint": 13723.73553458454,
+          "speed-index": 5341.846647091985,
+          "total-blocking-time": 4,
+          "cumulative-layout-shift": 0,
+          "mainthread-work-breakdown": 1007.3880000000009,
+          "bootup-time": 158.05999999999952,
+          "total-byte-weight": 3338502
+        },
+        "failures": [],
+        "observedLcpMs": 754,
+        "throttling": {
+          "rttMs": 150,
+          "throughputKbps": 1638.4,
+          "requestLatencyMs": 562.5,
+          "downloadThroughputKbps": 1474.5600000000002,
+          "uploadThroughputKbps": 675,
+          "cpuSlowdownMultiplier": 4
+        },
+        "throttlingMethod": "simulate"
+      },
+      {
+        "name": "home",
+        "formFactor": "desktop",
+        "version": "12.8.2",
+        "scores": {
+          "performance": 0.86,
+          "accessibility": 0.96,
+          "best-practices": 1,
+          "seo": 1
+        },
+        "metrics": {
+          "first-contentful-paint": 1313.0176999999999,
+          "largest-contentful-paint": 2085.6682,
+          "speed-index": 1313.0176999999999,
+          "total-blocking-time": 0,
+          "cumulative-layout-shift": 0.0014660995690981842,
+          "mainthread-work-breakdown": 258.6140000000002,
+          "bootup-time": 25.261999999999933,
+          "total-byte-weight": 2308097
+        },
+        "failures": [
+          "target-size"
+        ],
+        "observedLcpMs": 939,
+        "throttling": {
+          "rttMs": 40,
+          "throughputKbps": 10240,
+          "requestLatencyMs": 562.5,
+          "downloadThroughputKbps": 1474.5600000000002,
+          "uploadThroughputKbps": 675,
+          "cpuSlowdownMultiplier": 1
+        },
+        "throttlingMethod": "simulate"
+      },
+      {
+        "name": "research",
+        "formFactor": "desktop",
+        "version": "12.8.2",
+        "scores": {
+          "performance": 0.89,
+          "accessibility": 1,
+          "best-practices": 1,
+          "seo": 1
+        },
+        "metrics": {
+          "first-contentful-paint": 1344.2580423871157,
+          "largest-contentful-paint": 1665.9620423871158,
+          "speed-index": 1344.2580423871157,
+          "total-blocking-time": 0,
+          "cumulative-layout-shift": 0,
+          "mainthread-work-breakdown": 248.4670000000004,
+          "bootup-time": 22.67799999999996,
+          "total-byte-weight": 1433966
+        },
+        "failures": [],
+        "observedLcpMs": 714,
+        "throttling": {
+          "rttMs": 40,
+          "throughputKbps": 10240,
+          "requestLatencyMs": 562.5,
+          "downloadThroughputKbps": 1474.5600000000002,
+          "uploadThroughputKbps": 675,
+          "cpuSlowdownMultiplier": 1
+        },
+        "throttlingMethod": "simulate"
+      },
+      {
+        "name": "paper",
+        "formFactor": "desktop",
+        "version": "12.8.2",
+        "scores": {
+          "performance": 0.97,
+          "accessibility": 1,
+          "best-practices": 1,
+          "seo": 1
+        },
+        "metrics": {
+          "first-contentful-paint": 1019.6868000000001,
+          "largest-contentful-paint": 1019.6868000000001,
+          "speed-index": 1019.6868000000001,
+          "total-blocking-time": 0,
+          "cumulative-layout-shift": 0,
+          "mainthread-work-breakdown": 184.97000000000037,
+          "bootup-time": 22.815999999999956,
+          "total-byte-weight": 1311695
+        },
+        "failures": [],
+        "observedLcpMs": 483,
+        "throttling": {
+          "rttMs": 40,
+          "throughputKbps": 10240,
+          "requestLatencyMs": 562.5,
+          "downloadThroughputKbps": 1474.5600000000002,
+          "uploadThroughputKbps": 675,
+          "cpuSlowdownMultiplier": 1
+        },
+        "throttlingMethod": "simulate"
+      },
+      {
+        "name": "story",
+        "formFactor": "desktop",
+        "version": "12.8.2",
+        "scores": {
+          "performance": 0.78,
+          "accessibility": 1,
+          "best-practices": 1,
+          "seo": 1
+        },
+        "metrics": {
+          "first-contentful-paint": 1517.2792,
+          "largest-contentful-paint": 2719.2240999999995,
+          "speed-index": 1585.5897109993261,
+          "total-blocking-time": 0,
+          "cumulative-layout-shift": 0.04973791368498,
+          "mainthread-work-breakdown": 292.93900000000025,
+          "bootup-time": 27.449999999999953,
+          "total-byte-weight": 3338487
+        },
+        "failures": [],
+        "observedLcpMs": 917,
+        "throttling": {
+          "rttMs": 40,
+          "throughputKbps": 10240,
+          "requestLatencyMs": 562.5,
+          "downloadThroughputKbps": 1474.5600000000002,
+          "uploadThroughputKbps": 675,
+          "cpuSlowdownMultiplier": 1
+        },
+        "throttlingMethod": "simulate"
+      }
+    ],
+    "baseline": [
+      {
+        "name": "home",
+        "formFactor": "mobile",
+        "version": "12.8.2",
+        "scores": {
+          "performance": 0.72,
+          "accessibility": 0.94,
+          "best-practices": 1,
+          "seo": 1
+        },
+        "metrics": {
+          "first-contentful-paint": 2488.1295000000005,
+          "largest-contentful-paint": 8934.437,
+          "speed-index": 2699.566887999522,
+          "total-blocking-time": 11.5,
+          "cumulative-layout-shift": 0.00039444594187474275,
+          "mainthread-work-breakdown": 2231.2359999999685,
+          "bootup-time": 365.78399999999965,
+          "total-byte-weight": 17439046
+        },
+        "failures": [
+          "meta-viewport"
+        ],
+        "observedLcpMs": 1452,
+        "throttling": {
+          "rttMs": 150,
+          "throughputKbps": 1638.4,
+          "requestLatencyMs": 562.5,
+          "downloadThroughputKbps": 1474.5600000000002,
+          "uploadThroughputKbps": 675,
+          "cpuSlowdownMultiplier": 4
+        },
+        "throttlingMethod": "simulate"
+      },
+      {
+        "name": "research",
+        "formFactor": "mobile",
+        "version": "12.8.2",
+        "scores": {
+          "performance": 0.86,
+          "accessibility": 0.86,
+          "best-practices": 1,
+          "seo": 1
+        },
+        "metrics": {
+          "first-contentful-paint": 2598.893,
+          "largest-contentful-paint": 3704.7400000000002,
+          "speed-index": 2791.1589037578556,
+          "total-blocking-time": 15,
+          "cumulative-layout-shift": 0,
+          "mainthread-work-breakdown": 1495.9800000000125,
+          "bootup-time": 273.7759999999994,
+          "total-byte-weight": 1000828
+        },
+        "failures": [
+          "color-contrast",
+          "label-content-name-mismatch",
+          "link-name",
+          "meta-viewport"
+        ],
+        "observedLcpMs": 826,
+        "throttling": {
+          "rttMs": 150,
+          "throughputKbps": 1638.4,
+          "requestLatencyMs": 562.5,
+          "downloadThroughputKbps": 1474.5600000000002,
+          "uploadThroughputKbps": 675,
+          "cpuSlowdownMultiplier": 4
+        },
+        "throttlingMethod": "simulate"
+      },
+      {
+        "name": "paper",
+        "formFactor": "mobile",
+        "version": "12.8.2",
+        "scores": {
+          "performance": 0.86,
+          "accessibility": 0.95,
+          "best-practices": 1,
+          "seo": 1
+        },
+        "metrics": {
+          "first-contentful-paint": 2230.6410000000005,
+          "largest-contentful-paint": 3373.7645,
+          "speed-index": 2854.95670788854,
+          "total-blocking-time": 181.39824999999928,
+          "cumulative-layout-shift": 0,
+          "mainthread-work-breakdown": 1910.823999999997,
+          "bootup-time": 536.4560000000004,
+          "total-byte-weight": 950004
+        },
+        "failures": [
+          "meta-viewport"
+        ],
+        "observedLcpMs": 1114,
+        "throttling": {
+          "rttMs": 150,
+          "throughputKbps": 1638.4,
+          "requestLatencyMs": 562.5,
+          "downloadThroughputKbps": 1474.5600000000002,
+          "uploadThroughputKbps": 675,
+          "cpuSlowdownMultiplier": 4
+        },
+        "throttlingMethod": "simulate"
+      },
+      {
+        "name": "story",
+        "formFactor": "mobile",
+        "version": "12.8.2",
+        "scores": {
+          "performance": 0.76,
+          "accessibility": 0.84,
+          "best-practices": 1,
+          "seo": 1
+        },
+        "metrics": {
+          "first-contentful-paint": 2242.3285,
+          "largest-contentful-paint": 5802.698,
+          "speed-index": 2726.6028150435804,
+          "total-blocking-time": 11,
+          "cumulative-layout-shift": 0,
+          "mainthread-work-breakdown": 1818.8879999999995,
+          "bootup-time": 288.80799999999965,
+          "total-byte-weight": 2957602
+        },
+        "failures": [
+          "button-name",
+          "label-content-name-mismatch",
+          "link-name",
+          "meta-viewport"
+        ],
+        "observedLcpMs": 881,
+        "throttling": {
+          "rttMs": 150,
+          "throughputKbps": 1638.4,
+          "requestLatencyMs": 562.5,
+          "downloadThroughputKbps": 1474.5600000000002,
+          "uploadThroughputKbps": 675,
+          "cpuSlowdownMultiplier": 4
+        },
+        "throttlingMethod": "simulate"
+      },
+      {
+        "name": "home",
+        "formFactor": "desktop",
+        "version": "12.8.2",
+        "scores": {
+          "performance": 0.87,
+          "accessibility": 0.85,
+          "best-practices": 1,
+          "seo": 1
+        },
+        "metrics": {
+          "first-contentful-paint": 1372.97,
+          "largest-contentful-paint": 1815.589,
+          "speed-index": 1409.305342669204,
+          "total-blocking-time": 0,
+          "cumulative-layout-shift": 0.0024984427179516773,
+          "mainthread-work-breakdown": 545.5419999999922,
+          "bootup-time": 76.158,
+          "total-byte-weight": 17439319
+        },
+        "failures": [
+          "color-contrast",
+          "meta-viewport",
+          "target-size"
+        ],
+        "observedLcpMs": 1191,
+        "throttling": {
+          "rttMs": 40,
+          "throughputKbps": 10240,
+          "requestLatencyMs": 562.5,
+          "downloadThroughputKbps": 1474.5600000000002,
+          "uploadThroughputKbps": 675,
+          "cpuSlowdownMultiplier": 1
+        },
+        "throttlingMethod": "simulate"
+      },
+      {
+        "name": "research",
+        "formFactor": "desktop",
+        "version": "12.8.2",
+        "scores": {
+          "performance": 0.86,
+          "accessibility": 0.86,
+          "best-practices": 1,
+          "seo": 1
+        },
+        "metrics": {
+          "first-contentful-paint": 1552.4095000000002,
+          "largest-contentful-paint": 1797.7705,
+          "speed-index": 1552.4095000000002,
+          "total-blocking-time": 0,
+          "cumulative-layout-shift": 0.001345480147737766,
+          "mainthread-work-breakdown": 443.10599999999795,
+          "bootup-time": 95.48200000000028,
+          "total-byte-weight": 1001269
+        },
+        "failures": [
+          "color-contrast",
+          "label-content-name-mismatch",
+          "meta-viewport",
+          "target-size"
+        ],
+        "observedLcpMs": 910,
+        "throttling": {
+          "rttMs": 40,
+          "throughputKbps": 10240,
+          "requestLatencyMs": 562.5,
+          "downloadThroughputKbps": 1474.5600000000002,
+          "uploadThroughputKbps": 675,
+          "cpuSlowdownMultiplier": 1
+        },
+        "throttlingMethod": "simulate"
+      },
+      {
+        "name": "paper",
+        "formFactor": "desktop",
+        "version": "12.8.2",
+        "scores": {
+          "performance": 0.97,
+          "accessibility": 0.88,
+          "best-practices": 1,
+          "seo": 1
+        },
+        "metrics": {
+          "first-contentful-paint": 945.7845000000001,
+          "largest-contentful-paint": 1041.412,
+          "speed-index": 973.4350950047738,
+          "total-blocking-time": 0,
+          "cumulative-layout-shift": 0.0018512679863034783,
+          "mainthread-work-breakdown": 269.0560000000003,
+          "bootup-time": 49.3769999999999,
+          "total-byte-weight": 950007
+        },
+        "failures": [
+          "color-contrast",
+          "meta-viewport",
+          "target-size"
+        ],
+        "observedLcpMs": 679,
+        "throttling": {
+          "rttMs": 40,
+          "throughputKbps": 10240,
+          "requestLatencyMs": 562.5,
+          "downloadThroughputKbps": 1474.5600000000002,
+          "uploadThroughputKbps": 675,
+          "cpuSlowdownMultiplier": 1
+        },
+        "throttlingMethod": "simulate"
+      },
+      {
+        "name": "story",
+        "formFactor": "desktop",
+        "version": "12.8.2",
+        "scores": {
+          "performance": 0.76,
+          "accessibility": 0.9,
+          "best-practices": 1,
+          "seo": 1
+        },
+        "metrics": {
+          "first-contentful-paint": 1532.1574999999998,
+          "largest-contentful-paint": 2233.0879999999997,
+          "speed-index": 1570.428396560441,
+          "total-blocking-time": 23,
+          "cumulative-layout-shift": 0.15490866163947875,
+          "mainthread-work-breakdown": 566.0360000000005,
+          "bootup-time": 146.97800000000007,
+          "total-byte-weight": 2957670
+        },
+        "failures": [
+          "color-contrast",
+          "label-content-name-mismatch",
+          "meta-viewport"
+        ],
+        "observedLcpMs": 1294,
+        "throttling": {
+          "rttMs": 40,
+          "throughputKbps": 10240,
+          "requestLatencyMs": 562.5,
+          "downloadThroughputKbps": 1474.5600000000002,
+          "uploadThroughputKbps": 675,
+          "cpuSlowdownMultiplier": 1
+        },
+        "throttlingMethod": "simulate"
+      }
+    ]
+  },
+  "scrollTrace": {
+    "deployedBaseline": [
+      {
+        "name": "home",
+        "variant": "normal",
+        "stats": {
+          "FunctionCall": {
+            "count": 553,
+            "duration": 172
+          },
+          "Layout": {
+            "count": 0,
+            "duration": 0
+          },
+          "Paint": {
+            "count": 3,
+            "duration": 6
+          },
+          "UpdateLayoutTree": {
+            "count": 1,
+            "duration": 1
+          },
+          "MajorGC": {
+            "count": 0,
+            "duration": 0
+          },
+          "FireAnimationFrame": {
+            "count": 286,
+            "duration": 151
+          }
+        },
+        "idle": {
+          "count": 51,
+          "over25ms": 0,
+          "p95": 20.199999999999818,
+          "max": 20.199999999999818
+        },
+        "scroll": {
+          "count": 90,
+          "over25ms": 0,
+          "p95": 20.199999999999818,
+          "max": 20.300000000000182
+        },
+        "idleClears": 52,
+        "idleStrokes": 728,
+        "scrollClears": 91,
+        "scrollStrokes": 1274,
+        "canvasBackingPixels": 329160,
+        "longTasks": []
+      },
+      {
+        "name": "home",
+        "variant": "no-orbs",
+        "stats": {
+          "FunctionCall": {
+            "count": 321,
+            "duration": 123
+          },
+          "Layout": {
+            "count": 0,
+            "duration": 0
+          },
+          "Paint": {
+            "count": 3,
+            "duration": 7
+          },
+          "UpdateLayoutTree": {
+            "count": 1,
+            "duration": 1
+          },
+          "MajorGC": {
+            "count": 0,
+            "duration": 0
+          },
+          "FireAnimationFrame": {
+            "count": 143,
+            "duration": 96
+          }
+        },
+        "idle": {
+          "count": 51,
+          "over25ms": 0,
+          "p95": 20.100000000000364,
+          "max": 20.19999999999891
+        },
+        "scroll": {
+          "count": 90,
+          "over25ms": 0,
+          "p95": 20.100000000000364,
+          "max": 20.19999999999891
+        },
+        "idleClears": 0,
+        "idleStrokes": 0,
+        "scrollClears": 0,
+        "scrollStrokes": 0,
+        "canvasBackingPixels": null,
+        "longTasks": []
+      },
+      {
+        "name": "research",
+        "variant": "normal",
+        "stats": {
+          "FunctionCall": {
+            "count": 552,
+            "duration": 182
+          },
+          "Layout": {
+            "count": 0,
+            "duration": 0
+          },
+          "Paint": {
+            "count": 3,
+            "duration": 7
+          },
+          "UpdateLayoutTree": {
+            "count": 1,
+            "duration": 2
+          },
+          "MajorGC": {
+            "count": 0,
+            "duration": 0
+          },
+          "FireAnimationFrame": {
+            "count": 276,
+            "duration": 145
+          }
+        },
+        "idle": {
+          "count": 50,
+          "over25ms": 0,
+          "p95": 20.09999999999991,
+          "max": 20.100000000000364
+        },
+        "scroll": {
+          "count": 86,
+          "over25ms": 1,
+          "p95": 20.199999999999818,
+          "max": 100
+        },
+        "idleClears": 51,
+        "idleStrokes": 714,
+        "scrollClears": 87,
+        "scrollStrokes": 1218,
+        "canvasBackingPixels": 329160,
+        "longTasks": []
+      },
+      {
+        "name": "research",
+        "variant": "no-orbs",
+        "stats": {
+          "FunctionCall": {
+            "count": 341,
+            "duration": 175
+          },
+          "Layout": {
+            "count": 0,
+            "duration": 0
+          },
+          "Paint": {
+            "count": 3,
+            "duration": 15
+          },
+          "UpdateLayoutTree": {
+            "count": 1,
+            "duration": 4
+          },
+          "MajorGC": {
+            "count": 0,
+            "duration": 0
+          },
+          "FireAnimationFrame": {
+            "count": 142,
+            "duration": 120
+          }
+        },
+        "idle": {
+          "count": 50,
+          "over25ms": 0,
+          "p95": 20.09999999999991,
+          "max": 20.09999999999991
+        },
+        "scroll": {
+          "count": 90,
+          "over25ms": 0,
+          "p95": 20.100000000000364,
+          "max": 20.200000000000728
+        },
+        "idleClears": 0,
+        "idleStrokes": 0,
+        "scrollClears": 0,
+        "scrollStrokes": 0,
+        "canvasBackingPixels": null,
+        "longTasks": []
+      },
+      {
+        "name": "story",
+        "variant": "normal",
+        "stats": {
+          "FunctionCall": {
+            "count": 746,
+            "duration": 748
+          },
+          "Layout": {
+            "count": 2,
+            "duration": 6
+          },
+          "Paint": {
+            "count": 15,
+            "duration": 24
+          },
+          "UpdateLayoutTree": {
+            "count": 143,
+            "duration": 400
+          },
+          "MajorGC": {
+            "count": 0,
+            "duration": 0
+          },
+          "FireAnimationFrame": {
+            "count": 284,
+            "duration": 305
+          }
+        },
+        "idle": {
+          "count": 51,
+          "over25ms": 0,
+          "p95": 20.09999999999991,
+          "max": 20.199999999999818
+        },
+        "scroll": {
+          "count": 89,
+          "over25ms": 1,
+          "p95": 20.100000000000364,
+          "max": 39.899999999999636
+        },
+        "idleClears": 52,
+        "idleStrokes": 728,
+        "scrollClears": 90,
+        "scrollStrokes": 1260,
+        "canvasBackingPixels": 329160,
+        "longTasks": []
+      },
+      {
+        "name": "story",
+        "variant": "no-orbs",
+        "stats": {
+          "FunctionCall": {
+            "count": 520,
+            "duration": 471
+          },
+          "Layout": {
+            "count": 2,
+            "duration": 5
+          },
+          "Paint": {
+            "count": 13,
+            "duration": 10
+          },
+          "UpdateLayoutTree": {
+            "count": 143,
+            "duration": 338
+          },
+          "MajorGC": {
+            "count": 0,
+            "duration": 0
+          },
+          "FireAnimationFrame": {
+            "count": 142,
+            "duration": 105
+          }
+        },
+        "idle": {
+          "count": 50,
+          "over25ms": 0,
+          "p95": 20.09999999999991,
+          "max": 20.199999999999818
+        },
+        "scroll": {
+          "count": 90,
+          "over25ms": 0,
+          "p95": 20.100000000000364,
+          "max": 20.200000000000728
+        },
+        "idleClears": 0,
+        "idleStrokes": 0,
+        "scrollClears": 0,
+        "scrollStrokes": 0,
+        "canvasBackingPixels": null,
+        "longTasks": []
+      }
+    ],
+    "localBaseline": [
+      {
+        "name": "home",
+        "variant": "normal",
+        "stats": {
+          "FunctionCall": {
+            "count": 579,
+            "duration": 191
+          },
+          "Layout": {
+            "count": 0,
+            "duration": 0
+          },
+          "Paint": {
+            "count": 3,
+            "duration": 12
+          },
+          "UpdateLayoutTree": {
+            "count": 1,
+            "duration": 2
+          },
+          "MajorGC": {
+            "count": 0,
+            "duration": 0
+          },
+          "FireAnimationFrame": {
+            "count": 288,
+            "duration": 154
+          }
+        },
+        "idle": {
+          "count": 51,
+          "over25ms": 0,
+          "p95": 20.09999999999991,
+          "max": 20.199999999999818
+        },
+        "scroll": {
+          "count": 91,
+          "over25ms": 0,
+          "p95": 20.199999999999818,
+          "max": 20.299999999999727
+        },
+        "idleClears": 52,
+        "idleStrokes": 728,
+        "scrollClears": 92,
+        "scrollStrokes": 1288,
+        "canvasBackingPixels": 329160,
+        "longTasks": []
+      },
+      {
+        "name": "home",
+        "variant": "no-orbs",
+        "stats": {
+          "FunctionCall": {
+            "count": 343,
+            "duration": 118
+          },
+          "Layout": {
+            "count": 0,
+            "duration": 0
+          },
+          "Paint": {
+            "count": 3,
+            "duration": 8
+          },
+          "UpdateLayoutTree": {
+            "count": 1,
+            "duration": 2
+          },
+          "MajorGC": {
+            "count": 0,
+            "duration": 0
+          },
+          "FireAnimationFrame": {
+            "count": 143,
+            "duration": 81
+          }
+        },
+        "idle": {
+          "count": 51,
+          "over25ms": 0,
+          "p95": 20.09999999999991,
+          "max": 20.100000000000136
+        },
+        "scroll": {
+          "count": 90,
+          "over25ms": 0,
+          "p95": 20.100000000000364,
+          "max": 20.200000000000273
+        },
+        "idleClears": 0,
+        "idleStrokes": 0,
+        "scrollClears": 0,
+        "scrollStrokes": 0,
+        "canvasBackingPixels": null,
+        "longTasks": []
+      },
+      {
+        "name": "research",
+        "variant": "normal",
+        "stats": {
+          "FunctionCall": {
+            "count": 559,
+            "duration": 140
+          },
+          "Layout": {
+            "count": 0,
+            "duration": 0
+          },
+          "Paint": {
+            "count": 3,
+            "duration": 7
+          },
+          "UpdateLayoutTree": {
+            "count": 1,
+            "duration": 2
+          },
+          "MajorGC": {
+            "count": 0,
+            "duration": 0
+          },
+          "FireAnimationFrame": {
+            "count": 281,
+            "duration": 113
+          }
+        },
+        "idle": {
+          "count": 51,
+          "over25ms": 0,
+          "p95": 20.100000000000364,
+          "max": 20.200000000000273
+        },
+        "scroll": {
+          "count": 87,
+          "over25ms": 1,
+          "p95": 20.199999999999818,
+          "max": 79.90000000000009
+        },
+        "idleClears": 52,
+        "idleStrokes": 728,
+        "scrollClears": 88,
+        "scrollStrokes": 1232,
+        "canvasBackingPixels": 329160,
+        "longTasks": []
+      },
+      {
+        "name": "research",
+        "variant": "no-orbs",
+        "stats": {
+          "FunctionCall": {
+            "count": 344,
+            "duration": 74
+          },
+          "Layout": {
+            "count": 0,
+            "duration": 0
+          },
+          "Paint": {
+            "count": 3,
+            "duration": 6
+          },
+          "UpdateLayoutTree": {
+            "count": 1,
+            "duration": 1
+          },
+          "MajorGC": {
+            "count": 0,
+            "duration": 0
+          },
+          "FireAnimationFrame": {
+            "count": 143,
+            "duration": 49
+          }
+        },
+        "idle": {
+          "count": 50,
+          "over25ms": 0,
+          "p95": 20.199999999999818,
+          "max": 20.199999999999818
+        },
+        "scroll": {
+          "count": 91,
+          "over25ms": 0,
+          "p95": 20.200000000000728,
+          "max": 20.300000000000182
+        },
+        "idleClears": 0,
+        "idleStrokes": 0,
+        "scrollClears": 0,
+        "scrollStrokes": 0,
+        "canvasBackingPixels": null,
+        "longTasks": []
+      },
+      {
+        "name": "story",
+        "variant": "normal",
+        "stats": {
+          "FunctionCall": {
+            "count": 753,
+            "duration": 308
+          },
+          "Layout": {
+            "count": 2,
+            "duration": 3
+          },
+          "Paint": {
+            "count": 13,
+            "duration": 9
+          },
+          "UpdateLayoutTree": {
+            "count": 144,
+            "duration": 157
+          },
+          "MajorGC": {
+            "count": 0,
+            "duration": 0
+          },
+          "FireAnimationFrame": {
+            "count": 286,
+            "duration": 145
+          }
+        },
+        "idle": {
+          "count": 51,
+          "over25ms": 0,
+          "p95": 20.200000000000273,
+          "max": 20.300000000000182
+        },
+        "scroll": {
+          "count": 90,
+          "over25ms": 0,
+          "p95": 20.199999999999818,
+          "max": 20.200000000000273
+        },
+        "idleClears": 52,
+        "idleStrokes": 728,
+        "scrollClears": 91,
+        "scrollStrokes": 1274,
+        "canvasBackingPixels": 329160,
+        "longTasks": []
+      },
+      {
+        "name": "story",
+        "variant": "no-orbs",
+        "stats": {
+          "FunctionCall": {
+            "count": 526,
+            "duration": 240
+          },
+          "Layout": {
+            "count": 1,
+            "duration": 2
+          },
+          "Paint": {
+            "count": 11,
+            "duration": 6
+          },
+          "UpdateLayoutTree": {
+            "count": 144,
+            "duration": 156
+          },
+          "MajorGC": {
+            "count": 0,
+            "duration": 0
+          },
+          "FireAnimationFrame": {
+            "count": 143,
+            "duration": 52
+          }
+        },
+        "idle": {
+          "count": 50,
+          "over25ms": 0,
+          "p95": 20.100000000000136,
+          "max": 20.199999999999818
+        },
+        "scroll": {
+          "count": 91,
+          "over25ms": 0,
+          "p95": 20.100000000000364,
+          "max": 20.199999999999818
+        },
+        "idleClears": 0,
+        "idleStrokes": 0,
+        "scrollClears": 0,
+        "scrollStrokes": 0,
+        "canvasBackingPixels": null,
+        "longTasks": []
+      }
+    ],
+    "candidateStaticBackground": [
+      {
+        "name": "home",
+        "variant": "normal",
+        "stats": {
+          "FunctionCall": {
+            "count": 343,
+            "duration": 275
+          },
+          "Layout": {
+            "count": 3,
+            "duration": 6
+          },
+          "Paint": {
+            "count": 4,
+            "duration": 13
+          },
+          "UpdateLayoutTree": {
+            "count": 143,
+            "duration": 170
+          },
+          "MajorGC": {
+            "count": 0,
+            "duration": 0
+          },
+          "FireAnimationFrame": {
+            "count": 142,
+            "duration": 94
+          }
+        },
+        "idle": {
+          "count": 50,
+          "over25ms": 0,
+          "p95": 20.199999999999818,
+          "max": 20.199999999999818
+        },
+        "scroll": {
+          "count": 90,
+          "over25ms": 0,
+          "p95": 20.100000000000364,
+          "max": 20.200000000000273
+        },
+        "idleClears": 0,
+        "idleStrokes": 0,
+        "scrollClears": 0,
+        "scrollStrokes": 0,
+        "canvasBackingPixels": null,
+        "longTasks": []
+      },
+      {
+        "name": "home",
+        "variant": "no-orbs",
+        "stats": {
+          "FunctionCall": {
+            "count": 343,
+            "duration": 175
+          },
+          "Layout": {
+            "count": 3,
+            "duration": 3
+          },
+          "Paint": {
+            "count": 4,
+            "duration": 6
+          },
+          "UpdateLayoutTree": {
+            "count": 144,
+            "duration": 115
+          },
+          "MajorGC": {
+            "count": 0,
+            "duration": 0
+          },
+          "FireAnimationFrame": {
+            "count": 143,
+            "duration": 60
+          }
+        },
+        "idle": {
+          "count": 51,
+          "over25ms": 0,
+          "p95": 20.100000000000364,
+          "max": 20.200000000000273
+        },
+        "scroll": {
+          "count": 90,
+          "over25ms": 0,
+          "p95": 20.100000000000364,
+          "max": 20.300000000000182
+        },
+        "idleClears": 0,
+        "idleStrokes": 0,
+        "scrollClears": 0,
+        "scrollStrokes": 0,
+        "canvasBackingPixels": null,
+        "longTasks": []
+      },
+      {
+        "name": "research",
+        "variant": "normal",
+        "stats": {
+          "FunctionCall": {
+            "count": 318,
+            "duration": 110
+          },
+          "Layout": {
+            "count": 0,
+            "duration": 0
+          },
+          "Paint": {
+            "count": 3,
+            "duration": 4
+          },
+          "UpdateLayoutTree": {
+            "count": 1,
+            "duration": 1
+          },
+          "MajorGC": {
+            "count": 0,
+            "duration": 0
+          },
+          "FireAnimationFrame": {
+            "count": 134,
+            "duration": 80
+          }
+        },
+        "idle": {
+          "count": 50,
+          "over25ms": 0,
+          "p95": 20.100000000000364,
+          "max": 20.200000000000273
+        },
+        "scroll": {
+          "count": 82,
+          "over25ms": 2,
+          "p95": 20.100000000000364,
+          "max": 119.79999999999973
+        },
+        "idleClears": 0,
+        "idleStrokes": 0,
+        "scrollClears": 0,
+        "scrollStrokes": 0,
+        "canvasBackingPixels": null,
+        "longTasks": []
+      },
+      {
+        "name": "research",
+        "variant": "no-orbs",
+        "stats": {
+          "FunctionCall": {
+            "count": 345,
+            "duration": 91
+          },
+          "Layout": {
+            "count": 0,
+            "duration": 0
+          },
+          "Paint": {
+            "count": 3,
+            "duration": 5
+          },
+          "UpdateLayoutTree": {
+            "count": 1,
+            "duration": 2
+          },
+          "MajorGC": {
+            "count": 0,
+            "duration": 0
+          },
+          "FireAnimationFrame": {
+            "count": 144,
+            "duration": 65
+          }
+        },
+        "idle": {
+          "count": 51,
+          "over25ms": 0,
+          "p95": 20.100000000000136,
+          "max": 20.199999999999818
+        },
+        "scroll": {
+          "count": 91,
+          "over25ms": 0,
+          "p95": 20.09999999999991,
+          "max": 20.199999999999818
+        },
+        "idleClears": 0,
+        "idleStrokes": 0,
+        "scrollClears": 0,
+        "scrollStrokes": 0,
+        "canvasBackingPixels": null,
+        "longTasks": []
+      },
+      {
+        "name": "story",
+        "variant": "normal",
+        "stats": {
+          "FunctionCall": {
+            "count": 527,
+            "duration": 395
+          },
+          "Layout": {
+            "count": 2,
+            "duration": 4
+          },
+          "Paint": {
+            "count": 15,
+            "duration": 14
+          },
+          "UpdateLayoutTree": {
+            "count": 145,
+            "duration": 268
+          },
+          "MajorGC": {
+            "count": 0,
+            "duration": 0
+          },
+          "FireAnimationFrame": {
+            "count": 144,
+            "duration": 80
+          }
+        },
+        "idle": {
+          "count": 51,
+          "over25ms": 0,
+          "p95": 20.100000000000136,
+          "max": 20.100000000000136
+        },
+        "scroll": {
+          "count": 91,
+          "over25ms": 0,
+          "p95": 20.100000000000364,
+          "max": 20.200000000000728
+        },
+        "idleClears": 0,
+        "idleStrokes": 0,
+        "scrollClears": 0,
+        "scrollStrokes": 0,
+        "canvasBackingPixels": null,
+        "longTasks": []
+      },
+      {
+        "name": "story",
+        "variant": "no-orbs",
+        "stats": {
+          "FunctionCall": {
+            "count": 521,
+            "duration": 246
+          },
+          "Layout": {
+            "count": 1,
+            "duration": 1
+          },
+          "Paint": {
+            "count": 11,
+            "duration": 5
+          },
+          "UpdateLayoutTree": {
+            "count": 143,
+            "duration": 190
+          },
+          "MajorGC": {
+            "count": 0,
+            "duration": 0
+          },
+          "FireAnimationFrame": {
+            "count": 142,
+            "duration": 52
+          }
+        },
+        "idle": {
+          "count": 50,
+          "over25ms": 0,
+          "p95": 20.100000000000136,
+          "max": 20.199999999999818
+        },
+        "scroll": {
+          "count": 90,
+          "over25ms": 0,
+          "p95": 20.100000000000364,
+          "max": 20.200000000000273
+        },
+        "idleClears": 0,
+        "idleStrokes": 0,
+        "scrollClears": 0,
+        "scrollStrokes": 0,
+        "canvasBackingPixels": null,
+        "longTasks": []
+      }
+    ]
+  }
+}

@@ -48,15 +48,10 @@ html[data-mode="light"] {
   }
 }
 
-// Orbs canvas spans the full viewport (default). The sidebar's solid
-// var(--sidebar-bg) plus the strengthened border-right below already
-// mask the canvas behind the sidebar, and pulling the social icons
-// inward avoids the visual ambiguity at the seam. Letting the canvas
-// span 100vw means orbs naturally distribute across both the article
-// and the right TOC column - the user wants the atmospheric
-// background visible under the right column too, not capped at it.
-
 #sidebar {
+  --site-title-color: var(--text-heading);
+  --sidebar-muted-color: var(--text-muted);
+
   // border-strong (rgba 148,163,184,0.20) instead of border-subtle
   // (0.10) so the sidebar's right edge reads as a clean separator
   // even when the orbs background pulses near it.
@@ -200,10 +195,9 @@ html[data-mode="light"] {
     width: 100%;
     max-width: 100%;
     padding: var(--space-2) var(--space-2) var(--space-3) !important;
-    // Backstop only. With border-box + wrap nothing should reach this,
-    // but clipping inside the sidebar is a far better failure than
-    // spilling over the article column.
-    overflow: hidden;
+    @media (max-width: 991.98px) {
+      --sb-icon: 2.25rem;
+    }
 
     // 220px sidebar (992-1649px, see _layout.scss) has a 188px content
     // box, which six 28px buttons overflow by 20px -- they wrapped to
@@ -404,5 +398,62 @@ html[data-mode="light"] {
   // mobile search overlay is open.
   #topbar #search-cancel {
     display: none !important;
+  }
+}
+
+@media (max-width: 849.98px) {
+  // A closed drawer should also be out of the keyboard tab order.
+  body:not([sidebar-display]) #sidebar {
+    visibility: hidden;
+  }
+
+  #topbar #sidebar-trigger,
+  #topbar #search-trigger {
+    min-width: 2.75rem;
+    min-height: 2.75rem;
+    margin-inline: 0;
+    border-radius: var(--radius-sm);
+    background: transparent;
+    color: var(--text-primary);
+
+    &:hover,
+    &:focus-visible {
+      background: var(--accent-soft);
+      color: var(--accent);
+    }
+  }
+
+  #topbar #topbar-title {
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+}
+
+// Chirpy's search and drawer scripts toggle these classes at runtime.
+#topbar .d-none,
+#mask.d-none,
+#search-hints.d-none,
+#main-wrapper > .container > .row.d-none {
+  display: none !important;
+}
+
+#search-result-wrapper:not(.d-none),
+#search-results {
+  display: flex;
+}
+
+@media (max-width: 849.98px) {
+  #topbar #search.d-flex {
+    display: flex;
+    min-width: 0;
+    margin-inline: 0 !important;
+  }
+
+  #topbar #search-cancel.d-block {
+    display: block;
+    min-height: 2.75rem;
+    color: var(--accent);
   }
 }

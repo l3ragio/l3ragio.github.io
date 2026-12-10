@@ -58,10 +58,10 @@ versions:
   access: open
   title: null
 bibtex_key: bragetti2026intersectionalgebra
-bibtex: "@misc{bragetti2026intersectionalgebra,\n  title = {The Intersection Algebra of Safety, Cosafety, Liveness, and Coliveness over Linear Temporal Logic},\n  author = {Bragetti, Davide},\n  year = {2026},\n  month = sep,\n  doi = {10.5281/zenodo.20155195},\n  publisher = {Zenodo},\n  note = {Working paper}\n}\n"
+bibtex: "@misc{bragetti2026intersectionalgebra,\n  title = {The Intersection Algebra of Safety, Cosafety, Liveness, and Coliveness over Linear Temporal Logic},\n  author = {Bragetti, Davide},\n  year = {2026},\n  month = sep,\n  doi = {10.5281/zenodo.23043255},\n  publisher = {Zenodo},\n  note = {Working paper}\n}\n"
 research_line: Temporal Evaluation
 project: /research/ltl-evaluation/
 iris:
 - https://iris.uniroma1.it/handle/11573/1767773
-last_modified_at: '2026-11-09T11:14:31+00:00'
+last_modified_at: '2026-12-10T00:27:07+00:00'
 ---

@@ -11,7 +11,8 @@
 // Skip the rule for image links (.img-link) and for callout blockquotes.
 // Animated underline + override of Chirpy's static border-bottom
 // in a single :hover declaration so we have one rule per state.
-article .content a:not(.img-link):not(.anchor):not(.popup) {
+article .content a:not(.img-link, .anchor, .popup, .scholarly-link, .research-project-link,
+                       .research-links a, .pub-links a, .pub-actions a, .timeline-evidence a) {
   text-decoration: none;
   background-image: linear-gradient(var(--accent), var(--accent));
   background-position: 0 100%;

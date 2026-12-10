@@ -8,8 +8,7 @@
  *
  * Default: every category is active.
  *
- * Empty state: when no card matches, #post-list gets is-empty-state
- * which the SCSS uses to render a textual message.
+ * The visible feed reports its result count and empty state.
  */
 (function () {
   'use strict';
@@ -33,34 +32,25 @@
     } catch (e) { /* swallow */ }
   }
 
-  function applyFilter(inactive) {
-    var list = document.getElementById('post-list');
-    if (!list) return;
-    var cards = list.querySelectorAll('.card-wrapper');
+  function applyFilter(inactive, announce) {
     var visibleCount = 0;
-
-    cards.forEach(function (card) {
-      var raw = (card.getAttribute('data-categories') || '').trim();
-      var cats = raw ? raw.split(/\s+/) : [];
-
-      // A card with no categories is always shown.
-      if (cats.length === 0) {
-        card.classList.remove('is-filtered-out');
-        visibleCount++;
-        return;
-      }
-
-      // Show iff at least one of its categories is currently active.
-      var anyActive = cats.some(function (c) { return !inactive.has(c); });
-      if (anyActive) {
-        card.classList.remove('is-filtered-out');
-        visibleCount++;
-      } else {
-        card.classList.add('is-filtered-out');
-      }
+    document.querySelectorAll('#post-list, #post-list-curated').forEach(function (list) {
+      list.querySelectorAll('.card-wrapper').forEach(function (card) {
+        var raw = (card.getAttribute('data-categories') || '').trim();
+        var categories = raw ? raw.split(/\s+/) : [];
+        var match = !categories.length || categories.some(function (category) {
+          return !inactive.has(category);
+        });
+        card.classList.toggle('is-filtered-out', !match);
+        if (match && !list.hidden) visibleCount++;
+      });
     });
 
-    list.classList.toggle('is-empty-state', visibleCount === 0);
+    document.getElementById('filter-empty').hidden = visibleCount > 0;
+    if (announce) {
+      document.getElementById('filter-status').textContent =
+        visibleCount === 1 ? '1 post shown' : visibleCount + ' posts shown';
+    }
   }
 
   function syncCapsulesUI(inactive) {
@@ -85,7 +75,7 @@
         }
         writeInactive(inactive);
         syncCapsulesUI(inactive);
-        applyFilter(inactive);
+        applyFilter(inactive, true);
       });
     });
 
@@ -95,17 +85,22 @@
         inactive.clear();
         writeInactive(inactive);
         syncCapsulesUI(inactive);
-        applyFilter(inactive);
+        applyFilter(inactive, true);
       });
     }
   }
 
   function run() {
-    if (!document.getElementById('category-filter')) return;
+    var control = document.getElementById('category-filter');
+    if (!control) return;
     var inactive = readInactive();
     syncCapsulesUI(inactive);
     applyFilter(inactive);
     bindCapsules(inactive);
+    var sort = document.getElementById('sort-toggle');
+    if (sort) {
+      sort.addEventListener('post-sort-change', function () { applyFilter(inactive, true); });
+    }
   }
 
   if (document.readyState === 'loading') {

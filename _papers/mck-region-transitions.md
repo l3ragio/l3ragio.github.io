@@ -56,8 +56,8 @@ versions:
   access: open
   title: null
 bibtex_key: bragetti2026mckregiontransitions
-bibtex: "@misc{bragetti2026mckregiontransitions,\n  title = {MCK Region Transitions: Restricted Realization Mechanisms and Their Limits},\n  author = {Bragetti, Davide and Palumbo, Edoardo and Asaro, Carmelo and Italiano, Giuseppe Francesco},\n  year = {2026},\n  month = sep,\n  doi = {10.5281/zenodo.22017442},\n  publisher = {Zenodo},\n  note = {Preprint}\n}\n"
+bibtex: "@misc{bragetti2026mckregiontransitions,\n  title = {MCK Region Transitions: Restricted Realization Mechanisms and Their Limits},\n  author = {Bragetti, Davide and Palumbo, Edoardo and Asaro, Carmelo and Italiano, Giuseppe Francesco},\n  year = {2026},\n  month = sep,\n  doi = {10.5281/zenodo.23041603},\n  publisher = {Zenodo},\n  note = {Preprint}\n}\n"
 research_line: MCK Properties
 project: /research/mck-properties/
-last_modified_at: '2026-11-09T11:14:37+00:00'
+last_modified_at: '2026-12-10T00:27:11+00:00'
 ---
