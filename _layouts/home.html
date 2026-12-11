@@ -41,9 +41,6 @@ layout: default
 {% endif %}
 
 <h1 class="visually-hidden">{{ site.title | escape }}</h1>
-{% if paginator.page == 1 %}
-  {% include scholarly-links.html %}
-{% endif %}
 {% include category-filter.html %}
 
 {% if paginator.page == 1 and all_curated.size > 0 %}

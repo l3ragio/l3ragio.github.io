@@ -14,9 +14,14 @@
   icon: "fab fa-linkedin"
   url: "https://www.linkedin.com/in/davide-bragetti"
 
+- type: zenodo
+  scholarly_profile: zenodo
+
+- type: alphaxiv
+  scholarly_profile: alphaxiv
+
 - type: google-scholar
-  icon: "fa-brands fa-google-scholar" # requires Font Awesome >= 6.6
-  url: "https://scholar.google.com/citations?user=Fs4CwvwAAAAJ"
+  scholarly_profile: google-scholar
 
 - type: rss
   icon: "fas fa-rss"
