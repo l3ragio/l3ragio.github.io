@@ -91,6 +91,65 @@ async function checkSidebarProfiles(page, targetSize) {
   }
 }
 
+async function checkChangingCrossings(page, compact) {
+  const result = await page.evaluate(isCompact => {
+    const rings = [...document.querySelectorAll('.ambient-ring')];
+    const animations = rings.map(ring => ring.getAnimations()[0]);
+    const region = isCompact
+      ? document.querySelector('#post-list .card-body').getBoundingClientRect()
+      : { left: innerWidth * 0.76, right: innerWidth, top: 65, bottom: innerHeight };
+    const configurations = new Set();
+    let intersectingFrames = 0;
+
+    function crossesInRegion(a, b) {
+      const dx = b.x - a.x;
+      const dy = b.y - a.y;
+      const distance = Math.hypot(dx, dy);
+
+      // Exclude nested rings and near tangencies before locating the two crossings.
+      if (distance <= Math.abs(a.radius - b.radius) + 3 ||
+          distance >= a.radius + b.radius - 3) return false;
+
+      const along = (a.radius ** 2 - b.radius ** 2 + distance ** 2) / (2 * distance);
+      const across = Math.sqrt(a.radius ** 2 - along ** 2);
+      return [-1, 1].some(sign => {
+        const x = a.x + (along * dx - sign * across * dy) / distance;
+        const y = a.y + (along * dy + sign * across * dx) / distance;
+        return x > region.left && x < region.right && y > region.top && y < region.bottom;
+      });
+    }
+
+    for (const animation of animations) animation.pause();
+
+    for (let time = 0; time <= 8000; time += 1000) {
+      for (const animation of animations) animation.currentTime = time;
+      const circles = rings.map(ring => {
+        const box = ring.getBoundingClientRect();
+        const style = getComputedStyle(ring);
+        const matrix = new DOMMatrixReadOnly(style.transform);
+        return {
+          x: box.x + box.width / 2,
+          y: box.y + box.height / 2,
+          radius: parseFloat(style.width) * Math.hypot(matrix.a, matrix.b) / 2,
+        };
+      });
+      const crossingPairs = [];
+      circles.forEach((circle, i) => {
+        circles.slice(i + 1).forEach((other, offset) => {
+          if (crossesInRegion(circle, other)) crossingPairs.push(`${i}-${i + offset + 1}`);
+        });
+      });
+      if (crossingPairs.length >= 2) intersectingFrames++;
+      if (crossingPairs.length) configurations.add(crossingPairs.join(','));
+    }
+
+    for (const animation of animations) animation.play();
+    return { intersectingFrames, configurations: configurations.size };
+  }, compact);
+  assert.ok(result.intersectingFrames >= 5, `only ${result.intersectingFrames} frames with multiple crossings`);
+  assert.ok(result.configurations >= 4, `only ${result.configurations} crossing configurations`);
+}
+
 try {
   if (screenshots) await mkdir(screenshots, { recursive: true });
 
@@ -180,6 +239,10 @@ try {
     await open(page, paths.home);
     await testSearch(page, true);
   });
+  await check('mobile rings cross in changing configurations', async () => {
+    await open(page, paths.home);
+    await checkChangingCrossings(page, true);
+  });
   await mobile.close();
 
   const desktop = await browser.newContext({ viewport: { width: 1440, height: 960 } });
@@ -219,6 +282,10 @@ try {
         }),
       { selector, startingPoints }, { timeout: 3000 });
     }
+  });
+
+  await check('desktop rings cross in changing configurations', async () => {
+    await checkChangingCrossings(desktopPage, false);
   });
 
   await check('catalogue navigation, article PDF, and DOI', async () => {
