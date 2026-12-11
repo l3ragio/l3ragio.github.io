@@ -1,10 +1,12 @@
+@use 'sass:list';
+
 // Cross-cutting layout: content column, vertical rhythm between
 // sections, footer separation, post-list gutter, widget rhythm.
 //
 // The principle is one: every margin and padding pulls from --space-*.
 // No hardcoded rem values that bypass the scale.
 
-// A fixed CSS texture keeps the site's rings visible without a canvas loop.
+// Only the small decorative rings animate, using transforms on their painted borders.
 html {
   background: var(--bg-primary);
   overflow-x: clip;
@@ -13,21 +15,67 @@ html {
 body {
   background: transparent !important;
   overflow-x: clip;
+}
 
-  &::before {
-    content: "";
-    position: fixed;
-    inset: 0;
-    z-index: -1;
-    pointer-events: none;
-    --ring: color-mix(in srgb, var(--accent) 25%, transparent);
-    background:
-      radial-gradient(circle at 8% 22%, transparent 30px, var(--ring) 31px, transparent 32px),
-      radial-gradient(circle at 20% 65%, transparent 55px, var(--ring) 56px, transparent 57px),
-      radial-gradient(circle at 41% 14%, transparent 20px, var(--ring) 21px, transparent 22px),
-      radial-gradient(circle at 62% 79%, transparent 37px, var(--ring) 38px, transparent 39px),
-      radial-gradient(circle at 79% 33%, transparent 44px, var(--ring) 45px, transparent 46px),
-      radial-gradient(circle at 94% 67%, transparent 27px, var(--ring) 28px, transparent 29px);
+.ambient-rings {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  contain: paint;
+  pointer-events: none;
+  color: color-mix(in srgb, var(--accent) 25%, transparent);
+}
+
+.ambient-ring {
+  position: absolute;
+  top: var(--ring-y);
+  left: var(--ring-x);
+  width: var(--ring-size);
+  height: var(--ring-size);
+  box-sizing: border-box;
+  border: 1px solid currentColor;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+
+  // Position, size, duration and starting phase vary the six paths.
+  $rings: (
+    (8%, 22%, 62px, 21s, -5s, 38px, -21px),
+    (20%, 65%, 110px, 27s, -19s, -30px, 37px),
+    (41%, 14%, 42px, 17s, -12s, 32px, 28px),
+    (62%, 79%, 76px, 23s, -9s, -39px, -22px),
+    (79%, 33%, 90px, 25s, -16s, 32px, 31px),
+    (94%, 67%, 56px, 19s, -6s, -35px, -24px)
+  );
+
+  @for $i from 1 through list.length($rings) {
+    $ring: list.nth($rings, $i);
+
+    &:nth-child(#{$i}) {
+      --ring-x: #{list.nth($ring, 1)};
+      --ring-y: #{list.nth($ring, 2)};
+      --ring-size: #{list.nth($ring, 3)};
+      --ring-duration: #{list.nth($ring, 4)};
+      --ring-delay: #{list.nth($ring, 5)};
+      --ring-drift-x: #{list.nth($ring, 6)};
+      --ring-drift-y: #{list.nth($ring, 7)};
+    }
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .ambient-ring {
+    will-change: transform;
+    animation: ambient-ring-drift var(--ring-duration) ease-in-out var(--ring-delay) infinite alternate;
+  }
+}
+
+@keyframes ambient-ring-drift {
+  from {
+    transform: translate(-50%, -50%) scale(0.94);
+  }
+
+  to {
+    transform: translate(-50%, -50%) translate(var(--ring-drift-x), var(--ring-drift-y)) scale(1.09);
   }
 }
 

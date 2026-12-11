@@ -72,6 +72,25 @@ async function testSearch(page, mobile) {
   }
 }
 
+async function checkSidebarProfiles(page, targetSize) {
+  const strip = page.locator('#sidebar .sidebar-bottom');
+  for (const [label, href] of platforms) {
+    const link = strip.getByRole('link', { name: label, exact: true });
+    await link.waitFor();
+    assert.equal(await link.getAttribute('href'), href);
+    assert.equal(await page.getByRole('link', { name: label, exact: true }).count(), 1);
+    const icon = link.locator('.scholarly-icon');
+    assert.match(await icon.evaluate(el => getComputedStyle(el).maskImage), /\/assets\/img\/scholar\//);
+    const fits = await link.evaluate((el, size) => {
+      const box = el.getBoundingClientRect();
+      const bounds = el.parentElement.getBoundingClientRect();
+      return box.width >= size && box.height >= size &&
+        box.left >= bounds.left && box.right <= bounds.right;
+    }, targetSize);
+    assert.ok(fits, `${label} is a usable target inside the sidebar`);
+  }
+}
+
 try {
   if (screenshots) await mkdir(screenshots, { recursive: true });
 
@@ -125,6 +144,7 @@ try {
     assert.equal(await menu.isVisible(), false, 'closed drawer is hidden');
     await trigger.tap();
     await menu.waitFor();
+    await checkSidebarProfiles(page, 44);
     const categories = menu.locator('a[href="/categories/"]');
     await categories.waitFor();
     await snapshot(page, 'mobile-navigation.png');
@@ -169,7 +189,30 @@ try {
     await testSearch(desktopPage, false);
   });
 
-  await check('catalogue navigation, article PDF, DOI, and scholarly profile links', async () => {
+  await check('scholarly icons in the desktop sidebar', async () => {
+    await open(desktopPage, paths.home);
+    await checkSidebarProfiles(desktopPage, 40);
+    await desktopPage.locator('#sidebar').getByRole('link', { name: 'Zenodo' }).focus();
+    assert.ok(await desktopPage.locator('#sidebar').getByRole('link', { name: 'Zenodo' })
+      .evaluate(link => link.matches(':focus-visible')));
+    await snapshot(desktopPage.locator('#sidebar .sidebar-bottom'), 'sidebar-scholarly-profiles.png');
+  });
+
+  await check('ambient rings move and respect reduced motion', async () => {
+    const rings = desktopPage.locator('.ambient-rings[aria-hidden="true"] > .ambient-ring');
+    assert.ok(await rings.count() > 0);
+    const start = await rings.first().evaluate(el => getComputedStyle(el).transform);
+    await desktopPage.waitForFunction(initial => {
+      const ring = document.querySelector('.ambient-ring');
+      return getComputedStyle(ring).transform !== initial;
+    }, start);
+    await desktopPage.emulateMedia({ reducedMotion: 'reduce' });
+    assert.ok(await rings.evaluateAll(elements =>
+      elements.every(el => getComputedStyle(el).animationName === 'none')
+    ));
+  });
+
+  await check('catalogue navigation, article PDF, and DOI', async () => {
     await open(desktopPage, paths.research);
     const catalogueLink = desktopPage.locator('main a[href="/research/papers/"]:visible').first();
     await catalogueLink.click();
@@ -188,14 +231,7 @@ try {
     assert.equal(body.subarray(0, 5).toString(), '%PDF-');
     const doi = await main.locator('a[href^="https://doi.org/"]').first().getAttribute('href');
     assert.match(doi, /^https:\/\/doi\.org\/10\.5281\/zenodo\.\d+$/);
-    const footer = desktopPage.locator('footer').getByRole('navigation', { name: 'Scholarly profiles' });
-    for (const [label, href] of platforms) {
-      const link = footer.getByRole('link', { name: label, exact: true });
-      await link.waitFor();
-      assert.equal(await link.getAttribute('href'), href);
-      assert.ok(await link.evaluate(el => el.getBoundingClientRect().height >= 24));
-    }
-    await snapshot(footer, 'footer-scholarly-profiles.png');
+
   });
   await desktop.close();
 

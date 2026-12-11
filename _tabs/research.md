@@ -22,8 +22,6 @@ governance. The public dependency runs from observer-relative properties and
 temporal evidence, through ChronoSpec's model-level integration question, to
 post-failure governance and role dynamics in multi-agent interaction.
 
-{% include scholarly-links.html %}
-
 {% assign funded_project = site.data.research_projects | where: "id", "ltl-triangles" | first %}
 <aside class="research-grant-note" aria-label="Current funded pilot">
   <div>
