@@ -198,18 +198,27 @@ try {
     await snapshot(desktopPage.locator('#sidebar .sidebar-bottom'), 'sidebar-scholarly-profiles.png');
   });
 
-  await check('ambient rings move and respect reduced motion', async () => {
-    const rings = desktopPage.locator('.ambient-rings[aria-hidden="true"] > .ambient-ring');
-    assert.ok(await rings.count() > 0);
-    const start = await rings.first().evaluate(el => getComputedStyle(el).transform);
-    await desktopPage.waitForFunction(initial => {
-      const ring = document.querySelector('.ambient-ring');
-      return getComputedStyle(ring).transform !== initial;
-    }, start);
-    await desktopPage.emulateMedia({ reducedMotion: 'reduce' });
-    assert.ok(await rings.evaluateAll(elements =>
-      elements.every(el => getComputedStyle(el).animationName === 'none')
-    ));
+  await check('ambient rings stay visibly in motion under both system settings', async () => {
+    const selector = '.ambient-rings[aria-hidden="true"] > .ambient-ring';
+    const rings = desktopPage.locator(selector);
+    assert.equal(await rings.count(), 12);
+    for (const reducedMotion of ['no-preference', 'reduce']) {
+      await desktopPage.emulateMedia({ reducedMotion });
+      const startingPoints = await rings.evaluateAll(elements =>
+        elements.map(el => {
+          const box = el.getBoundingClientRect();
+          return [box.x + box.width / 2, box.y + box.height / 2];
+        })
+      );
+      await desktopPage.waitForFunction(({ selector, startingPoints }) =>
+        [...document.querySelectorAll(selector)].every((el, i) => {
+          const box = el.getBoundingClientRect();
+          const [x, y] = startingPoints[i];
+          return getComputedStyle(el).animationIterationCount === 'infinite' &&
+            Math.hypot(box.x + box.width / 2 - x, box.y + box.height / 2 - y) > 2;
+        }),
+      { selector, startingPoints }, { timeout: 3000 });
+    }
   });
 
   await check('catalogue navigation, article PDF, and DOI', async () => {

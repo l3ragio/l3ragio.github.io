@@ -1,0 +1,134 @@
+@use 'sass:list';
+@use 'sass:math';
+
+.ambient-rings {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  contain: paint;
+  pointer-events: none;
+}
+
+.ambient-ring {
+  --ring-color: var(--accent);
+  --ring-rim: 1.65px;
+  --ring-edge: color-mix(in srgb, var(--ring-color) 45%, transparent);
+  --ring-highlight: color-mix(in srgb, var(--ring-color) 82%, transparent);
+
+  position: absolute;
+  top: var(--ring-y);
+  left: var(--ring-x);
+  width: var(--ring-size);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  box-shadow:
+    0 0 14px color-mix(in srgb, var(--ring-color) 26%, transparent),
+    inset 0 0 12px color-mix(in srgb, var(--ring-color) 12%, transparent);
+  translate: -50% -50%;
+  will-change: transform;
+  animation-duration: var(--ring-duration);
+  animation-timing-function: linear;
+  animation-delay: var(--ring-delay);
+  animation-iteration-count: infinite;
+
+  // Paint the highlight and halo on each small element, then move them together.
+  &::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    background: conic-gradient(
+      var(--ring-highlight),
+      var(--ring-edge) 22%,
+      var(--ring-edge) 54%,
+      var(--ring-highlight) 92%
+    );
+    mask: radial-gradient(farthest-side,
+      transparent calc(100% - var(--ring-rim) - 0.75px),
+      #000 calc(100% - var(--ring-rim)),
+      #000 calc(100% - 0.65px),
+      transparent);
+  }
+
+  &:nth-child(4n) {
+    --ring-rim: 2px;
+
+    &::after {
+      content: "";
+      position: absolute;
+      inset: 6px;
+      border: 1px solid color-mix(in srgb, var(--ring-color) 33%, transparent);
+      border-radius: inherit;
+    }
+  }
+
+  &:nth-child(3n + 2) {
+    --ring-color: color-mix(in srgb, var(--accent) 72%, var(--text-heading));
+  }
+
+  &:nth-child(8) {
+    --ring-color: var(--accent-alt);
+  }
+
+  // Desktop x, mobile x, y, diameter, duration and starting phase.
+  $rings: (
+    (19%, 9%, 12%, 7.25rem, 24s, -10s),
+    (40%, 68%, 7%, 3.5rem, 19s, -4s),
+    (74%, 94%, 16%, 5.75rem, 27s, -15s),
+    (92%, 94%, 34%, 8.5rem, 27s, -5s),
+    (97%, 28%, 14%, 2.75rem, 18s, -12s),
+    (22%, 4%, 43%, 7.75rem, 24s, -2s),
+    (81%, 89%, 55%, 4.5rem, 20s, -13s),
+    (96%, 12%, 68%, 6.5rem, 28s, -18s),
+    (46%, 99%, 67%, 6.5rem, 23s, -16s),
+    (79%, 10%, 87%, 9rem, 30s, -17s),
+    (95%, 70%, 91%, 3.75rem, 21s, -7s),
+    (26%, 92%, 92%, 5.5rem, 23s, -9s)
+  );
+
+  @for $i from 1 through list.length($rings) {
+    $ring: list.nth($rings, $i);
+
+    &:nth-child(#{$i}) {
+      --ring-x: #{list.nth($ring, 1)};
+      --ring-x-mobile: #{list.nth($ring, 2)};
+      --ring-y: #{list.nth($ring, 3)};
+      --ring-size: #{list.nth($ring, 4)};
+      --ring-duration: #{list.nth($ring, 5)};
+      --ring-delay: #{list.nth($ring, 6)};
+    }
+  }
+
+  @media (max-width: 767.98px) {
+    left: var(--ring-x-mobile);
+    width: calc(0.78 * var(--ring-size));
+  }
+}
+
+// Compile fixed transform values for each ellipse so the browser can run
+// the orbit on the compositor. Individual positions and phases vary above.
+$orbits: ((31px, 30px), (29px, -38px), (-36px, 34px));
+
+@for $orbit from 1 through list.length($orbits) {
+  .ambient-ring:nth-child(3n + #{$orbit}) {
+    animation-name: ambient-ring-orbit-#{$orbit};
+  }
+
+  $radii: list.nth($orbits, $orbit);
+
+  @keyframes ambient-ring-orbit-#{$orbit} {
+    @for $step from 0 through 12 {
+      $phase: $step * 30deg;
+
+      #{math.percentage(math.div($step, 12))} {
+        transform:
+          translate(
+            #{math.cos($phase) * list.nth($radii, 1)},
+            #{math.sin($phase) * list.nth($radii, 2)}
+          )
+          rotate($phase)
+          scale(#{1 + 0.14 * math.sin($phase + 45deg)});
+      }
+    }
+  }
+}

@@ -1,12 +1,9 @@
-@use 'sass:list';
-
 // Cross-cutting layout: content column, vertical rhythm between
 // sections, footer separation, post-list gutter, widget rhythm.
 //
 // The principle is one: every margin and padding pulls from --space-*.
 // No hardcoded rem values that bypass the scale.
 
-// Only the small decorative rings animate, using transforms on their painted borders.
 html {
   background: var(--bg-primary);
   overflow-x: clip;
@@ -15,68 +12,6 @@ html {
 body {
   background: transparent !important;
   overflow-x: clip;
-}
-
-.ambient-rings {
-  position: fixed;
-  inset: 0;
-  z-index: -1;
-  contain: paint;
-  pointer-events: none;
-  color: color-mix(in srgb, var(--accent) 25%, transparent);
-}
-
-.ambient-ring {
-  position: absolute;
-  top: var(--ring-y);
-  left: var(--ring-x);
-  width: var(--ring-size);
-  height: var(--ring-size);
-  box-sizing: border-box;
-  border: 1px solid currentColor;
-  border-radius: 50%;
-  transform: translate(-50%, -50%);
-
-  // Position, size, duration and starting phase vary the six paths.
-  $rings: (
-    (8%, 22%, 62px, 21s, -5s, 38px, -21px),
-    (20%, 65%, 110px, 27s, -19s, -30px, 37px),
-    (41%, 14%, 42px, 17s, -12s, 32px, 28px),
-    (62%, 79%, 76px, 23s, -9s, -39px, -22px),
-    (79%, 33%, 90px, 25s, -16s, 32px, 31px),
-    (94%, 67%, 56px, 19s, -6s, -35px, -24px)
-  );
-
-  @for $i from 1 through list.length($rings) {
-    $ring: list.nth($rings, $i);
-
-    &:nth-child(#{$i}) {
-      --ring-x: #{list.nth($ring, 1)};
-      --ring-y: #{list.nth($ring, 2)};
-      --ring-size: #{list.nth($ring, 3)};
-      --ring-duration: #{list.nth($ring, 4)};
-      --ring-delay: #{list.nth($ring, 5)};
-      --ring-drift-x: #{list.nth($ring, 6)};
-      --ring-drift-y: #{list.nth($ring, 7)};
-    }
-  }
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .ambient-ring {
-    will-change: transform;
-    animation: ambient-ring-drift var(--ring-duration) ease-in-out var(--ring-delay) infinite alternate;
-  }
-}
-
-@keyframes ambient-ring-drift {
-  from {
-    transform: translate(-50%, -50%) scale(0.94);
-  }
-
-  to {
-    transform: translate(-50%, -50%) translate(var(--ring-drift-x), var(--ring-drift-y)) scale(1.09);
-  }
 }
 
 // min-width: 0 + flex-shrink: 1 + max-width: 100% on flex children
@@ -118,20 +53,17 @@ body {
   box-sizing: border-box;
 }
 
-// Article reading column: blurred backdrop. The orbs visible behind
-// the prose get a soft focus so the text stays readable while the
-// atmosphere stays present.
+// A tinted reading surface keeps the rings muted behind the prose and
+// avoids applying a live backdrop blur to the full article.
 article > .content {
   position: relative;
-  background: rgba(11, 15, 20, 0.55);
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
+  background: rgba(11, 15, 20, 0.66);
   border-radius: var(--radius-md);
   padding: var(--space-3) var(--space-4);
 }
 
 html[data-mode="light"] article > .content {
-  background: rgba(250, 248, 242, 0.65);
+  background: rgba(250, 248, 242, 0.76);
 }
 
 // ── Content column ───────────────────────────────────────────────────

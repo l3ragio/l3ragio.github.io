@@ -19,7 +19,8 @@
 
 // ── prefers-reduced-motion ────────────────────────────────────────────
 @media (prefers-reduced-motion: reduce) {
-  *,
+  // The continuous ambient background is independent of this preference.
+  :where(:not(.ambient-ring)),
   *::before,
   *::after {
     animation-duration: 0.01ms !important;
