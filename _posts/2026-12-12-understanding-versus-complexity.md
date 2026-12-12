@@ -121,6 +121,21 @@ Figure 3 offers another world. A camera and a generator can deliver the same pic
   <figcaption><span class="plate-head">Paper figure 3 · One image can have two origins</span>A camera records light from the scene. When a generator can produce the same image, evidence of capture has to come from beyond the image itself.</figcaption>
 </figure>
 
+## When Understanding Moves the Frontier
+
+Figure 4 counts a shortcut once the agent holds it. How might understanding give the agent such a shortcut? Go back to the marked cells. This time the arrays arrive in several formats. Each has exactly one mark. Suppose the agent works out how a format is generated and proves that a certain block always comes out blank. It can turn that proof into a reusable rule. Given the format, the rule tells it which cells it can skip before it reads any of them.
+
+At ticks 1 and 5, there are seven cells. With only the one-mark promise, the worst case takes six queries. After six empty cells, the seventh must hold the mark. The rule skips four cells in the first format and one in the second. That leaves three candidates at tick 1 and six at tick 5. The worst costs are two queries and five respectively. The same three-query budget covers the first case.
+
+<figure class="plate">
+  <img src="/assets/img/posts/understanding-versus-complexity/figure-understanding-frontier.png" w="1120" h="1280" alt="At ticks 1 and 5, the baseline cost is six queries. The derived rules cut it to two at tick 1 and five at tick 5. A fixed three-query budget covers ticks 1, 2 and 3. In the upper panel, the same test is expressed as a moving frontier of three plus the queries saved.">
+  <figcaption><span class="plate-head">An extension to paper figure 4 · When the available primitives change</span>Below, the cost with the available rules is tested against three queries. Above, the same comparison is made in baseline queries. The frontier for the current format is three plus the number saved. The curves join the exact values at the marked ticks.</figcaption>
+</figure>
+
+What makes the frontier rise and fall here is the sequence of formats. The agent can keep every rule it learns. As the formats recur, different rules apply, and some let it skip more cells than others. The cycle in the picture is a choice of schedule. The accounting starts with the rules already proved and implemented, and counts only probes of the array.
+
+This gives the analogy with radicals a second use. A structural insight can yield an operation an agent can use again, as the proof about the blank block yields a rule for every array of that format. Whether such an operation opens a larger family of problems depends on where it applies and what it costs to use.
+
 ## Reading the Picture
 
 In the city a brass-inlaid road runs through an open gate. People are already using it. Beyond the gate the road reaches a landing, where the bridges turn with the tide. You can see the next bank, and you can see that the bridge will reach it. The question is whether it will be there when you need to cross.
