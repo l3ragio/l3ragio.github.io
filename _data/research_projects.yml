@@ -15,6 +15,7 @@
     - label: "Progress"
       url: "/research/#progress-roadmap"
   related_publications:
+    - mck-attention
     - self-attribution
     - mck-transitions
     - mck-foundation

@@ -10,6 +10,38 @@
 # An entry without `paper:` may still carry title / authors / year / abstract /
 # pdf / doi / bibtex directly (the include falls back to them).
 
+- id: mck-attention
+  paper: mck-attention
+  featured: true
+  research_line: "MCK Properties"
+  status: "Preprint"
+  venue: "Zenodo preprint"
+  description: "Models attention as a bias on how an agent selects and composes operations in MCK. Finite examples show how attention affects which artifacts an agent can reach and how it can interpret later messages."
+
+- id: closure-of-causal-consequents
+  paper: closure-of-causal-consequents
+  featured: true
+  research_line: "Causal Laws & Antecedent Closure"
+  status: "Preprint"
+  venue: "Zenodo preprint"
+  description: "Studies when a list of effects is complete relative to the admitted effects, and which claims about that list survive an expansion of the model."
+
+- id: temporal-causal-antecedents
+  paper: temporal-causal-antecedents
+  featured: true
+  research_line: "Causal Laws & Antecedent Closure"
+  status: "Preprint"
+  venue: "Zenodo preprint"
+  description: "Classifies the observations and interventions needed to verify different kinds of antecedents and defeaters at a fixed lag, including settings where a read can change the system."
+
+- id: completeness-of-expanding-experimental-inventories
+  paper: completeness-of-expanding-experimental-inventories
+  featured: true
+  research_line: "Causal Laws & Antecedent Closure"
+  status: "Preprint"
+  venue: "Zenodo preprint"
+  description: "Compares six notions of completeness for experiments whose obligations grow during observation and whose evidence can be withdrawn after refinement."
+
 - id: dynamic-profiles
   paper: dynamic-profiles-observer-system-interactions
   featured: true
