@@ -93,7 +93,8 @@ async function checkSidebarProfiles(page, targetSize) {
 
 async function checkChangingCrossings(page, compact) {
   const result = await page.evaluate(isCompact => {
-    const rings = [...document.querySelectorAll('.ambient-ring')];
+    const rings = [...document.querySelectorAll('.ambient-ring')]
+      .filter(ring => ring.getClientRects().length > 0);
     const animations = rings.map(ring => ring.getAnimations()[0]);
     const region = isCompact
       ? document.querySelector('#post-list .card-body').getBoundingClientRect()
@@ -144,8 +145,9 @@ async function checkChangingCrossings(page, compact) {
     }
 
     for (const animation of animations) animation.play();
-    return { intersectingFrames, configurations: configurations.size };
+    return { ringCount: rings.length, intersectingFrames, configurations: configurations.size };
   }, compact);
+  assert.equal(result.ringCount, compact ? 16 : 18);
   assert.ok(result.intersectingFrames >= 5, `only ${result.intersectingFrames} frames with multiple crossings`);
   assert.ok(result.configurations >= 4, `only ${result.configurations} crossing configurations`);
 }
@@ -264,7 +266,7 @@ try {
   await check('ambient rings stay visibly in motion under both system settings', async () => {
     const selector = '.ambient-rings[aria-hidden="true"] > .ambient-ring';
     const rings = desktopPage.locator(selector);
-    assert.equal(await rings.count(), 12);
+    assert.equal(await rings.count(), 18);
     for (const reducedMotion of ['no-preference', 'reduce']) {
       await desktopPage.emulateMedia({ reducedMotion });
       const startingPoints = await rings.evaluateAll(elements =>

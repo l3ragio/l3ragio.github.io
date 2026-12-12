@@ -70,6 +70,13 @@
     --ring-color: var(--accent-alt);
   }
 
+  // Smaller rings add crossings beyond the main clusters with a tighter halo.
+  &:nth-child(n + 13) {
+    --ring-rim: 1.4px;
+
+    box-shadow: 0 0 9px color-mix(in srgb, var(--ring-color) 20%, transparent);
+  }
+
   // Desktop and compact viewport centers deliberately share crossing corridors.
   // Position pairs are followed by diameter, duration and starting phase.
   $rings: (
@@ -84,7 +91,13 @@
     (32%, 48%, 55%, 22%, 7.875rem, 23s, -11s),
     (28%, 56%, 82%, 33%, 9.375rem, 31s, -19s),
     (72%, 83%, 63%, 87%, 4.5rem, 19s, -12s),
-    (80%, 81%, 27%, 86%, 6.5rem, 25s, -15s)
+    (80%, 81%, 27%, 86%, 6.5rem, 25s, -15s),
+    (64%, 91%, 87%, 72%, 5.25rem, 23s, -7s),
+    (89%, 81%, 14%, 89%, 6rem, 29s, -20s),
+    (94%, 14%, 12%, 16%, 4.25rem, 23s, -9s),
+    (83%, 20%, 91%, 24%, 5.625rem, 25s, -20s),
+    (53%, 52%, 53%, 52%, 5.125rem, 19s, -8s),
+    (22%, 18%, 22%, 18%, 6.25rem, 27s, -10s)
   );
 
   @for $i from 1 through list.length($rings) {
@@ -105,6 +118,10 @@
     top: var(--ring-y-compact);
     left: var(--ring-x-compact);
     width: calc(0.86 * var(--ring-size));
+
+    &:nth-child(n + 17) {
+      display: none;
+    }
   }
 }
 
