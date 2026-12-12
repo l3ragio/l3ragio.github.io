@@ -52,8 +52,20 @@ In the log-space model the bound counts the controller's working memory. The con
 
 <figure class="plate">
   <img src="/assets/img/posts/understanding-versus-complexity/figure-2-hierarchy.png" w="1120" h="1006" alt="Two nested hierarchies. EXPSPACE is outermost among language classes and innermost among the sets of sufficient operators. A held reduction lets one call to the EXPSPACE solver decide an instance in any of the six reference families.">
-  <figcaption><span class="plate-head">Paper figure 2 · Two orderings of the hierarchy</span>The star marks a set of sufficient reference operators. Moving to a larger task class strengthens the sufficiency requirement, so the operator sets nest in the opposite order. The nesting allows equality.</figcaption>
+  <figcaption><span class="plate-head">Paper figure 2 · Two orderings of the hierarchy</span>The outer layer on the right, NL*, contains all six reference operators because each suffices for NL. The inner layer, EXPSPACE*, contains the reference operators sufficient for the broadest class shown. The nesting allows equality.</figcaption>
 </figure>
+
+Sufficiency in the right-hand picture asks what an operator could decide with the relevant reductions. **Necessity for an agent** asks what it would lose if a tool were taken away. In the paper's declared one-call policy, the only reduction the agent holds from the top reference family is the one to its own solver, `e₅`. Therefore the agent needs `e₅` to cover all six families. It can cover them once it holds `e₅` because it already holds reductions from all six to that solver. Different reductions or a policy that combines several tools can give another agent a different route. [Paper, §3 and Supplement, S71–S75][paper]
+
+## What a Fifth Root Can Undo
+
+The fifth root undoes `x⁵`. It solves `x⁵ = 2` in one step in a language with root extraction. Now ask for the real solution of `x⁵ + x = 3`. The left-hand side is strictly increasing and runs through every real value, so there is exactly one solution. Galois theory says that the roots of this polynomial lie outside what you can express from rational numbers using arithmetic and successive root extractions.[^quintic] The obstruction concerns exactly those operations.
+
+Give the language one more operation. Let `B(a)` be the unique real number whose fifth power plus itself is `a`. This is a real version of the Bring radical, with the parameter written on the right. The richer language can now express the answer as `B(3)`. The same operation serves the whole family `x⁵ + x = a`. Some expressive move beyond classical radicals is necessary if we want that exact root as an expression. A Bring radical is one sufficient choice. [Bring radical][bring]
+
+How much work does the call save? That depends on what the operation returns. As an exact expression, `B(3)` names the solution. To return a numerical approximation for rational `a`, you can bisect a bracket and check the sign of `x⁵ + x − a` at each midpoint. For `k` requested bits of absolute precision, the number of bisections is at most linear in the input bit length plus `k`, and the sign checks use rational arithmetic of polynomial bit cost. The impossibility of a classical radical expression and the cost of computing an approximation answer different questions.
+
+This is the calculation hidden behind “one call” in the class diagram. An efficient method needs a way to translate the input, perform the new operation, and turn its output into an answer at the required precision. If we charge the call as a primitive, the bound is relative to that price. If we implement the call, the running time includes that implementation. A polynomial number of calls on polynomial-size arguments gives an end-to-end polynomial bound when each call, translation, and reconstruction also takes polynomial time.
 
 ## What the New World Asks
 
@@ -113,6 +125,16 @@ Figure 3 offers another world. A camera and a generator can deliver the same pic
 
 In the city a brass-inlaid road runs through an open gate. People are already using it. Beyond the gate the road reaches a landing, where the bridges turn with the tide. You can see the next bank, and you can see that the bridge will reach it. The question is whether it will be there when you need to cross.
 
+## When a Proof Becomes a Tool
+
+On 20 November 2026, Levent Alpöge announced proofs of the Riemann hypothesis and its generalization to Dirichlet L-functions, found with Claude. Lean FRO and Mathlib verified the formal statement and proof of the Riemann hypothesis. The Clay Mathematics Institute's December update drew attention to the work still involved in understanding the argument. By 11 December, Michael Rubinstein's working outline of the shortened proof was explaining how its main steps fit together. Finding a proof, checking it, and learning how to reuse it are three achievements. [Alpöge's note][alpoge-rh] · [Lean and Mathlib verification][lean-rh] · [Clay update][clay-rh] · [Rubinstein's outline][rubinstein-rh]
+
+On 7 December, Alpöge announced further results with a collaborator and Claude, and mentioned a candidate notion of absolute shtuki in arithmetic geometry. The public Lean archive gives the theorem statements. The candidate definition does not appear there. [December 7 report][december-announcement] · [Analysis of the Lean archive][december-archive]
+
+On 12 December, OpenAI released a separate set of preprints that develops a geometry of tensors first used to study algorithmic complexity into a tool for arithmetic. Related manuscripts use that approach for claims about the extended Riemann hypothesis for Dedekind zeta functions and about Diophantine problems such as abc and Vojta. The release includes Lean artifacts with stated scopes. The scope of the common method documented here is a set of arithmetic results. The Millennium Prize Problems have their own individual status at Clay. [December 12 preprints][tensor-release] · [Lean scope for the extended hypothesis][tensor-lean] · [Clay problem list][clay-list]
+
+Suppose a structure found this way gives us a reusable operation. To ask about polynomial time, we would need to say what grows with the input, how to translate instances into that structure, and what it costs to produce and use an answer. One checked proof settles a particular statement. An operation that works uniformly within a budget would change what an agent could do on the next family of problems. That is the sense in which a mathematical discovery could become a new primitive.
+
 ## One Reading of Mine
 
 When an agent can solve a whole benchmark, I want to know what I can build with that ability. A solver that used to be the object of the evaluation can become an instrument for the next one. That makes it possible to ask about sequences, interactions, and settings that the old benchmark could never describe. Whether any of these become a new barrier depends on the means we have when we get there.
@@ -128,3 +150,17 @@ In the [note on causal antecedents][closure], the question was what the old reco
 [landing]: /research/papers/understanding-versus-complexity/
 [paper]: /research/papers/understanding-versus-complexity/paper.pdf
 [closure]: /posts/closure-of-causal-antecedents/
+[bring]: https://kurser.math.su.se/pluginfile.php/16103/mod_folder/content/0/2020/2020_K47_report.pdf#page=29
+[dedekind]: https://kconrad.math.uconn.edu/blurbs/gradnumthy/galois-Q-factor-mod-p.pdf
+[galois]: https://www.math.ucla.edu/~sharifi/notes/algebra-ch10.html
+[alpoge-rh]: https://alpo.ge/remark.pdf
+[lean-rh]: https://leanprover-community.github.io/blog/posts/riemann-hypothesis/
+[clay-rh]: https://www.claymath.org/news/millennium-prize-problems-update/
+[rubinstein-rh]: https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/
+[december-announcement]: https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/
+[december-archive]: https://www.math.uwaterloo.ca/~mrubinst/alpoge_41_statements/forty-one-statements-detective.pdf
+[tensor-release]: https://github.com/openai/math/blob/main/history.md#december-12-2026
+[tensor-lean]: https://github.com/openai/math/blob/main/lean/docs/384.md
+[clay-list]: https://www.claymath.org/millennium-problems/
+
+[^quintic]: Put `f = x⁵ + x − 3`. Modulo 7, its greatest common divisors with `x⁷ − x` and `x⁴⁹ − x` are both 1, so it has no factor of degree 1 or 2 and is irreducible. Modulo 2 it factors as `(x² + x + 1)(x³ + x² + 1)`, with both factors irreducible. Dedekind's cycle-type theorem gives a 5-cycle from the first factorization and a disjoint 2-cycle and 3-cycle from the second. Cubing the latter gives a transposition. A 5-cycle and any transposition generate `S₅`, which is not solvable. Since `f` is irreducible, even one radical root would place the splitting field in a solvable extension after adjoining the needed roots of unity and taking a normal closure. [Dedekind's theorem][dedekind] · [Galois theory and radicals][galois]
