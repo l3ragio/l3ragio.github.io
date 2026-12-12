@@ -98,25 +98,31 @@ async function checkChangingCrossings(page, compact) {
     const animations = rings.map(ring => ring.getAnimations()[0]);
     const region = isCompact
       ? document.querySelector('#post-list .card-body').getBoundingClientRect()
-      : { left: innerWidth * 0.76, right: innerWidth, top: 65, bottom: innerHeight };
+      : {
+          left: document.querySelector('#sidebar').getBoundingClientRect().right,
+          right: innerWidth,
+          top: document.querySelector('#topbar-wrapper').getBoundingClientRect().bottom,
+          bottom: innerHeight,
+        };
+    const framesByThird = [0, 0, 0];
     const configurations = new Set();
     let intersectingFrames = 0;
 
-    function crossesInRegion(a, b) {
+    function crossingPositions(a, b) {
       const dx = b.x - a.x;
       const dy = b.y - a.y;
       const distance = Math.hypot(dx, dy);
 
       // Exclude nested rings and near tangencies before locating the two crossings.
       if (distance <= Math.abs(a.radius - b.radius) + 3 ||
-          distance >= a.radius + b.radius - 3) return false;
+          distance >= a.radius + b.radius - 3) return [];
 
       const along = (a.radius ** 2 - b.radius ** 2 + distance ** 2) / (2 * distance);
       const across = Math.sqrt(a.radius ** 2 - along ** 2);
-      return [-1, 1].some(sign => {
+      return [-1, 1].flatMap(sign => {
         const x = a.x + (along * dx - sign * across * dy) / distance;
         const y = a.y + (along * dy + sign * across * dx) / distance;
-        return x > region.left && x < region.right && y > region.top && y < region.bottom;
+        return x > region.left && x < region.right && y > region.top && y < region.bottom ? [x] : [];
       });
     }
 
@@ -135,21 +141,31 @@ async function checkChangingCrossings(page, compact) {
         };
       });
       const crossingPairs = [];
+      const crossedThirds = new Set();
       circles.forEach((circle, i) => {
         circles.slice(i + 1).forEach((other, offset) => {
-          if (crossesInRegion(circle, other)) crossingPairs.push(`${i}-${i + offset + 1}`);
+          const crossings = crossingPositions(circle, other);
+          if (crossings.length) crossingPairs.push(`${i}-${i + offset + 1}`);
+          for (const x of crossings) {
+            crossedThirds.add(Math.floor(3 * (x - region.left) / (region.right - region.left)));
+          }
         });
       });
+      for (const third of crossedThirds) framesByThird[third]++;
       if (crossingPairs.length >= 2) intersectingFrames++;
       if (crossingPairs.length) configurations.add(crossingPairs.join(','));
     }
 
     for (const animation of animations) animation.play();
-    return { ringCount: rings.length, intersectingFrames, configurations: configurations.size };
+    return { ringCount: rings.length, intersectingFrames, configurations: configurations.size, framesByThird };
   }, compact);
   assert.equal(result.ringCount, compact ? 16 : 18);
   assert.ok(result.intersectingFrames >= 5, `only ${result.intersectingFrames} frames with multiple crossings`);
   assert.ok(result.configurations >= 4, `only ${result.configurations} crossing configurations`);
+  if (!compact) {
+    assert.ok(result.framesByThird.every(count => count >= 2),
+      `desktop crossing frames by third: ${result.framesByThird.join(', ')}`);
+  }
 }
 
 try {
