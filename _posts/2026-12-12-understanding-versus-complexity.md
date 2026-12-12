@@ -50,6 +50,11 @@ One picture orders sets of languages. The other orders sets of operators by what
 
 In the log-space model the bound counts the controller's working memory. The controller has a separate write-only tape for the query. The work of solving the query sits inside the operator, and getting the operator has a cost of its own. This is how a job that once exceeded the controller's means can become a call in the next program. The class chain still describes complexity in its original models. [Figure 2 and §3, pp. 3–5][paper]
 
+<figure class="plate">
+  <img src="/assets/img/posts/understanding-versus-complexity/figure-2-hierarchy.png" w="1120" h="1006" alt="Two nested hierarchies. EXPSPACE is outermost among language classes and innermost among the sets of sufficient operators. A held reduction lets one call to the EXPSPACE solver decide an instance in any of the six reference families.">
+  <figcaption><span class="plate-head">Paper figure 2 · Two orderings of the hierarchy</span>The star marks a set of sufficient reference operators. Moving to a larger task class strengthens the sufficiency requirement, so the operator sets nest in the opposite order. The nesting allows equality.</figcaption>
+</figure>
+
 ## What the New World Asks
 
 Call the set of tasks whose answers you can check `V` and the set of tasks you can solve `S`. The operational frontier is `V ∖ S`. It can be empty in a world where you solve everything you know how to check, even if some of the questions you can formulate have no such check. Solving every formulable task is the stronger claim.
@@ -66,6 +71,11 @@ A new primitive can therefore be part of a world with new kinds of work. A route
 
 Figure 4 makes reconstitution visible with a fixed budget of three queries. In its toy history new arrays are introduced, each with a single marked cell to find. Acquiring the appropriate shortcut reduces the cost to a call and a checking query. The history is read at integer ticks, with the budget line itself counted as a pass. At tick 4 every current task is solvable within budget. At tick 5 the statement becomes false as new tasks enter. At tick 8 it holds again. Each shortcut, once held, stays available.
 
+<figure class="plate">
+  <img src="/assets/img/posts/understanding-versus-complexity/figure-4-a-c-margin-deadlines.png" w="1120" h="1176" alt="The margin is zero at ticks 4 and 8 and drops below zero from ticks 5 to 7. A two-tick recovery window closes at tick 7 and is missed. A three-tick window closes at tick 8 and is met.">
+  <figcaption><span class="plate-head">Paper figure 4(a, c) · The same recovery meets one deadline</span>At a margin of zero the statement holds. The dots give the exact values at the ticks. The squares show what the slower observer samples.</figcaption>
+</figure>
+
 | Claim about that failure | What the record shows |
 |---|---|
 | Recovery within two ticks | The window closes at tick 7 with the statement still false |
@@ -73,11 +83,31 @@ Figure 4 makes reconstitution visible with a fixed budget of three queries. In i
 
 The recovery at tick 8 meets the second deadline. The first deadline has already been missed. An observer sampling only at ticks 3, 9 and 15 sees the statement hold each time and misses the gaps between samples. A record of met deadlines cannot settle whether every future failure will recover on time when the continuations are unrestricted. A proof about the dynamics would supply evidence of a different kind. [Figure 4(a–c) and §5, pp. 7–8][paper]
 
+<figure class="plate">
+  <img src="/assets/img/posts/understanding-versus-complexity/figure-4-b-three-futures.png" w="1120" h="846" alt="One observed line branches into three possible futures. One stays above the threshold, one keeps crossing it, and one stays below it.">
+  <figcaption><span class="plate-head">Paper figure 4(b) · Three continuations of one record</span>The dashed paths are schematic. Each extends the same observed past, so the record alone leaves all three futures open.</figcaption>
+</figure>
+
 ## When the Difficulty Changes Kind
 
 The old difficulty can give way to a different question about what the new instrument makes possible. In Figure 4(d), an agent acquires a solver it can call for all six reference families through reductions it already holds. In MCK terms the solver is opaque to the agent, `C`, and serves as an operator, `K`. The agent lacks a certificate of understanding for it, `M`. One acquisition closes the declared gap in reach and opens a gap in understanding. Later the agent gets an account of the solver. These gaps have separate histories, even when they arise from the same event. [Figures 1 and 4(d), pp. 2, 7–8][paper]
 
+<figure class="plate">
+  <img src="/assets/img/posts/understanding-versus-complexity/figure-1-opacity.png" w="1120" h="1132" alt="On the left, orange regions R2 and R6 lie in opacity C outside understanding M. On the right, C lies entirely inside M. Opacity survives in the teal overlap. The lower rows show four admissible paths into the overlap.">
+  <figcaption><span class="plate-head">Paper figure 1 · What absorption changes</span>Absorption empties the part of C outside M. The overlap still contains artifacts that the agent understands in part. The arrows show admissible region changes. The paper also defines assimilation from R2 to R1, which removes opacity.</figcaption>
+</figure>
+
+<figure class="plate">
+  <img src="/assets/img/posts/understanding-versus-complexity/figure-4-d-reach-absorption.png" w="1120" h="1370" alt="Three step timelines show the six families becoming reachable at tick 3, the new solver understood from tick 6, and absorption holding again at tick 6, failing at tick 9 and returning at tick 12.">
+  <figcaption><span class="plate-head">Paper figure 4(d) · Reach and understanding follow different timelines</span>At tick 3 the new solver closes the operational gap and opens the epistemic one. The artifact encountered at tick 9 is outside the task catalogue. At tick 12 it leaves the open region.</figcaption>
+</figure>
+
 Figure 3 offers another world. A camera and a generator can deliver the same picture of a house. Once the file can be produced both ways, you can get excellent at making the picture and still be unable to determine from that file which process made it. Finding a seed shows that a generator *could* have made the picture. The provenance question asks which history produced this copy. Like the ferry timetable, it needs information that the old representation can leave out. [Figure 3, p. 6][paper]
+
+<figure class="plate">
+  <img src="/assets/img/posts/understanding-versus-complexity/figure-3-origins.png" w="1120" h="1408" alt="Three panels show a house drawn by hand, photographed from the scene, and represented by a shared image that can come from camera capture or generation.">
+  <figcaption><span class="plate-head">Paper figure 3 · One image can have two origins</span>A camera records light from the scene. When a generator can produce the same image, evidence of capture has to come from beyond the image itself.</figcaption>
+</figure>
 
 ## Reading the Picture
 
