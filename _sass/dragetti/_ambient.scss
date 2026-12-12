@@ -157,9 +157,12 @@
   }
 }
 
-@media (max-width: 991.98px) {
-  @include ring-orbits(((82px, 71px, 18deg), (100px, -58px, 103deg), (-78px, 92px, 197deg), (64px, -85px, 281deg)), compact);
-}
+@include ring-orbits((
+  (82px, 71px, 18deg),
+  (100px, -58px, 103deg),
+  (-78px, 92px, 197deg),
+  (64px, -85px, 281deg)
+), compact);
 
 @media (min-width: 992px) {
   .ambient-ring {
@@ -167,5 +170,10 @@
     animation-delay: calc(1.25 * var(--ring-delay));
   }
 
-  @include ring-orbits(((11vw, 80px, 18deg), (14vw, -64px, 103deg), (-12vw, 92px, 197deg), (10vw, -78px, 281deg)), wide);
+  @include ring-orbits((
+    (11vw, 80px, 18deg),
+    (14vw, -64px, 103deg),
+    (-12vw, 92px, 197deg),
+    (10vw, -78px, 281deg)
+  ), wide);
 }
