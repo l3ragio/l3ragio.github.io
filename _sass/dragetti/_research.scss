@@ -234,7 +234,6 @@ article > .content:has(.research-page) {
     &:focus-within .research-line-card {
       border-color: color-mix(in srgb, var(--accent) 48%, var(--border-subtle));
       box-shadow: var(--shadow-sm), 0 0 0 1px color-mix(in srgb, var(--accent) 10%, transparent);
-      transform: translateY(-2px);
     }
 
     &:hover .research-open-mark,
@@ -292,7 +291,6 @@ article > .content:has(.research-page) {
       radial-gradient(circle at 100% 0, color-mix(in srgb, var(--accent) 9%, transparent), transparent 18rem),
       linear-gradient(145deg, color-mix(in srgb, var(--card-bg) 97%, var(--accent)), var(--card-bg));
     transition:
-      transform var(--transition-medium),
       border-color var(--transition-fast),
       box-shadow var(--transition-medium);
 

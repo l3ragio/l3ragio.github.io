@@ -279,6 +279,39 @@ try {
     await snapshot(desktopPage.locator('#sidebar .sidebar-bottom'), 'sidebar-scholarly-profiles.png');
   });
 
+  await check('home pointer stays stable at post edges and over the background', async () => {
+    await open(desktopPage, paths.home);
+    const cards = desktopPage.locator('#post-list a.post-preview');
+    const first = await cards.first().boundingBox();
+    const second = await cards.nth(1).boundingBox();
+    assert.ok(first && second, 'Expected two visible post cards');
+
+    const x = first.x + first.width / 2;
+    const bottom = first.y + first.height;
+    const panel = await desktopPage.locator('#panel-wrapper').boundingBox();
+    assert.ok(panel, 'Expected a desktop sidebar panel');
+
+    const points = [
+      { x: panel.x + panel.width / 2, y: second.y + second.height / 2, overPost: false },
+      { x, y: bottom + 3, overPost: false },
+      { x, y: bottom - 1, overPost: true },
+    ];
+
+    for (const { x, y, overPost } of points) {
+      await desktopPage.mouse.move(x, y);
+      const stable = await desktopPage.evaluate(async ({ x, y, overPost }) => {
+        for (let frame = 0; frame < 20; frame++) {
+          await new Promise(resolve => requestAnimationFrame(resolve));
+          const hit = document.elementFromPoint(x, y);
+          if (!hit || Boolean(hit.closest('a.post-preview')) !== overPost ||
+              (getComputedStyle(hit).cursor === 'pointer') !== overPost) return false;
+        }
+        return true;
+      }, { x, y, overPost });
+      assert.ok(stable, `Unexpected pointer at (${x}, ${y}), over post: ${overPost}`);
+    }
+  });
+
   await check('ambient rings stay visibly in motion under both system settings', async () => {
     const selector = '.ambient-rings[aria-hidden="true"] > .ambient-ring';
     const rings = desktopPage.locator(selector);

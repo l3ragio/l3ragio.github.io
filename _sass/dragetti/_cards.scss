@@ -1,7 +1,7 @@
 // Post-preview card.
 //
 // True card container: bg-raised, hairline border, radius-md, shadow-xs
-// at rest, lift + shadow-sm + accent border on hover. Internal layout
+// at rest, shadow-sm + accent border on hover. Internal layout
 // hierarchy: title (serif 600) -> description (serif muted) -> meta
 // (mono uppercase eyebrow at the bottom).
 //
@@ -16,19 +16,24 @@
   box-shadow: var(--shadow-xs);
   overflow: hidden;
   transition:
-    transform var(--transition-medium),
     box-shadow var(--transition-medium),
     border-color var(--transition-fast);
 
   &:hover {
-    transform: translateY(-2px);
     box-shadow: var(--shadow-sm);
     border-color: rgba(0, 255, 198, 0.20);
   }
 }
 
 .post-preview {
+  position: relative;
   text-decoration: none !important;
+
+  // Keep Chirpy's decorative hover overlay inside the link.
+  &::before {
+    inset: 0;
+    pointer-events: none;
+  }
 
   &:focus-visible {
     outline-offset: -3px;
