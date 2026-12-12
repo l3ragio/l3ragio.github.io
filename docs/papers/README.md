@@ -23,7 +23,8 @@ preferred version's PDF byte for byte and points to Zenodo for every version.
 | `_data/research_publications.yml` | editorial cards on `/research/` (`paper:` links to a generated page) | hand |
 | `docs/papers/zenodo_inventory.json` | machine-readable inventory: works, versions, hashes, PDF checks, exclusions, new records | sync only |
 | `scripts/validate_papers.py` | compliance and completeness checks (CI and `--live`) | - |
-| `docs/papers/PUBLICATION_RECONCILIATION_2026-12-10.md` | dated Zenodo, alphaXiv, GitHub Pages and Google Scholar reconciliation with PDF and citation checks | hand |
+| `docs/papers/PUBLICATION_RECONCILIATION_2026-12-12.md` | December publication refresh, version reconciliation and indexing checklist | hand |
+| `docs/papers/PUBLICATION_RECONCILIATION_2026-12-10.md` | previous Zenodo, alphaXiv, GitHub Pages and Google Scholar reconciliation | hand |
 | `docs/papers/SCHOLAR_RECONCILIATION.md` | historical Zenodo, IRIS and Scholar mapping and the profile to-do list | hand |
 | `docs/papers/GSC_INDEXING_CHECKLIST.md` | live Search Console baseline and post-deployment URL shortlist | hand |
 
@@ -33,8 +34,13 @@ preferred version's PDF byte for byte and points to Zenodo for every version.
    its complete author-written abstract in the description. Verify the title,
    ordered authors, publication date, version and public PDF against the record.
    See [Google Scholar's inclusion guidelines](https://scholar.google.com/intl/en/scholar/inclusion.html).
-2. Run the sync in report mode. A record that is not yet in the gate is
-   listed as `NEW` and is **not** published:
+2. Run the sync in report mode. It queries the public Zenodo API by ORCID
+   and exact creator name, follows every page with all versions enabled, and
+   groups records by concept ID. Review each `NEW` concept against the manifest,
+   deployed URLs, and earlier inventory. Check the creator entries, concept and
+   version DOIs, and the main PDF against the record's checksum before approving
+   a stable slug. A later edition of a known concept uses the existing slug.
+   Keep the dated reconciliation with the release. [Zenodo Records API](https://developers.zenodo.org/#records)
 
    ```bash
    python scripts/sync_zenodo_papers.py --check
@@ -56,9 +62,12 @@ preferred version's PDF byte for byte and points to Zenodo for every version.
    python scripts/sync_zenodo_papers.py
    ```
 
-   Resolve each `PROBLEM:` before opening the PR. Review the diff for unexpected
-   changes to existing papers and verify the selected PDF, complete abstract
-   and version DOI.
+   Resolve each `PROBLEM:` before opening the PR. Verify that every change to
+   an existing page is supported by a public record. Compare title, author order,
+   citation dates and PDF hashes to the previous inventory. Compare the complete
+   abstract with the PDF or the matching archived source, including equations.
+   When the Zenodo description also includes release notes, use a record-pinned
+   abstract override so the landing page shows the paper's abstract on its own.
 5. A generated paper automatically appears in `/research/papers/` and the
    sitemap. Add an editorial card to `_data/research_publications.yml` with
    `paper: <slug>` when the paper belongs in a featured research line.
@@ -77,8 +86,13 @@ preferred version's PDF byte for byte and points to Zenodo for every version.
    triggers the Pages deployment. Check both workflow results before treating
    the change as live.
 8. Validate the public result with `python scripts/validate_papers.py --live`.
-   Check the live sitemap and follow the [Search Console checklist](GSC_INDEXING_CHECKLIST.md).
-   Record any later Scholar discovery in the publication reconciliation.
+   Verify the exact canonical HTML and PDF URLs, both catalogue links, and
+   sitemap membership. Check the existing Search Console sitemap first and
+   submit it once if the canonical URL set changed materially. Inspect each new
+   HTML URL and use the signed-in Search Console UI for live tests and individual
+   indexing requests. Log the actual confirmations, or leave copy-ready URLs
+   and the reason a step remains pending. Record Scholar observations separately
+   from Google Search coverage. [Search Console checklist](GSC_INDEXING_CHECKLIST.md)
 
 For an approved Zenodo version of an existing paper, review any pinned `record`
 and repeat the sync, PR and live validation on the existing slug. The sync
@@ -141,8 +155,7 @@ its own `last_modified_at`.
   `record`, one-based `pdf_page` and `abstract_html`. Keep the author wording
   and notation, using normal paragraphs, emphasis, subscripts and superscripts.
   The sync checks the version association and filters the HTML. The validator
-  compares the rendered abstract to the recorded transcription. Eight papers
-  use this mechanism after the December audit. Reverify the entry on a new
+  compares the rendered abstract to the recorded transcription. Reverify the entry on a new
   version, or remove it once the corresponding Zenodo record carries the
   complete PDF abstract.
 

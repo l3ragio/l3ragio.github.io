@@ -2,8 +2,8 @@
   "generated_by": "scripts/sync_zenodo_papers.py",
   "source": "Zenodo public REST API (anonymous), queries by ORCID and by creator name, all versions",
   "orcid": "0009-0008-7645-8241",
-  "concepts_found": 22,
-  "records_found": 42,
+  "concepts_found": 26,
+  "records_found": 50,
   "works": [
     {
       "slug": "intersection-algebra-ltl",
@@ -1032,6 +1032,7 @@
         "references_section": true
       },
       "iris": [],
+      "alphaxiv": "https://www.alphaxiv.org/abs/2612.synthesizing-antecedent-defeater-structure-exact-neural-causal-laws",
       "versions": [
         {
           "record": 24167400,
@@ -1226,6 +1227,281 @@
           "doi": "10.5281/zenodo.24726425",
           "version": "1.0",
           "date": "2026-12-01",
+          "access": "open",
+          "title": null
+        }
+      ]
+    },
+    {
+      "slug": "mck-attention",
+      "title": "MCK Attention: How Agents Interpret and Construct Knowledge",
+      "authors": [
+        "Bragetti, Davide",
+        "Anastasi, Andrea",
+        "Manchanda, Jiya"
+      ],
+      "type": "Preprint",
+      "concept_record": 25108029,
+      "concept_doi": "10.5281/zenodo.25108029",
+      "preferred_record": 25118042,
+      "preferred_doi": "10.5281/zenodo.25118042",
+      "preferred_version": "1.1",
+      "publication_date": "2026-12-12",
+      "first_published": "2026-12-12",
+      "deposited": "2026-12-12",
+      "license": "cc-by-4.0",
+      "keywords": [
+        "MCK",
+        "Attention",
+        "Transformer Attention",
+        "Knowledge Representation",
+        "Understanding",
+        "Agentic Systems",
+        "Semantic Decoding",
+        "Structural Reachability",
+        "Operator Acquisition",
+        "Temporal Logic",
+        "Feedback Functions",
+        "Empowerment"
+      ],
+      "zenodo_pdf": "https://zenodo.org/records/25118042/files/MCK_Attention.pdf?download=1",
+      "site_page": "https://l3ragio.github.io/research/papers/mck-attention/",
+      "site_pdf": "https://l3ragio.github.io/research/papers/mck-attention/paper.pdf",
+      "pdf_bytes": 837934,
+      "pdf_sha256": "36eaf9f98f18afeac1ead9862c320ad287bc7ed245cc2b9a0f4c61894ced77c5",
+      "pdf_md5_matches_zenodo": true,
+      "pdf_under_5MB": true,
+      "pdf_checks": {
+        "pages": 15,
+        "text_extractable": true,
+        "first_page_title": true,
+        "first_page_title_words": "5/5",
+        "first_page_authors": {
+          "Bragetti": true,
+          "Anastasi": true,
+          "Manchanda": true
+        },
+        "references_section": true
+      },
+      "abstract_pdf_page": 1,
+      "iris": [],
+      "alphaxiv": "https://www.alphaxiv.org/abs/2612.mck-attention-agent-knowledge-construction",
+      "versions": [
+        {
+          "record": 25108030,
+          "doi": "10.5281/zenodo.25108030",
+          "version": "1.0",
+          "date": "2026-12-12",
+          "access": "open",
+          "title": null
+        },
+        {
+          "record": 25118042,
+          "doi": "10.5281/zenodo.25118042",
+          "version": "1.1",
+          "date": "2026-12-12",
+          "access": "open",
+          "title": null
+        }
+      ]
+    },
+    {
+      "slug": "closure-of-causal-consequents",
+      "title": "On the Closure of Causal Consequents",
+      "authors": [
+        "Bragetti, Davide",
+        "Morbidini, Riccardo"
+      ],
+      "type": "Preprint",
+      "concept_record": 25119462,
+      "concept_doi": "10.5281/zenodo.25119462",
+      "preferred_record": 25121701,
+      "preferred_doi": "10.5281/zenodo.25121701",
+      "preferred_version": "v2",
+      "publication_date": "2026-12-12",
+      "first_published": "2026-12-12",
+      "deposited": "2026-12-12",
+      "license": "cc-by-4.0",
+      "keywords": [
+        "necessary and sufficient conditions",
+        "causal closure",
+        "effects",
+        "conservative extension",
+        "ramification problem",
+        "frame problem",
+        "monotone properties",
+        "safety and liveness",
+        "linear temporal logic",
+        "philosophy of science"
+      ],
+      "zenodo_pdf": "https://zenodo.org/records/25121701/files/bragetti_2026_closure_of_causal_consequents.pdf?download=1",
+      "site_page": "https://l3ragio.github.io/research/papers/closure-of-causal-consequents/",
+      "site_pdf": "https://l3ragio.github.io/research/papers/closure-of-causal-consequents/paper.pdf",
+      "pdf_bytes": 472014,
+      "pdf_sha256": "e3be7983a465d550d2cbd13f50673302b1e9ba05488fd3a60dbfa29175098a2d",
+      "pdf_md5_matches_zenodo": true,
+      "pdf_under_5MB": true,
+      "pdf_checks": {
+        "pages": 12,
+        "text_extractable": true,
+        "first_page_title": true,
+        "first_page_title_words": "3/3",
+        "first_page_authors": {
+          "Bragetti": true,
+          "Morbidini": true
+        },
+        "references_section": true
+      },
+      "abstract_pdf_page": 1,
+      "iris": [],
+      "versions": [
+        {
+          "record": 25119463,
+          "doi": "10.5281/zenodo.25119463",
+          "version": "v1",
+          "date": "2026-12-12",
+          "access": "open",
+          "title": null
+        },
+        {
+          "record": 25121701,
+          "doi": "10.5281/zenodo.25121701",
+          "version": "v2",
+          "date": "2026-12-12",
+          "access": "open",
+          "title": null
+        }
+      ]
+    },
+    {
+      "slug": "temporal-causal-antecedents",
+      "title": "Temporal Causal Antecedents: Verification Policies under Observer–System Interactions",
+      "authors": [
+        "Bragetti, Davide",
+        "Partida, Alberto"
+      ],
+      "type": "Preprint",
+      "concept_record": 25119468,
+      "concept_doi": "10.5281/zenodo.25119468",
+      "preferred_record": 25121703,
+      "preferred_doi": "10.5281/zenodo.25121703",
+      "preferred_version": "v2",
+      "publication_date": "2026-12-12",
+      "first_published": "2026-12-12",
+      "deposited": "2026-12-12",
+      "license": "cc-by-4.0",
+      "keywords": [
+        "causal antecedents",
+        "sufficient and necessary conditions",
+        "defeaters",
+        "interventions",
+        "finite-state mechanisms",
+        "observer effect",
+        "verification",
+        "hypothesis classes",
+        "resets",
+        "linear temporal logic"
+      ],
+      "zenodo_pdf": "https://zenodo.org/records/25121703/files/bragetti_2026_temporal_causal_antecedents.pdf?download=1",
+      "site_page": "https://l3ragio.github.io/research/papers/temporal-causal-antecedents/",
+      "site_pdf": "https://l3ragio.github.io/research/papers/temporal-causal-antecedents/paper.pdf",
+      "pdf_bytes": 485053,
+      "pdf_sha256": "8e07004ccb90ce8db1032fa9265270282c65792df1ce211825e14afdd99184dd",
+      "pdf_md5_matches_zenodo": true,
+      "pdf_under_5MB": true,
+      "pdf_checks": {
+        "pages": 11,
+        "text_extractable": true,
+        "first_page_title": true,
+        "first_page_title_words": "9/9",
+        "first_page_authors": {
+          "Bragetti": true,
+          "Partida": true
+        },
+        "references_section": true
+      },
+      "abstract_pdf_page": 1,
+      "iris": [],
+      "versions": [
+        {
+          "record": 25119469,
+          "doi": "10.5281/zenodo.25119469",
+          "version": "v1",
+          "date": "2026-12-12",
+          "access": "open",
+          "title": null
+        },
+        {
+          "record": 25121703,
+          "doi": "10.5281/zenodo.25121703",
+          "version": "v2",
+          "date": "2026-12-12",
+          "access": "open",
+          "title": null
+        }
+      ]
+    },
+    {
+      "slug": "completeness-of-expanding-experimental-inventories",
+      "title": "On the Completeness of Expanding Experimental Inventories",
+      "authors": [
+        "Bragetti, Davide"
+      ],
+      "type": "Preprint",
+      "concept_record": 25119515,
+      "concept_doi": "10.5281/zenodo.25119515",
+      "preferred_record": 25121809,
+      "preferred_doi": "10.5281/zenodo.25121809",
+      "preferred_version": "v2",
+      "publication_date": "2026-12-12",
+      "first_published": "2026-12-12",
+      "deposited": "2026-12-12",
+      "license": "cc-by-4.0",
+      "keywords": [
+        "experimental design",
+        "completeness",
+        "causal closure",
+        "fairness",
+        "Borel hierarchy",
+        "omega-regular languages",
+        "safety and liveness",
+        "linear temporal logic",
+        "necessary and sufficient conditions",
+        "philosophy of science"
+      ],
+      "zenodo_pdf": "https://zenodo.org/records/25121809/files/bragetti_2026_completeness_of_expanding_experimental_inventories.pdf?download=1",
+      "site_page": "https://l3ragio.github.io/research/papers/completeness-of-expanding-experimental-inventories/",
+      "site_pdf": "https://l3ragio.github.io/research/papers/completeness-of-expanding-experimental-inventories/paper.pdf",
+      "pdf_bytes": 531884,
+      "pdf_sha256": "709d1c73e34b60bf35d11753738bc61027dd56226f33a4f22cc1db5bc75b5388",
+      "pdf_md5_matches_zenodo": true,
+      "pdf_under_5MB": true,
+      "pdf_checks": {
+        "pages": 13,
+        "text_extractable": true,
+        "first_page_title": true,
+        "first_page_title_words": "4/4",
+        "first_page_authors": {
+          "Bragetti": true
+        },
+        "references_section": true
+      },
+      "abstract_pdf_page": 1,
+      "iris": [],
+      "versions": [
+        {
+          "record": 25119516,
+          "doi": "10.5281/zenodo.25119516",
+          "version": "v1",
+          "date": "2026-12-12",
+          "access": "open",
+          "title": null
+        },
+        {
+          "record": 25121809,
+          "doi": "10.5281/zenodo.25121809",
+          "version": "v2",
+          "date": "2026-12-12",
           "access": "open",
           "title": null
         }

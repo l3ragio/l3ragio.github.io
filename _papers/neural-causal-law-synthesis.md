@@ -48,5 +48,6 @@ versions:
 bibtex_key: bragetti2026neuralcausallaws
 bibtex: "@misc{bragetti2026neuralcausallaws,\n  title = {Synthesizing Antecedent and Defeater Structure in Exact Neural Causal Laws by Direct Editing and Training},\n  author = {Bragetti, Davide},\n  year = {2026},\n  month = nov,\n  doi = {10.5281/zenodo.24167400},\n  publisher = {Zenodo},\n  note = {Preprint}\n}\n"
 research_line: Causal Laws & Antecedent Closure
-last_modified_at: '2026-12-10T00:27:14+00:00'
+alphaxiv: https://www.alphaxiv.org/abs/2612.synthesizing-antecedent-defeater-structure-exact-neural-causal-laws
+last_modified_at: '2026-12-12T12:07:36+00:00'
 ---
