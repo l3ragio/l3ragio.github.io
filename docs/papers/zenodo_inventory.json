@@ -3,7 +3,7 @@
   "source": "Zenodo public REST API (anonymous), queries by ORCID and by creator name, all versions",
   "orcid": "0009-0008-7645-8241",
   "concepts_found": 26,
-  "records_found": 50,
+  "records_found": 51,
   "works": [
     {
       "slug": "intersection-algebra-ltl",
@@ -1053,12 +1053,12 @@
       "type": "Preprint",
       "concept_record": 24661640,
       "concept_doi": "10.5281/zenodo.24661640",
-      "preferred_record": 24664519,
-      "preferred_doi": "10.5281/zenodo.24664519",
-      "preferred_version": "1.1",
-      "publication_date": "2026-11-29",
+      "preferred_record": 25158527,
+      "preferred_doi": "10.5281/zenodo.25158527",
+      "preferred_version": "1.2",
+      "publication_date": "2026-12-13",
       "first_published": "2026-11-29",
-      "deposited": "2026-11-29",
+      "deposited": "2026-12-13",
       "license": "cc-by-4.0",
       "keywords": [
         "Computational Complexity",
@@ -1072,15 +1072,15 @@
         "Observer-Relative Computation",
         "Expressive Evolution"
       ],
-      "zenodo_pdf": "https://zenodo.org/records/24664519/files/Understanding_versus_Complexity.pdf?download=1",
+      "zenodo_pdf": "https://zenodo.org/records/25158527/files/Understanding_versus_Complexity.pdf?download=1",
       "site_page": "https://l3ragio.github.io/research/papers/understanding-versus-complexity/",
       "site_pdf": "https://l3ragio.github.io/research/papers/understanding-versus-complexity/paper.pdf",
-      "pdf_bytes": 533608,
-      "pdf_sha256": "52f08eada451caf16cabb248bcbd01d06ccdf88aad0c1087bf935deb71f421e7",
+      "pdf_bytes": 543735,
+      "pdf_sha256": "477bb8295569daa0f0c28f2c517e79201d1b2ca64f1e5f340e812d47f116531e",
       "pdf_md5_matches_zenodo": true,
       "pdf_under_5MB": true,
       "pdf_checks": {
-        "pages": 11,
+        "pages": 12,
         "text_extractable": true,
         "first_page_title": true,
         "first_page_title_words": "8/8",
@@ -1105,6 +1105,14 @@
           "doi": "10.5281/zenodo.24664519",
           "version": "1.1",
           "date": "2026-11-29",
+          "access": "open",
+          "title": null
+        },
+        {
+          "record": 25158527,
+          "doi": "10.5281/zenodo.25158527",
+          "version": "1.2",
+          "date": "2026-12-13",
           "access": "open",
           "title": null
         }

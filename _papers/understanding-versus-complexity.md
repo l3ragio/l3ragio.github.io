@@ -9,14 +9,14 @@ authors_display:
 - Davide Bragetti
 publication_type: Preprint
 zenodo_type: preprint
-publication_date: '2026-11-29'
+publication_date: '2026-12-13'
 first_published: '2026-11-29'
-online_date: '2026-11-29'
+online_date: '2026-12-13'
 year: '2026'
 concept_doi: 10.5281/zenodo.24661640
-version_doi: 10.5281/zenodo.24664519
-version: '1.1'
-zenodo_record: 24664519
+version_doi: 10.5281/zenodo.25158527
+version: '1.2'
+zenodo_record: 25158527
 zenodo_concept: 24661640
 license: cc-by-4.0
 keywords:
@@ -30,15 +30,15 @@ keywords:
 - Operator Sufficiency
 - Observer-Relative Computation
 - Expressive Evolution
-abstract_html: '<p>What becomes of a computational frontier when the knowledge that sustains it changes? Starting from P versus NP, and settling no classical question, we separate the complexity of a problem from the standing of an agent. In the MCK classification, M marks what an agent understands, C what remains opaque and K what acts as an operator; opacity may be absorbed by understanding, C ⊆ M, without disappearing. The chain of classes from NL to EXPSPACE has an order-reversing representation through the operators that suffice for each class: an agent that acquires one operator, and holds the reductions to it, changes its reach over the chain while no inclusion between classes changes. Generators change the evidential value of representations analogously. Statements about such an agent, read in time against a fixed line, can hold, fail and hold again: one acquisition may close an operational frontier and open an epistemic one. Beliefs about these futures act through policies of inquiry, and difficulty that disappears in one language may be reconstituted in the next.</p><p><strong>Acknowledgements.</strong> The author thanks Daniele Venturi, Silvio Micali, Giuseppe F. Italiano, Cas Cremers and Carmelo Asaro. Micali, Italiano, Cremers and Asaro are coauthors of companion papers on which this essay builds. They are not authors of this essay, and its content, including any error, is the responsibility of the author.</p><p><strong>Use of AI systems.</strong> This work was developed with the assistance of Claude, an AI system developed by Anthropic, PBC, and ChatGPT, developed by OpenAI. These systems assisted with mathematical exploration, the examination of formal arguments, literature recovery, manuscript development, computational validation, and internal critical reviews. The author takes responsibility for the scientific claims, interpretations, and final content of the manuscript.</p><p><strong>Version note.</strong> Version 1.1 refines the title and clarifies the distinction between the known domain and understanding in the MCK framework. The mathematical results, illustrations and principal scientific argument remain unchanged.</p>'
+abstract_html: '<p>What becomes of a computational frontier when the knowledge that sustains it changes? Starting from P versus NP, and settling no classical question, we separate the complexity of a problem from the standing of an agent. In the MCK classification, M marks what an agent understands, C what remains opaque and K what acts as an operator; opacity may be absorbed by understanding, C ⊆ M, without disappearing. The chain of classes from NL to EXPSPACE has an order-reversing representation through the operators that suffice for each class: an agent that acquires one operator, and holds the reductions to it, changes its reach over the chain while no inclusion between classes changes. Generators change the evidential value of representations analogously. Statements about such an agent, read in time against a fixed line, can hold, fail and hold again: one acquisition may close an operational frontier and open an epistemic one. Beliefs about these futures act through policies of inquiry, and difficulty that disappears in one language may be reconstituted in the next.</p><p><strong>Acknowledgements.</strong> The author thanks Daniele Venturi, Silvio Micali, Giuseppe F. Italiano, Cas Cremers and Carmelo Asaro. Micali, Italiano, Cremers and Asaro are coauthors of companion papers on which this essay builds. They are not authors of this essay, and its content, including any error, is the responsibility of the author.</p><p><strong>Use of AI systems.</strong> This work was developed with the assistance of Claude, an AI system developed by Anthropic, PBC, and ChatGPT, developed by OpenAI. These systems assisted with mathematical exploration, the examination of formal arguments, literature recovery, manuscript development, computational validation, and internal critical reviews. The author takes responsibility for the scientific claims, interpretations, and final content of the manuscript.</p><p><strong>Version note.</strong> Version 1.2 adds a worked example to the technical supplement (Section 11): a certified structural guarantee, compiled into a rule, changes which procedures an agent may admit and lowers its cost, while the query complexity of the task on its instances stays the same. The essay points to it in Section 5 with a new Figure 5, and Figures 2 and 4 carry plainer labels. The results of version 1.1 are unchanged.</p>'
 description: What becomes of a computational frontier when the knowledge that sustains it changes? Starting from P versus NP, and settling no classical question, we separate the complexity of a problem from the standing of an agent. In the MCK classification, M marks what an agent understands, C what remains...
 pdf:
   file: paper.pdf
-  bytes: 533608
-  sha256: 52f08eada451caf16cabb248bcbd01d06ccdf88aad0c1087bf935deb71f421e7
-  md5: b436f0213f0cf157158e8fd1b52a9a6b
+  bytes: 543735
+  sha256: 477bb8295569daa0f0c28f2c517e79201d1b2ca64f1e5f340e812d47f116531e
+  md5: 3da5319a8f9f7f5407a20f978f9b2190
   zenodo_file: Understanding_versus_Complexity.pdf
-  zenodo_url: https://zenodo.org/records/24664519/files/Understanding_versus_Complexity.pdf?download=1
+  zenodo_url: https://zenodo.org/records/25158527/files/Understanding_versus_Complexity.pdf?download=1
 versions:
 - record: 24661641
   doi: 10.5281/zenodo.24661641
@@ -52,10 +52,16 @@ versions:
   date: '2026-11-29'
   access: open
   title: null
+- record: 25158527
+  doi: 10.5281/zenodo.25158527
+  version: '1.2'
+  date: '2026-12-13'
+  access: open
+  title: null
 bibtex_key: bragetti2026understanding
-bibtex: "@misc{bragetti2026understanding,\n  title = {Understanding versus Complexity: On the Disappearance, Inversion and Reconstitution of Computational Frontiers},\n  author = {Bragetti, Davide},\n  year = {2026},\n  month = nov,\n  doi = {10.5281/zenodo.24664519},\n  publisher = {Zenodo},\n  note = {Preprint}\n}\n"
+bibtex: "@misc{bragetti2026understanding,\n  title = {Understanding versus Complexity: On the Disappearance, Inversion and Reconstitution of Computational Frontiers},\n  author = {Bragetti, Davide},\n  year = {2026},\n  month = dec,\n  doi = {10.5281/zenodo.25158527},\n  publisher = {Zenodo},\n  note = {Preprint}\n}\n"
 research_line: MCK Properties
 project: /research/mck-properties/
 alphaxiv: https://www.alphaxiv.org/abs/2611.understanding-complexity-computational-frontiers
-last_modified_at: '2026-12-10T00:27:14+00:00'
+last_modified_at: '2026-12-13T15:55:07+00:00'
 ---
