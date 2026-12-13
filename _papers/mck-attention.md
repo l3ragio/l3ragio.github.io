@@ -6,21 +6,19 @@ slug: mck-attention
 authors:
 - Bragetti, Davide
 - Anastasi, Andrea
-- Manchanda, Jiya
 authors_display:
 - Davide Bragetti
 - Andrea Anastasi
-- Jiya Manchanda
 publication_type: Preprint
 zenodo_type: preprint
-publication_date: '2026-12-12'
-first_published: '2026-12-12'
-online_date: '2026-12-12'
+publication_date: '2026-12-13'
+first_published: '2026-12-13'
+online_date: '2026-12-13'
 year: '2026'
 concept_doi: 10.5281/zenodo.25108029
-version_doi: 10.5281/zenodo.25118042
-version: '1.1'
-zenodo_record: 25118042
+version_doi: 10.5281/zenodo.25157478
+version: '1.3'
+zenodo_record: 25157478
 zenodo_concept: 25108029
 license: cc-by-4.0
 keywords:
@@ -41,28 +39,28 @@ abstract_pdf_page: 1
 description: An agent interprets what it encounters by applying operations it holds. Some of these operations can establish understanding by exhibiting a valid certificate. It runs repertoire members to decode, verify, simulate or evaluate responses, and composes repertoire members into new ones. MCK...
 pdf:
   file: paper.pdf
-  bytes: 837934
-  sha256: 36eaf9f98f18afeac1ead9862c320ad287bc7ed245cc2b9a0f4c61894ced77c5
-  md5: 628b817b6f9cea405dafe9cf3d765786
+  bytes: 837258
+  sha256: 1ccd54776bbf619baa74ca7c59afbe16b58df86c09330ff2dea52ba9292a2e26
+  md5: f4ea44dfe177b71add2915a82b96a1f1
   zenodo_file: MCK_Attention.pdf
-  zenodo_url: https://zenodo.org/records/25118042/files/MCK_Attention.pdf?download=1
+  zenodo_url: https://zenodo.org/records/25157478/files/MCK_Attention.pdf?download=1
 versions:
-- record: 25108030
-  doi: 10.5281/zenodo.25108030
-  version: '1.0'
-  date: '2026-12-12'
+- record: 25153983
+  doi: 10.5281/zenodo.25153983
+  version: '1.2'
+  date: '2026-12-13'
   access: open
   title: null
-- record: 25118042
-  doi: 10.5281/zenodo.25118042
-  version: '1.1'
-  date: '2026-12-12'
+- record: 25157478
+  doi: 10.5281/zenodo.25157478
+  version: '1.3'
+  date: '2026-12-13'
   access: open
   title: null
 bibtex_key: bragetti2026mckattention
-bibtex: "@misc{bragetti2026mckattention,\n  title = {MCK Attention: How Agents Interpret and Construct Knowledge},\n  author = {Bragetti, Davide and Anastasi, Andrea and Manchanda, Jiya},\n  year = {2026},\n  month = dec,\n  doi = {10.5281/zenodo.25118042},\n  publisher = {Zenodo},\n  note = {Preprint}\n}\n"
+bibtex: "@misc{bragetti2026mckattention,\n  title = {MCK Attention: How Agents Interpret and Construct Knowledge},\n  author = {Bragetti, Davide and Anastasi, Andrea},\n  year = {2026},\n  month = dec,\n  doi = {10.5281/zenodo.25157478},\n  publisher = {Zenodo},\n  note = {Preprint}\n}\n"
 research_line: MCK Properties
 project: /research/mck-properties/
 alphaxiv: https://www.alphaxiv.org/abs/2612.mck-attention-agent-knowledge-construction
-last_modified_at: '2026-12-12T12:07:38+00:00'
+last_modified_at: '2026-12-13T16:29:43+00:00'
 ---

@@ -158,9 +158,9 @@ In the [note on causal antecedents][closure], the question was what the old reco
 
 ## Provenance
 
-*Understanding versus Complexity: On the Disappearance, Inversion and Reconstitution of Computational Frontiers* is a preprint by Davide Bragetti. Version 1.1, dated 29 November 2026, refines the title and clarifies the difference between the known domain and understanding in MCK. The Zenodo record includes the technical supplement with proofs, countermodels and finite checks. The essay names the people whose feedback and companion work it drew on in its acknowledgements. [Zenodo v1.1][zenodo] · [alphaXiv][alphaxiv] · [Paper page][landing]
+*Understanding versus Complexity: On the Disappearance, Inversion and Reconstitution of Computational Frontiers* is a preprint by Davide Bragetti. The illustrations above adapt the figures from version 1.1. Version 1.2, dated 13 December 2026, adds Figure 5 and a worked example in Supplement ?11 about compiling a certified structural guarantee into a rule. The Zenodo record includes the technical supplement with proofs, countermodels and finite checks. The essay names the people whose feedback and companion work it drew on in its acknowledgements. [Zenodo v1.2][zenodo] · [alphaXiv][alphaxiv] · [Paper page][landing]
 
-[zenodo]: https://doi.org/10.5281/zenodo.24664519
+[zenodo]: https://doi.org/10.5281/zenodo.25158527
 [alphaxiv]: https://www.alphaxiv.org/abs/2611.understanding-complexity-computational-frontiers
 [landing]: /research/papers/understanding-versus-complexity/
 [paper]: /research/papers/understanding-versus-complexity/paper.pdf

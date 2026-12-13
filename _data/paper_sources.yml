@@ -125,8 +125,8 @@ papers:
     research_line: Causal Laws & Antecedent Closure
     alphaxiv: https://www.alphaxiv.org/abs/2612.synthesizing-antecedent-defeater-structure-exact-neural-causal-laws
 
-  # Published and approved by the author on 2026-11-29 (version 1.1). The record carries the essay and a
-  # technical supplement; the essay is mirrored. alphaXiv PDF checked byte-identical to the Zenodo essay.
+  # Zenodo carries the essay and a technical supplement. Mirror the latest public essay.
+  # alphaXiv is a discussion copy and can lag the Zenodo release.
   - slug: understanding-versus-complexity
     concept: 24661640
     pdf_file: Understanding_versus_Complexity.pdf

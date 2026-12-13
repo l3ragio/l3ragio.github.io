@@ -10,7 +10,7 @@ GitHub Pages status describes the pre-release baseline. DOI and version identify
 
 | Paper | Zenodo record | DOI | Version | GitHub Pages | Action |
 |---|---|---|---|---|---|
-| MCK Attention: How Agents Interpret and Construct Knowledge | [25118042](https://zenodo.org/records/25118042) | [10.5281/zenodo.25118042](https://doi.org/10.5281/zenodo.25118042) | 1.1 | Absent at baseline | NEW_PUBLICATION · [Add](https://l3ragio.github.io/research/papers/mck-attention/) |
+| MCK Attention: How Agents Interpret and Construct Knowledge | Earlier record withdrawn | See the [current edition](https://l3ragio.github.io/research/papers/mck-attention/) | Historical | Absent at baseline | NEW_PUBLICATION at this release |
 | On the Closure of Causal Consequents | [25121701](https://zenodo.org/records/25121701) | [10.5281/zenodo.25121701](https://doi.org/10.5281/zenodo.25121701) | v2 | Absent at baseline | NEW_PUBLICATION · [Add](https://l3ragio.github.io/research/papers/closure-of-causal-consequents/) |
 | Temporal Causal Antecedents: Verification Policies under Observer–System Interactions | [25121703](https://zenodo.org/records/25121703) | [10.5281/zenodo.25121703](https://doi.org/10.5281/zenodo.25121703) | v2 | Absent at baseline | NEW_PUBLICATION · [Add](https://l3ragio.github.io/research/papers/temporal-causal-antecedents/) |
 | On the Completeness of Expanding Experimental Inventories | [25121809](https://zenodo.org/records/25121809) | [10.5281/zenodo.25121809](https://doi.org/10.5281/zenodo.25121809) | v2 | Absent at baseline | NEW_PUBLICATION · [Add](https://l3ragio.github.io/research/papers/completeness-of-expanding-experimental-inventories/) |
@@ -43,7 +43,7 @@ The four new concepts each have two editions. Earlier records 25108030, 25119463
 
 | Title | Authors in order | Version DOI | HTML | PDF |
 |---|---|---|---|---|
-| MCK Attention: How Agents Interpret and Construct Knowledge | Davide Bragetti, Andrea Anastasi, Jiya Manchanda | [10.5281/zenodo.25118042](https://doi.org/10.5281/zenodo.25118042) | [HTML](https://l3ragio.github.io/research/papers/mck-attention/) | [PDF](https://l3ragio.github.io/research/papers/mck-attention/paper.pdf) |
+| MCK Attention: How Agents Interpret and Construct Knowledge | See the current edition | [Latest DOI](https://doi.org/10.5281/zenodo.25108029) | [HTML](https://l3ragio.github.io/research/papers/mck-attention/) | [PDF](https://l3ragio.github.io/research/papers/mck-attention/paper.pdf) |
 | On the Closure of Causal Consequents | Davide Bragetti, Riccardo Morbidini | [10.5281/zenodo.25121701](https://doi.org/10.5281/zenodo.25121701) | [HTML](https://l3ragio.github.io/research/papers/closure-of-causal-consequents/) | [PDF](https://l3ragio.github.io/research/papers/closure-of-causal-consequents/paper.pdf) |
 | Temporal Causal Antecedents: Verification Policies under Observer–System Interactions | Davide Bragetti, Alberto Partida | [10.5281/zenodo.25121703](https://doi.org/10.5281/zenodo.25121703) | [HTML](https://l3ragio.github.io/research/papers/temporal-causal-antecedents/) | [PDF](https://l3ragio.github.io/research/papers/temporal-causal-antecedents/paper.pdf) |
 | On the Completeness of Expanding Experimental Inventories | Davide Bragetti | [10.5281/zenodo.25121809](https://doi.org/10.5281/zenodo.25121809) | [HTML](https://l3ragio.github.io/research/papers/completeness-of-expanding-experimental-inventories/) | [PDF](https://l3ragio.github.io/research/papers/completeness-of-expanding-experimental-inventories/paper.pdf) |

@@ -28,6 +28,12 @@ preferred version's PDF byte for byte and points to Zenodo for every version.
 | `docs/papers/SCHOLAR_RECONCILIATION.md` | historical Zenodo, IRIS and Scholar mapping and the profile to-do list | hand |
 | `docs/papers/GSC_INDEXING_CHECKLIST.md` | live Search Console baseline and post-deployment URL shortlist | hand |
 
+## Updating an existing paper
+
+Run the same paginated author and ORCID discovery. Compare by concept DOI, then verify the latest public record, exact creator order, dates, author abstract and PDF checksum. Preserve the canonical HTML and PDF paths. Recheck a record-pinned abstract even when the words match. A release can carry a correction to authorship, and a withdrawn edition should not be advertised as available. An alphaXiv discussion link can point to an older copy, so compare PDF checksums before describing it as the current edition. See the [13 December reconciliation](PUBLICATION_RECONCILIATION_2026-12-13.md).
+
+Keep internal manuscript drafts and change proposals outside the public repository. Jekyll exclusions control the generated site. The source of a public GitHub repository remains visible.
+
 ## Publishing a new Zenodo paper
 
 1. Release the approved paper on Zenodo as open access under CC BY 4.0. Use

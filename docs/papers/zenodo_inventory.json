@@ -1245,18 +1245,17 @@
       "title": "MCK Attention: How Agents Interpret and Construct Knowledge",
       "authors": [
         "Bragetti, Davide",
-        "Anastasi, Andrea",
-        "Manchanda, Jiya"
+        "Anastasi, Andrea"
       ],
       "type": "Preprint",
       "concept_record": 25108029,
       "concept_doi": "10.5281/zenodo.25108029",
-      "preferred_record": 25118042,
-      "preferred_doi": "10.5281/zenodo.25118042",
-      "preferred_version": "1.1",
-      "publication_date": "2026-12-12",
-      "first_published": "2026-12-12",
-      "deposited": "2026-12-12",
+      "preferred_record": 25157478,
+      "preferred_doi": "10.5281/zenodo.25157478",
+      "preferred_version": "1.3",
+      "publication_date": "2026-12-13",
+      "first_published": "2026-12-13",
+      "deposited": "2026-12-13",
       "license": "cc-by-4.0",
       "keywords": [
         "MCK",
@@ -1272,11 +1271,11 @@
         "Feedback Functions",
         "Empowerment"
       ],
-      "zenodo_pdf": "https://zenodo.org/records/25118042/files/MCK_Attention.pdf?download=1",
+      "zenodo_pdf": "https://zenodo.org/records/25157478/files/MCK_Attention.pdf?download=1",
       "site_page": "https://l3ragio.github.io/research/papers/mck-attention/",
       "site_pdf": "https://l3ragio.github.io/research/papers/mck-attention/paper.pdf",
-      "pdf_bytes": 837934,
-      "pdf_sha256": "36eaf9f98f18afeac1ead9862c320ad287bc7ed245cc2b9a0f4c61894ced77c5",
+      "pdf_bytes": 837258,
+      "pdf_sha256": "1ccd54776bbf619baa74ca7c59afbe16b58df86c09330ff2dea52ba9292a2e26",
       "pdf_md5_matches_zenodo": true,
       "pdf_under_5MB": true,
       "pdf_checks": {
@@ -1286,8 +1285,7 @@
         "first_page_title_words": "5/5",
         "first_page_authors": {
           "Bragetti": true,
-          "Anastasi": true,
-          "Manchanda": true
+          "Anastasi": true
         },
         "references_section": true
       },
@@ -1296,18 +1294,18 @@
       "alphaxiv": "https://www.alphaxiv.org/abs/2612.mck-attention-agent-knowledge-construction",
       "versions": [
         {
-          "record": 25108030,
-          "doi": "10.5281/zenodo.25108030",
-          "version": "1.0",
-          "date": "2026-12-12",
+          "record": 25153983,
+          "doi": "10.5281/zenodo.25153983",
+          "version": "1.2",
+          "date": "2026-12-13",
           "access": "open",
           "title": null
         },
         {
-          "record": 25118042,
-          "doi": "10.5281/zenodo.25118042",
-          "version": "1.1",
-          "date": "2026-12-12",
+          "record": 25157478,
+          "doi": "10.5281/zenodo.25157478",
+          "version": "1.3",
+          "date": "2026-12-13",
           "access": "open",
           "title": null
         }
