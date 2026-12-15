@@ -129,6 +129,8 @@ This part is my reading, not a result of the note. A claim that an evaluation, a
 
 The note grows out of an earlier manuscript from 2017. It is posted on alphaXiv under the author's profile and archived as a preprint. [Zenodo](https://doi.org/10.5281/zenodo.24217158)
 
+The acknowledgements in version 2 thank Cas Cremers for scientific review and conceptual feedback on the 2017 manuscript. The Zenodo record for that edition also lists Cas Cremers as a non-author contributor. [Zenodo v2](https://doi.org/10.5281/zenodo.24538897)
+
 Version 3, dated 15 December 2026, corrects the record metadata and the closing statement, which now concerns AI assistance only; the text is that of version 2. [Zenodo v3](https://doi.org/10.5281/zenodo.25252863)
 
 Version 2, dated 25 November 2026, adds Figure 1, the polarity corollary and the remark on recovery along a trace. It carries forward the proposition from version 1, which remains available through the Zenodo record. [Zenodo v2](https://doi.org/10.5281/zenodo.24538897) · [alphaXiv](https://www.alphaxiv.org/abs/2611.closure-causal-antecedents)
