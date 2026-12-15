@@ -3,7 +3,7 @@
   "source": "Zenodo public REST API (anonymous), queries by ORCID and by creator name, all versions",
   "orcid": "0009-0008-7645-8241",
   "concepts_found": 27,
-  "records_found": 53,
+  "records_found": 54,
   "works": [
     {
       "slug": "intersection-algebra-ltl",
@@ -1319,12 +1319,12 @@
       "type": "Preprint",
       "concept_record": 25119462,
       "concept_doi": "10.5281/zenodo.25119462",
-      "preferred_record": 25121701,
-      "preferred_doi": "10.5281/zenodo.25121701",
-      "preferred_version": "v2",
-      "publication_date": "2026-12-12",
+      "preferred_record": 25256752,
+      "preferred_doi": "10.5281/zenodo.25256752",
+      "preferred_version": "v3",
+      "publication_date": "2026-12-15",
       "first_published": "2026-12-12",
-      "deposited": "2026-12-12",
+      "deposited": "2026-12-15",
       "license": "cc-by-4.0",
       "keywords": [
         "necessary and sufficient conditions",
@@ -1338,11 +1338,11 @@
         "linear temporal logic",
         "philosophy of science"
       ],
-      "zenodo_pdf": "https://zenodo.org/records/25121701/files/bragetti_2026_closure_of_causal_consequents.pdf?download=1",
+      "zenodo_pdf": "https://zenodo.org/records/25256752/files/bragetti_2026_closure_of_causal_consequents.pdf?download=1",
       "site_page": "https://l3ragio.github.io/research/papers/closure-of-causal-consequents/",
       "site_pdf": "https://l3ragio.github.io/research/papers/closure-of-causal-consequents/paper.pdf",
-      "pdf_bytes": 472014,
-      "pdf_sha256": "e3be7983a465d550d2cbd13f50673302b1e9ba05488fd3a60dbfa29175098a2d",
+      "pdf_bytes": 471908,
+      "pdf_sha256": "f22baf4008af50fd1b930f8592630a2921bd0a7ebefda575b59b6b4dc6c91505",
       "pdf_md5_matches_zenodo": true,
       "pdf_under_5MB": true,
       "pdf_checks": {
@@ -1372,6 +1372,14 @@
           "doi": "10.5281/zenodo.25121701",
           "version": "v2",
           "date": "2026-12-12",
+          "access": "open",
+          "title": null
+        },
+        {
+          "record": 25256752,
+          "doi": "10.5281/zenodo.25256752",
+          "version": "v3",
+          "date": "2026-12-15",
           "access": "open",
           "title": null
         }
