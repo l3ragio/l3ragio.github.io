@@ -6,21 +6,19 @@ slug: verification-policies-semantic-decoding
 authors:
 - Bragetti, Davide
 - Micali, Silvio
-- Cremers, Cas
 authors_display:
 - Davide Bragetti
 - Silvio Micali
-- Cas Cremers
 publication_type: Preprint
 zenodo_type: preprint
-publication_date: '2026-11-23'
+publication_date: '2026-12-15'
 first_published: '2026-11-23'
-online_date: '2026-11-23'
+online_date: '2026-12-15'
 year: '2026'
 concept_doi: 10.5281/zenodo.24470586
-version_doi: 10.5281/zenodo.24470587
-version: '1.0'
-zenodo_record: 24470587
+version_doi: 10.5281/zenodo.25245284
+version: '1.1'
+zenodo_record: 25245284
 zenodo_concept: 24470586
 license: cc-by-4.0
 keywords:
@@ -33,15 +31,15 @@ keywords:
 - coliveness
 - finite evidence
 - runtime verification
-abstract_html: '<p>A message may have several admissible interpretations: some that the verifier understands and finds supported, others that it finds contradicted, opaque or operational, and some that never end. We study five rules for accepting such a message, stated in the MCK classification of artifacts. Three rules look at where an interpretation ends: every one at a supported statement the verifier understands (A), at least one there (B), none at an inert opaque item (C). Two look only at verdicts: at least one is supported (E), none is contradicted (N). The regional requirements determine what a verifier must retain to decide the rules: two regional facts beyond the verdicts. The operations the verifier admits determine when finite evidence settles the claim that a rule always, or eventually, accepts; we place these claims in the published algebra of safety, cosafety, liveness and coliveness.</p><p>Formal verification coverage: Lean statements of Proposition 4 and Theorems 5-7 are proved and checked with Lean 4.36.0 (core library only; standard axioms propext, Classical.choice, Quot.sound). Tables 1 and 3, the composite entries of Figure 2, and Sections 3 and 6 are outside the formalization. The correspondence between the Lean statements and the paper was reviewed by automated (model) reviewers; no independent human review has been made.</p><p>Section 6 also names an open research direction (generative decoding): whether a stochastic mechanism that generates candidate edges or decoders would extend stalled decodings, or make a stated policy accept, with probability one. It is not a result of the paper, nothing about it is proved, and it is not formalized in Lean.</p><p>Contributors (not authors): Carmelo Asaro and Giuseppe Francesco Italiano, for suggestions that led to the paragraph on generative decoding (Section 6).</p><p>Use of AI tools: Under the first author''s direction, Claude Code (Anthropic) drafted the text, proofs, checks and figures, and ChatGPT (OpenAI) helped prepare the review instructions. The first author proposed the policies; all authors are responsible for the work.</p>'
+abstract_html: '<p>A message may have several admissible interpretations: some that the verifier understands and finds supported, others that it finds contradicted, opaque or operational, and some that never end. We study five rules for accepting such a message, stated in the MCK classification of artifacts. Three rules look at where an interpretation ends: every one at a supported statement the verifier understands (A), at least one there (B), none at an inert opaque item (C). Two look only at verdicts: at least one is supported (E), none is contradicted (N). The regional requirements determine what a verifier must retain to decide the rules: two regional facts beyond the verdicts. The operations the verifier admits determine when finite evidence settles the claim that a rule always, or eventually, accepts; we place these claims in the published algebra of safety, cosafety, liveness and coliveness.</p><p>Formal verification coverage: Lean statements of Proposition 4 and Theorems 5-7 are proved and checked with Lean 4.36.0 (core library only; standard axioms propext, Classical.choice, Quot.sound). Tables 1 and 3, the composite entries of Figure 2, and Sections 3 and 6 are outside the formalization. The correspondence between the Lean statements and the paper was reviewed by automated (model) reviewers; no independent human review has been made.</p><p>Section 6 also names an open research direction (generative decoding): whether a stochastic mechanism that generates candidate edges or decoders would extend stalled decodings, or make a stated policy accept, with probability one. It is not a result of the paper, nothing about it is proved, and it is not formalized in Lean.</p><p>Contributors (not authors): Cas Cremers (CISPA Helmholtz Center for Information Security), whose insights were extremely influential in the development of this work; Carmelo Asaro and Giuseppe Francesco Italiano, for suggestions that led to the paragraph on generative decoding (Section 6).</p><p>Version 1.1 changes the authorship only: Cas Cremers, an author of version 1.0, is now acknowledged as a contributor and not listed as an author. The scientific content is that of version 1.0.</p><p>Use of AI tools: Under the first author''s direction, Claude Code (Anthropic) drafted the text, proofs, checks and figures, and ChatGPT (OpenAI) helped prepare the review instructions. The first author proposed the policies; all authors are responsible for the work.</p>'
 description: 'A message may have several admissible interpretations: some that the verifier understands and finds supported, others that it finds contradicted, opaque or operational, and some that never end. We study five rules for accepting such a message, stated in the MCK classification of artifacts. Three...'
 pdf:
   file: paper.pdf
-  bytes: 547943
-  sha256: 96609acc5adf91d9ba0c25e89c96e06fab5afbada548e11c82c127974ab7e6cf
-  md5: 26088c07dca48424beeb960a3c6cddfc
+  bytes: 547711
+  sha256: 6081c7623b3f1954858056d887ba6010f69b05325f5cc31946d2711655318596
+  md5: 079b320dc829f004ccc03546fb4ab645
   zenodo_file: FINAL_PUBLIC_MANUSCRIPT.pdf
-  zenodo_url: https://zenodo.org/records/24470587/files/FINAL_PUBLIC_MANUSCRIPT.pdf?download=1
+  zenodo_url: https://zenodo.org/records/25245284/files/FINAL_PUBLIC_MANUSCRIPT.pdf?download=1
 versions:
 - record: 24470587
   doi: 10.5281/zenodo.24470587
@@ -49,10 +47,16 @@ versions:
   date: '2026-11-23'
   access: open
   title: null
+- record: 25245284
+  doi: 10.5281/zenodo.25245284
+  version: '1.1'
+  date: '2026-12-15'
+  access: open
+  title: null
 bibtex_key: bragetti2026verification
-bibtex: "@misc{bragetti2026verification,\n  title = {Verification Policies under Semantic Decoding in MCK},\n  author = {Bragetti, Davide and Micali, Silvio and Cremers, Cas},\n  year = {2026},\n  month = nov,\n  doi = {10.5281/zenodo.24470587},\n  publisher = {Zenodo},\n  note = {Preprint}\n}\n"
+bibtex: "@misc{bragetti2026verification,\n  title = {Verification Policies under Semantic Decoding in MCK},\n  author = {Bragetti, Davide and Micali, Silvio},\n  year = {2026},\n  month = dec,\n  doi = {10.5281/zenodo.25245284},\n  publisher = {Zenodo},\n  note = {Preprint}\n}\n"
 research_line: MCK Properties
 project: /research/mck-properties/
 alphaxiv: https://www.alphaxiv.org/abs/2611.verification-policies-semantic-decoding-mck
-last_modified_at: '2026-12-10T00:27:15+00:00'
+last_modified_at: '2026-12-15T16:03:27+00:00'
 ---
