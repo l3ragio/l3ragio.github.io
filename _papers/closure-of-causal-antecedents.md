@@ -9,14 +9,14 @@ authors_display:
 - Davide Bragetti
 publication_type: Preprint
 zenodo_type: preprint
-publication_date: '2026-12-15'
+publication_date: '2026-11-25'
 first_published: '2026-11-14'
-online_date: '2026-12-15'
+online_date: '2026-11-25'
 year: '2026'
 concept_doi: 10.5281/zenodo.24217158
-version_doi: 10.5281/zenodo.25252863
-version: v3
-zenodo_record: 25252863
+version_doi: 10.5281/zenodo.24538897
+version: v2
+zenodo_record: 24538897
 zenodo_concept: 24217158
 license: cc-by-4.0
 keywords:
@@ -30,15 +30,15 @@ keywords:
 - safety and liveness
 - linear temporal logic
 - philosophy of science
-abstract_html: <p>Necessity and sufficiency are relative to the contexts that a classification admits. A complete list of an effect's necessary and sufficient conditions holds of the world only when the classification preserves every distinction relevant to it. Records can refute this closure but cannot establish it on their own, and learned causal laws inherit it from their representations.</p> <p><strong>Version 2.</strong> Adds a graphical exposition of alternative routes and defeaters through hidden conditions that are absent or present throughout the records (Figure 1, Tables 1 and 2); a baseline-polarity corollary, obtained from the proposition by complementing the hidden condition; and a remark on recovery along a trace suffix, showing that a recovered implication does not restore a necessity or sufficiency refuted earlier. The proposition and its proof are unchanged.</p> <p><strong>Version 3.</strong> Corrects the record metadata and the closing statement, which now concerns AI assistance only. The text, figure, tables, proposition and proof are those of version 2.</p> <p><strong>Historical note.</strong> According to the author, the central ideas of this note were first presented at an academic meeting in 2017. No version of this note was made public before the first deposit of 14 November 2026 (version 1); the text was written and revised in 2026.</p> <p><strong>AI assistance.</strong> Claude Code (Anthropic) aided drafting, revision and checks, and ChatGPT (OpenAI) review instructions; the author is responsible for the work.</p>
+abstract_html: '<p>Necessity and sufficiency are relative to the contexts that a classification admits. A complete list of an effect''s necessary and sufficient conditions holds of the world only when the classification preserves every distinction relevant to it. Records can refute this closure but cannot establish it on their own, and learned causal laws inherit it from their representations.</p> <p><strong>Version 2.</strong> Adds a graphical exposition of alternative routes and defeaters through hidden conditions that are absent or present throughout the records (Figure 1, Tables 1 and 2); a baseline-polarity corollary, obtained from the proposition by complementing the hidden condition; and a remark on recovery along a trace suffix, showing that a recovered implication does not restore a necessity or sufficiency refuted earlier. The proposition and its proof are unchanged.</p> <p><strong>Historical note.</strong> According to the author, the central ideas of this note were first presented at an academic meeting in 2017, and a 2017 manuscript received scientific review and conceptual feedback from Cas Cremers. No version of the manuscript was made public before the first deposit of 14 November 2026 (version 1); the text was written and revised in 2026.</p> <p><strong>Contributor.</strong> Cas Cremers (CISPA Helmholtz Center for Information Security): scientific review and conceptual feedback on the 2017 manuscript. Listed as a non-author contributor with his consent.</p> <p><strong>AI assistance.</strong> Claude Code (Anthropic) aided drafting, revision and checks, and ChatGPT (OpenAI) review instructions; the author is responsible for the work.</p>'
 description: Necessity and sufficiency are relative to the contexts that a classification admits. A complete list of an effect's necessary and sufficient conditions holds of the world only when the classification preserves every distinction relevant to it. Records can refute this closure but cannot establish...
 pdf:
   file: paper.pdf
-  bytes: 326342
-  sha256: 21de8b27ae583bca52ebc87cea74b0d65ef9c91c793d96dcc1a116c59afc8287
-  md5: e43477fd4de1b89fbd1e241d0080212f
+  bytes: 326429
+  sha256: f7295adcd2d72a7b9351a48df9a0e6386ca8d5254e772c760e46c83152290682
+  md5: 042a54e805d30b731291ddf9e4ee9450
   zenodo_file: main.pdf
-  zenodo_url: https://zenodo.org/records/25252863/files/main.pdf?download=1
+  zenodo_url: https://zenodo.org/records/24538897/files/main.pdf?download=1
 versions:
 - record: 24217159
   doi: 10.5281/zenodo.24217159
@@ -52,15 +52,9 @@ versions:
   date: '2026-11-25'
   access: open
   title: null
-- record: 25252863
-  doi: 10.5281/zenodo.25252863
-  version: v3
-  date: '2026-12-15'
-  access: open
-  title: null
 bibtex_key: bragetti2026closurecausal
-bibtex: "@misc{bragetti2026closurecausal,\n  title = {On the Closure of Causal Antecedents},\n  author = {Bragetti, Davide},\n  year = {2026},\n  month = dec,\n  doi = {10.5281/zenodo.25252863},\n  publisher = {Zenodo},\n  note = {Preprint}\n}\n"
+bibtex: "@misc{bragetti2026closurecausal,\n  title = {On the Closure of Causal Antecedents},\n  author = {Bragetti, Davide},\n  year = {2026},\n  month = nov,\n  doi = {10.5281/zenodo.24538897},\n  publisher = {Zenodo},\n  note = {Preprint}\n}\n"
 research_line: Causal Laws & Antecedent Closure
 alphaxiv: https://www.alphaxiv.org/abs/2611.closure-causal-antecedents
-last_modified_at: '2026-12-15T19:56:44+00:00'
+last_modified_at: '2026-12-15T21:56:27+00:00'
 ---

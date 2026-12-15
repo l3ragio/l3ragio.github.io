@@ -3,7 +3,7 @@
   "source": "Zenodo public REST API (anonymous), queries by ORCID and by creator name, all versions",
   "orcid": "0009-0008-7645-8241",
   "concepts_found": 27,
-  "records_found": 54,
+  "records_found": 53,
   "works": [
     {
       "slug": "intersection-algebra-ltl",
@@ -930,12 +930,12 @@
       "type": "Preprint",
       "concept_record": 24217158,
       "concept_doi": "10.5281/zenodo.24217158",
-      "preferred_record": 25252863,
-      "preferred_doi": "10.5281/zenodo.25252863",
-      "preferred_version": "v3",
-      "publication_date": "2026-12-15",
+      "preferred_record": 24538897,
+      "preferred_doi": "10.5281/zenodo.24538897",
+      "preferred_version": "v2",
+      "publication_date": "2026-11-25",
       "first_published": "2026-11-14",
-      "deposited": "2026-12-15",
+      "deposited": "2026-11-25",
       "license": "cc-by-4.0",
       "keywords": [
         "necessary and sufficient conditions",
@@ -949,11 +949,11 @@
         "linear temporal logic",
         "philosophy of science"
       ],
-      "zenodo_pdf": "https://zenodo.org/records/25252863/files/main.pdf?download=1",
+      "zenodo_pdf": "https://zenodo.org/records/24538897/files/main.pdf?download=1",
       "site_page": "https://l3ragio.github.io/research/papers/closure-of-causal-antecedents/",
       "site_pdf": "https://l3ragio.github.io/research/papers/closure-of-causal-antecedents/paper.pdf",
-      "pdf_bytes": 326342,
-      "pdf_sha256": "21de8b27ae583bca52ebc87cea74b0d65ef9c91c793d96dcc1a116c59afc8287",
+      "pdf_bytes": 326429,
+      "pdf_sha256": "f7295adcd2d72a7b9351a48df9a0e6386ca8d5254e772c760e46c83152290682",
       "pdf_md5_matches_zenodo": true,
       "pdf_under_5MB": true,
       "pdf_checks": {
@@ -982,14 +982,6 @@
           "doi": "10.5281/zenodo.24538897",
           "version": "v2",
           "date": "2026-11-25",
-          "access": "open",
-          "title": null
-        },
-        {
-          "record": 25252863,
-          "doi": "10.5281/zenodo.25252863",
-          "version": "v3",
-          "date": "2026-12-15",
           "access": "open",
           "title": null
         }
