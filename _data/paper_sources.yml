@@ -107,8 +107,7 @@ papers:
     concept: 24039575
     bibtex_key: bragetti2026autoimmune
 
-  # Approved by the author on 2026-11-22. Version 3 (2026-12-15) corrects the record metadata and the
-  # closing statement; the record lists no contributors.
+  # Approved by the author on 2026-11-22.
   # Discussed in the blog post /posts/closure-of-causal-antecedents/.
   - slug: closure-of-causal-antecedents
     concept: 24217158
