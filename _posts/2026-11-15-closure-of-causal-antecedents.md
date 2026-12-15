@@ -127,7 +127,9 @@ This part is my reading, not a result of the note. A claim that an evaluation, a
 
 ## Provenance of the Note
 
-The note grows out of an earlier manuscript from 2017. Its acknowledgements thank Cas Cremers for scientific review and conceptual feedback on that 2017 manuscript. The thanks concern the earlier manuscript, and they say nothing about the present text. The note is posted on alphaXiv, under the author's profile, and archived as a preprint on [Zenodo](https://doi.org/10.5281/zenodo.24217158), whose record also lists Cas Cremers as a non-author contributor, with his consent. It names no venue, and no peer review is claimed here. Version 2 (25 November 2026; Zenodo [doi:10.5281/zenodo.24538897](https://doi.org/10.5281/zenodo.24538897), and the same PDF on [alphaXiv](https://www.alphaxiv.org/abs/2611.closure-causal-antecedents)) adds Figure 1, the polarity corollary and the remark on recovery along a trace; the proposition is unchanged, and version 1 remains available from the Zenodo record.
+The note grows out of an earlier manuscript from 2017. It is posted on alphaXiv under the author's profile and archived as a preprint. [Zenodo](https://doi.org/10.5281/zenodo.24217158)
+
+Version 2, dated 25 November 2026, adds Figure 1, the polarity corollary and the remark on recovery along a trace. It carries forward the proposition from version 1, which remains available through the Zenodo record. [Zenodo v2](https://doi.org/10.5281/zenodo.24538897) · [alphaXiv](https://www.alphaxiv.org/abs/2611.closure-causal-antecedents)
 
 ## References
 
