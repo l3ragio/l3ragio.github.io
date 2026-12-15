@@ -11,14 +11,14 @@ authors_display:
 - Riccardo Morbidini
 publication_type: Preprint
 zenodo_type: preprint
-publication_date: '2026-12-12'
+publication_date: '2026-12-15'
 first_published: '2026-12-12'
-online_date: '2026-12-12'
+online_date: '2026-12-15'
 year: '2026'
 concept_doi: 10.5281/zenodo.25119462
-version_doi: 10.5281/zenodo.25121701
-version: v2
-zenodo_record: 25121701
+version_doi: 10.5281/zenodo.25256752
+version: v3
+zenodo_record: 25256752
 zenodo_concept: 25119462
 license: cc-by-4.0
 keywords:
@@ -37,11 +37,11 @@ abstract_pdf_page: 1
 description: A list of a condition's effects is complete only relative to the effects a model admits. Adding effects conservatively to a closed classification of antecedents keeps every necessity and sufficiency and every claim that stays true when the families of effects grow, such as a lower bound; it can...
 pdf:
   file: paper.pdf
-  bytes: 472014
-  sha256: e3be7983a465d550d2cbd13f50673302b1e9ba05488fd3a60dbfa29175098a2d
-  md5: 433277a2629d72ad8e836cc7ccf8c42b
+  bytes: 471908
+  sha256: f22baf4008af50fd1b930f8592630a2921bd0a7ebefda575b59b6b4dc6c91505
+  md5: 1c6d5c80513b8b67d271ccb1cd90d9ac
   zenodo_file: bragetti_2026_closure_of_causal_consequents.pdf
-  zenodo_url: https://zenodo.org/records/25121701/files/bragetti_2026_closure_of_causal_consequents.pdf?download=1
+  zenodo_url: https://zenodo.org/records/25256752/files/bragetti_2026_closure_of_causal_consequents.pdf?download=1
 versions:
 - record: 25119463
   doi: 10.5281/zenodo.25119463
@@ -55,8 +55,14 @@ versions:
   date: '2026-12-12'
   access: open
   title: null
+- record: 25256752
+  doi: 10.5281/zenodo.25256752
+  version: v3
+  date: '2026-12-15'
+  access: open
+  title: null
 bibtex_key: bragetti2026closureconsequents
-bibtex: "@misc{bragetti2026closureconsequents,\n  title = {On the Closure of Causal Consequents},\n  author = {Bragetti, Davide and Morbidini, Riccardo},\n  year = {2026},\n  month = dec,\n  doi = {10.5281/zenodo.25121701},\n  publisher = {Zenodo},\n  note = {Preprint}\n}\n"
+bibtex: "@misc{bragetti2026closureconsequents,\n  title = {On the Closure of Causal Consequents},\n  author = {Bragetti, Davide and Morbidini, Riccardo},\n  year = {2026},\n  month = dec,\n  doi = {10.5281/zenodo.25256752},\n  publisher = {Zenodo},\n  note = {Preprint}\n}\n"
 research_line: Causal Laws & Antecedent Closure
-last_modified_at: '2026-12-12T12:07:39+00:00'
+last_modified_at: '2026-12-15T22:00:24+00:00'
 ---
