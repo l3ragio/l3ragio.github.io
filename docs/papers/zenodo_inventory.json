@@ -2,8 +2,8 @@
   "generated_by": "scripts/sync_zenodo_papers.py",
   "source": "Zenodo public REST API (anonymous), queries by ORCID and by creator name, all versions",
   "orcid": "0009-0008-7645-8241",
-  "concepts_found": 26,
-  "records_found": 51,
+  "concepts_found": 27,
+  "records_found": 54,
   "works": [
     {
       "slug": "intersection-algebra-ltl",
@@ -1123,18 +1123,17 @@
       "title": "Verification Policies under Semantic Decoding in MCK",
       "authors": [
         "Bragetti, Davide",
-        "Micali, Silvio",
-        "Cremers, Cas"
+        "Micali, Silvio"
       ],
       "type": "Preprint",
       "concept_record": 24470586,
       "concept_doi": "10.5281/zenodo.24470586",
-      "preferred_record": 24470587,
-      "preferred_doi": "10.5281/zenodo.24470587",
-      "preferred_version": "1.0",
-      "publication_date": "2026-11-23",
+      "preferred_record": 25245284,
+      "preferred_doi": "10.5281/zenodo.25245284",
+      "preferred_version": "1.1",
+      "publication_date": "2026-12-15",
       "first_published": "2026-11-23",
-      "deposited": "2026-11-23",
+      "deposited": "2026-12-15",
       "license": "cc-by-4.0",
       "keywords": [
         "MCK",
@@ -1147,11 +1146,11 @@
         "finite evidence",
         "runtime verification"
       ],
-      "zenodo_pdf": "https://zenodo.org/records/24470587/files/FINAL_PUBLIC_MANUSCRIPT.pdf?download=1",
+      "zenodo_pdf": "https://zenodo.org/records/25245284/files/FINAL_PUBLIC_MANUSCRIPT.pdf?download=1",
       "site_page": "https://l3ragio.github.io/research/papers/verification-policies-semantic-decoding/",
       "site_pdf": "https://l3ragio.github.io/research/papers/verification-policies-semantic-decoding/paper.pdf",
-      "pdf_bytes": 547943,
-      "pdf_sha256": "96609acc5adf91d9ba0c25e89c96e06fab5afbada548e11c82c127974ab7e6cf",
+      "pdf_bytes": 547711,
+      "pdf_sha256": "6081c7623b3f1954858056d887ba6010f69b05325f5cc31946d2711655318596",
       "pdf_md5_matches_zenodo": true,
       "pdf_under_5MB": true,
       "pdf_checks": {
@@ -1161,8 +1160,7 @@
         "first_page_title_words": "5/5",
         "first_page_authors": {
           "Bragetti": true,
-          "Micali": true,
-          "Cremers": true
+          "Micali": true
         },
         "references_section": true
       },
@@ -1174,6 +1172,14 @@
           "doi": "10.5281/zenodo.24470587",
           "version": "1.0",
           "date": "2026-11-23",
+          "access": "open",
+          "title": null
+        },
+        {
+          "record": 25245284,
+          "doi": "10.5281/zenodo.25245284",
+          "version": "1.1",
+          "date": "2026-12-15",
           "access": "open",
           "title": null
         }
@@ -1571,9 +1577,23 @@
           "date": "2026-11-23",
           "access": "open",
           "type": "Software"
+        },
+        {
+          "record": 25245285,
+          "title": "Verification Policies under Semantic Decoding in MCK: technical supplement (checks, data, extended version, Lean 4 formalization)",
+          "date": "2026-12-15",
+          "access": "open",
+          "type": "Software"
         }
       ]
     }
   ],
-  "unlisted_new_concepts": []
+  "unlisted_new_concepts": [
+    {
+      "concept_record": 25215253,
+      "titles": [
+        "Understanding Causal Laws: Denotation, Proximity, and the Limits of Representation"
+      ]
+    }
+  ]
 }

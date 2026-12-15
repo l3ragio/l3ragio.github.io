@@ -135,9 +135,10 @@ papers:
     project: /research/mck-properties/
     alphaxiv: https://www.alphaxiv.org/abs/2611.understanding-complexity-computational-frontiers
 
-  # Approved by the author on 2026-12-01 (version 1.0, three authors). The record also carries a
-  # LaTeX source archive; only the single PDF is mirrored. Discussed in the blog post
-  # /posts/two-facts-beyond-the-verdict/. The alphaXiv PDF also matches the Zenodo bytes.
+  # Approved by the author on 2026-12-01 (version 1.0, three authors). Version 1.1 (2026-12-15) changes
+  # the authorship only: two authors; Cas Cremers is acknowledged and is a non-author contributor.
+  # The record also carries a LaTeX source archive; only the single PDF is mirrored. Discussed in the
+  # blog post /posts/two-facts-beyond-the-verdict/. The alphaXiv copy is the earlier edition.
   - slug: verification-policies-semantic-decoding
     concept: 24470586
     bibtex_key: bragetti2026verification
