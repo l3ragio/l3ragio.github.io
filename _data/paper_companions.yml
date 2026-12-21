@@ -1,0 +1,31 @@
+touch-and-crossing:
+  label: Sampling and threshold detectors
+  url: /posts/science-of-monitoring/#sampling-lab
+  description: >-
+    Compare the events that crossing and touch detectors record on sampled waves.
+    Change the sampling rate, phase, or threshold to see which detections survive.
+    The oscillating threshold uses the lab's own comparison rule.
+
+observation-relative-monitorability:
+  label: Temporal implication laboratory
+  url: /posts/science-of-monitoring/#try-it
+  description: >-
+    Adjust the alarm, valve, sampling clock, and response window in a zero-delay model.
+    The lab shows how missed pulses and same-tick collisions affect the recorded verdict
+    and what the record can establish about the simulated history.
+
+observation-class-control:
+  label: Eight ways a window can look
+  url: /posts/science-of-monitoring/#eight-ways-a-window-can-look
+  description: >-
+    The companion article illustrates how sampling and window length can change the
+    class assigned to a trace. Its plot of the window sweep in Table 7 shows how a short
+    window can miss a genuine response and a long window can admit an independent occurrence.
+
+understanding-versus-complexity:
+  label: Sampling and threshold detectors
+  url: /posts/science-of-monitoring/#sampling-lab
+  description: >-
+    This related teaching example explores how an instrument changes the observations
+    available to an agent. The signal can stay fixed while changes to the sampling clock
+    or threshold change the events a detector reports.
