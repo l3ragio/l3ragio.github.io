@@ -53,6 +53,14 @@ layout: page
   <p class="paper-keywords"><span class="dossier-label">Keywords</span> {{ p.keywords | join: " &middot; " }}</p>
   {% endif %}
 
+  {% assign companion = site.data.paper_companions[p.slug] %}
+  {% if companion %}
+  <h2 id="companion-material">Companion material</h2>
+  <p>{{ companion.description | escape }}
+    <a href="{{ companion.url | relative_url }}">{{ companion.label | escape }}</a>
+  </p>
+  {% endif %}
+
   <h2 id="details">Publication details</h2>
   <dl class="paper-facts">
     <dt>Type</dt>
