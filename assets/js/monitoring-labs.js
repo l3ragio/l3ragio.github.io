@@ -15,21 +15,22 @@
 
   /* ------------------------------------------------------------------ core */
   function crossing(trace, theta) {
-    var s = 0, out = [];
+    var s = 0, out = [], moving = Array.isArray(theta);
     for (var n = 0; n < trace.length; n++) {
-      var v = trace[n];
-      if (s === 0 && v >= theta) { out.push([n, 'V']); s = 1; }
-      else if (s === 1 && v < theta) { out.push([n, 'I']); s = 0; }
+      var above = trace[n] >= (moving ? theta[n] : theta);
+      if (s === 0 && above) { out.push([n, 'V']); s = 1; }
+      else if (s === 1 && !above) { out.push([n, 'I']); s = 0; }
     }
     return out;
   }
 
   function touch(trace, theta, thetaD) {
     var td = (thetaD === undefined || thetaD === null) ? theta : thetaD, out = [];
+    var movingUp = Array.isArray(theta), movingDown = Array.isArray(td);
     for (var n = 1; n < trace.length - 1; n++) {
       var a = trace[n - 1], b = trace[n], c = trace[n + 1];
-      if (a < b && c < b && b >= theta) { out.push([n, 'V']); }
-      else if (a > b && c > b && b <= td) { out.push([n, 'I']); }
+      if (a < b && c < b && b >= (movingUp ? theta[n] : theta)) { out.push([n, 'V']); }
+      else if (a > b && c > b && b <= (movingDown ? td[n] : td)) { out.push([n, 'I']); }
     }
     return out;
   }
@@ -141,7 +142,8 @@
 
   var core = { crossing: crossing, touch: touch, count: count, tokens: tokens, verdict: verdict,
     groundTruth: groundTruth, propSampling: propSampling, round12: round12, bands: bands,
-    presence: presence, explain: explain, CLASS_GLOSS: CLASS_GLOSS };
+    presence: presence, explain: explain, CLASS_GLOSS: CLASS_GLOSS,
+    constantUpwardCrossings: constantUpwardCrossings, estimateUpwardCrossings: estimateUpwardCrossings };
 
   if (typeof module !== 'undefined' && module.exports) { module.exports = core; }
   if (typeof document === 'undefined') { return; }
@@ -196,6 +198,8 @@
       var formatted = fmt(parseFloat(input.value));
       out.textContent = formatted;
       input.setAttribute('aria-valuetext', formatted);
+      var fill = (Number(input.value) - Number(min)) / (Number(max) - Number(min));
+      input.style.setProperty('--lab-range-fill', (fill * 100) + '%');
     }
     input.addEventListener('input', show);
     show();
@@ -216,69 +220,313 @@
     announcement.className = 'lab-announcement';
     announcement.setAttribute('role', 'status');
     status.after(announcement);
-    form.addEventListener('change', function () {
-      announcement.textContent = svg.getAttribute('aria-label');
-    });
+    function announce() { announcement.textContent = svg.getAttribute('aria-label'); }
+    form.addEventListener('change', announce);
+    return announce;
   }
 
   /* ------------------------------------------------------------------ lab A: sampling */
+  // The rising roots of -amplitude*cos(2*pi*(frequency*t + phase/360)).
+  // Count roots after the start and through the right endpoint.
+  function constantUpwardCrossings(frequency, amplitude, phase, threshold, duration) {
+    if (Math.abs(threshold) >= amplitude) { return 0; }
+    var upwardCycle = Math.acos(-threshold / amplitude) / (2 * Math.PI);
+    var left = phase / 360 - upwardCycle;
+    return Math.floor(round12(left + frequency * duration)) - Math.floor(round12(left));
+  }
+
+  // Estimate strict below-to-above passages of two sinusoids using the model
+  // difference, independent of the observation clock. A short pair of passages
+  // near a tangency can fall between adjacent probes.
+  function estimateUpwardCrossings(marginAt, duration, maxFrequency, scale) {
+    var steps = Math.max(256, Math.ceil(256 * duration * maxFrequency));
+    var tolerance = 64 * Number.EPSILON * scale;
+    function signAt(t) {
+      var margin = marginAt(t);
+      return margin > tolerance ? 1 : (margin < -tolerance ? -1 : 0);
+    }
+
+    var previous = signAt(0), last, count = 0;
+    for (var i = 1; i <= steps; i++) {
+      last = signAt(duration * i / steps);
+      if (last === 0) { continue; }
+      if (previous < 0 && last > 0) { count++; }
+      previous = last;
+    }
+
+    // Count a sign-changing endpoint at T, but never a touch at T.
+    if (last === 0 && previous < 0 && signAt(duration + duration / (steps * 16)) > 0) {
+      count++;
+    }
+    return count;
+  }
+
+  function samplingGroup(form, key, label) {
+    var group = document.createElement('fieldset');
+    group.className = 'lab-group';
+    group.dataset.group = key;
+    var heading = document.createElement('legend');
+    heading.textContent = label;
+    var controls = document.createElement('div');
+    controls.className = 'lab-group-controls';
+    controls.setAttribute('data-uid', 'lab-a');
+    group.append(heading, controls);
+    form.append(group);
+    return { element: group, controls: controls };
+  }
+
+  var SAMPLING_MODES = [
+    ['single', 'One signal'],
+    ['compare', 'Two signals'],
+    ['moving-threshold', 'Moving threshold']
+  ];
+  var SAMPLING_LEGEND = [
+    ['a', 'Signal A'], ['b', 'Signal B'], ['threshold', 'Threshold'],
+    ['sample', 'Sample'], ['crossing', 'Crossing'], ['touch', 'Touch']
+  ];
+
+  function samplingModes(chart) {
+    var picker = document.createElement('fieldset');
+    picker.className = 'lab-mode-picker';
+    var title = document.createElement('legend');
+    title.textContent = 'View';
+    var options = document.createElement('div');
+    options.className = 'lab-mode-options';
+    SAMPLING_MODES.forEach(function (mode, index) {
+      var label = document.createElement('label');
+      label.className = 'lab-mode';
+      var input = document.createElement('input');
+      input.type = 'radio';
+      input.name = 'sampling-view';
+      input.value = mode[0];
+      input.dataset.mode = mode[0];
+      input.checked = index === 0;
+      var text = document.createElement('span');
+      text.textContent = mode[1];
+      label.append(input, text);
+      options.append(label);
+    });
+    picker.append(title, options);
+    chart.before(picker);
+    return picker;
+  }
+
+  function samplingLegend(chart) {
+    var legend = document.createElement('ul');
+    legend.className = 'lab-legend';
+    legend.setAttribute('aria-label', 'Chart legend');
+    SAMPLING_LEGEND.forEach(function (entry) {
+      var item = document.createElement('li');
+      var swatch = document.createElement('span');
+      swatch.className = 'lab-swatch';
+      swatch.dataset.swatch = entry[0];
+      swatch.setAttribute('aria-hidden', 'true');
+      item.append(swatch, entry[1]);
+      legend.append(item);
+    });
+    chart.after(legend);
+    return legend;
+  }
+
+  function samplingSignal(values, key) {
+    var frequency = values[key + 'f'];
+    var amplitude = values[key + 'a'];
+    var phase = values[key + 'p'];
+    return {
+      key: key,
+      name: 'Signal ' + key.toUpperCase(),
+      colour: 'var(--sampling-' + key + ')',
+      frequency: frequency,
+      amplitude: amplitude,
+      phase: phase,
+      at: function (t) { return -amplitude * Math.cos(2 * Math.PI * (frequency * t + phase / 360)); }
+    };
+  }
+
+  function samplingPath(times, curve, sx, sy) {
+    return times.map(function (t, index) {
+      return (index ? 'L' : 'M') + sx(t).toFixed(2) + ',' + sy(curve(t)).toFixed(2);
+    }).join('');
+  }
+
+  function drawSampling(svg, width, time, ticks, signals, threshold, bound) {
+    var left = 37, right = width - 18, top = 14, bottom = 164;
+    var height = bottom + 54 + signals.length * 22;
+    var palette = {
+      grid: 'var(--sampling-grid)', background: 'var(--sampling-chart-bg)',
+      ink: 'var(--sampling-chart-ink)', threshold: 'var(--sampling-threshold)'
+    };
+    var sx = function (t) { return left + (right - left) * t / time; };
+    var sy = function (y) { return top + (bottom - top) * (1 - (y + bound) / (2 * bound)); };
+    svg.setAttribute('viewBox', '0 0 ' + width + ' ' + height);
+    svg.replaceChildren();
+    el('rect', { x: 0, y: 0, width: width, height: height, rx: 12, fill: palette.background }, svg);
+
+    [-bound, 0, bound].forEach(function (value) {
+      var y = sy(value);
+      el('line', { x1: left, y1: y, x2: right, y2: y, stroke: palette.grid }, svg);
+      txt(svg, left - 7, y + 4, String(value), { fill: palette.ink, 'font-size': 11, 'text-anchor': 'end' });
+    });
+    ticks.forEach(function (t) {
+      el('line', { x1: sx(t), y1: top, x2: sx(t), y2: bottom, stroke: palette.grid, opacity: 0.6 }, svg);
+    });
+
+    var steps = Math.max(240, Math.ceil(time * 120));
+    var times = Array.from({ length: steps + 1 }, function (_, index) { return time * index / steps; });
+    el('path', { 'data-series': 'threshold', d: samplingPath(times, threshold, sx, sy),
+      fill: 'none', stroke: palette.threshold, 'stroke-width': 1.8, 'stroke-dasharray': '3 4' }, svg);
+    signals.forEach(function (signal, lane) {
+      var plot = el('g', { 'data-signal': signal.key }, svg);
+      el('path', { 'data-series': signal.key, d: samplingPath(times, signal.at, sx, sy),
+        fill: 'none', stroke: signal.colour, 'stroke-width': 2.2,
+        'stroke-dasharray': lane ? '7 3' : '' }, plot);
+      var eventY = bottom + 48 + lane * 22;
+      el('line', { x1: left, y1: eventY, x2: right, y2: eventY, stroke: palette.grid }, plot);
+      txt(plot, left - 8, eventY + 4, signal.key.toUpperCase(),
+        { fill: signal.colour, 'font-size': 12, 'font-weight': 700, 'text-anchor': 'end' });
+      ticks.forEach(function (t, index) {
+        el('circle', { cx: sx(t), cy: sy(signal.samples[index]), r: lane ? 2.6 : 3.1,
+          fill: lane ? signal.colour : palette.background, stroke: signal.colour, 'stroke-width': 1.3,
+          'data-sample': signal.key }, plot);
+      });
+      signal.crossing.forEach(function (e) {
+        if (e[1] === 'V') { marker(plot, sx(ticks[e[0]]), eventY - 5, 'up', signal.colour); }
+      });
+      signal.touch.forEach(function (e) {
+        if (e[1] === 'V') { marker(plot, sx(ticks[e[0]]), eventY + 5, 'diamond', signal.colour); }
+      });
+    });
+
+    var divisions = Math.min(Math.floor(time), Math.floor((right - left) / 40));
+    var step = Math.max(1, Math.ceil(time / divisions));
+    for (var t = 0; t < time - 0.5; t += step) {
+      txt(svg, sx(t), bottom + 20, String(t), { fill: palette.ink, 'font-size': 11, 'text-anchor': 'middle' });
+    }
+    txt(svg, right, bottom + 20, time + ' s', { fill: palette.ink, 'font-size': 11, 'text-anchor': 'end' });
+  }
+
+  function samplingStatus(status, signals, sampleRate, moving) {
+    status.replaceChildren();
+    signals.forEach(function (signal) {
+      var heading = document.createElement('li');
+      heading.className = 'lab-status-head';
+      heading.dataset.signal = signal.key;
+      heading.textContent = signal.name;
+      status.append(heading);
+
+      var difference = round12(sampleRate - 2 * signal.frequency);
+      var nyquist = difference > 0 ? 'Above' : (difference < 0 ? 'Below' : 'At');
+      var alias = Math.abs(signal.frequency - sampleRate * Math.round(signal.frequency / sampleRate));
+      var stats = [
+        ['model-crossings', moving ? 'Estimated model upcrossings' : 'Model upcrossings', signal.upward],
+        ['crossing', 'Crossing validations', count(signal.crossing)],
+        ['touch', 'Touch validations', count(signal.touch)],
+        ['nyquist', 'Sampling vs. 2 × signal frequency', nyquist],
+        ['alias', 'Principal signal alias', alias.toFixed(2) + ' Hz']
+      ];
+      stats.forEach(function (stat) {
+        var item = document.createElement('li');
+        item.className = 'lab-sampling-stat';
+        item.dataset.signal = signal.key;
+        item.dataset.stat = stat[0];
+        var label = document.createElement('span');
+        label.textContent = stat[1];
+        var value = document.createElement('strong');
+        value.textContent = stat[2];
+        item.append(label, value);
+        if (stat[0] === 'crossing' && signal.initialActive) {
+          var note = document.createElement('small');
+          note.textContent = 'Includes an initial sample at or above threshold';
+          item.append(note);
+        }
+        status.append(item);
+      });
+    });
+  }
+
   function sampling(root) {
-    var form = root.querySelector('.lab-form'), svg = root.querySelector('svg'), status = root.querySelector('.lab-status');
-    form.setAttribute('data-uid', 'lab-a');
-    setupResults(form, svg, status);
-    slider(form, 'f', 'signal frequency (cycles / s)', 0.25, 3, 0.05, 1, function (x) { return x.toFixed(2); });
-    slider(form, 'fs', 'sampling rate (samples / s)', 0.5, 12, 0.05, 2.2, function (x) { return x.toFixed(2); });
-    slider(form, 'ph', 'sampling phase (fraction of a tick)', 0, 0.99, 0.01, 0, function (x) { return x.toFixed(2); });
-    slider(form, 'th', 'threshold', -0.9, 0.95, 0.05, 0.5, function (x) { return x.toFixed(2); });
-    slider(form, 'T', 'observation (s)', 1, 8, 0.5, 3, function (x) { return x.toFixed(1); });
+    var form = root.querySelector('.lab-form'), svg = root.querySelector('.lab-chart');
+    var status = root.querySelector('.lab-status');
+    var modes = samplingModes(svg), legend = samplingLegend(svg);
+    var announce = setupResults(form, svg, status);
+    var clock = samplingGroup(form, 'clock', 'Sampling clock');
+    var a = samplingGroup(form, 'a', 'Signal A');
+    var b = samplingGroup(form, 'b', 'Signal B');
+    var threshold = samplingGroup(form, 'threshold', 'Threshold');
+    var mode = 'single', width = 640;
+
+    var hz = function (x) { return x.toFixed(2) + ' Hz'; };
+    var level = function (x) { return x.toFixed(2); };
+    var degrees = function (x) { return x + '°'; };
+    function signalControls(group, key, frequency, amplitude, phase) {
+      slider(group.controls, key + 'f', 'Frequency', 0.25, 3, 0.05, frequency, hz);
+      slider(group.controls, key + 'a', 'Amplitude', 0.25, 1.5, 0.05, amplitude, level);
+      slider(group.controls, key + 'p', 'Phase', 0, 355, 5, phase, degrees);
+    }
+    slider(clock.controls, 'fs', 'Sampling rate', 0.5, 12, 0.05, 2.2, function (x) { return x.toFixed(2) + ' samples/s'; });
+    slider(clock.controls, 'ph', 'Sampling phase', 0, 0.99, 0.01, 0, function (x) { return Math.round(100 * x) + '% of tick'; });
+    slider(clock.controls, 'T', 'Duration', 1, 8, 0.5, 3, function (x) { return x.toFixed(1) + ' s'; });
+    signalControls(a, 'a', 1, 1, 0);
+    signalControls(b, 'b', 1.45, 0.85, 125);
+    slider(threshold.controls, 'th', 'Level / centre', -1.5, 1.5, 0.05, 0.5, level);
+    var thresholdMotion = [
+      slider(threshold.controls, 'ta', 'Amplitude', 0, 1.5, 0.05, 0.45, level),
+      slider(threshold.controls, 'tf', 'Frequency', 0.25, 3, 0.05, 0.55, hz),
+      slider(threshold.controls, 'tp', 'Phase', 0, 355, 5, 0, degrees)
+    ];
+    thresholdMotion.forEach(function (input) { input.parentElement.classList.add('lab-oscillation'); });
 
     function render() {
-      var v = values(form), W = 640, Hh = 260, L = 40, R = 12, top = 16, bot = 34;
-      var sx = function (t) { return L + (W - L - R) * t / v.T; };
-      var sy = function (y) { return top + (Hh - top - bot) * (1 - (y + 1.25) / 2.5); };
-      var f = function (t) { return -Math.cos(2 * Math.PI * v.f * t); };
-      while (svg.firstChild) { svg.removeChild(svg.firstChild); }
-      el('rect', { x: 0, y: 0, width: W, height: Hh, fill: C.panel, rx: 8 }, svg);
-      var ts = [], ys = [], n = 0;
-      for (;;) { var t = (v.ph + n) / v.fs; if (t > v.T + 1e-12) { break; } ts.push(t); ys.push(round12(f(t))); n++; }
-      for (var i = 0; i < ts.length; i++) { el('line', { x1: sx(ts[i]), x2: sx(ts[i]), y1: top, y2: Hh - bot, stroke: C.grid, 'stroke-width': 1 }, svg); }
-      el('line', { x1: L, x2: W - R, y1: sy(v.th), y2: sy(v.th), stroke: C.ink, 'stroke-dasharray': '6 4' }, svg);
-      var d = '', steps = 2000;
-      for (var s = 0; s <= steps; s++) {
-        var tt = v.T * s / steps, yy = f(tt);
-        d += (s ? 'L' : 'M') + sx(tt).toFixed(1) + ',' + sy(yy).toFixed(1);
+      var v = values(form);
+      var compare = mode !== 'single';
+      var moving = mode === 'moving-threshold' && v.ta > 0;
+      var signals = compare ? [samplingSignal(v, 'a'), samplingSignal(v, 'b')] : [samplingSignal(v, 'a')];
+      var th = function (t) { return moving ? v.th + v.ta * Math.sin(2 * Math.PI * (v.tf * t + v.tp / 360)) : v.th; };
+      var ticks = [];
+      for (var index = 0; (index + v.ph) / v.fs <= v.T + 1e-12; index++) {
+        ticks.push((index + v.ph) / v.fs);
       }
-      el('path', { d: d, fill: 'none', stroke: C.blue, 'stroke-width': 1.6, opacity: 0.6 }, svg);
-      var dd = '';
-      for (i = 0; i < ts.length; i++) { dd += (i ? 'L' : 'M') + sx(ts[i]).toFixed(1) + ',' + sy(ys[i]).toFixed(1); }
-      if (ts.length > 1) { el('path', { d: dd, fill: 'none', stroke: C.muted, 'stroke-width': 1 }, svg); }
-      for (i = 0; i < ts.length; i++) { el('circle', { cx: sx(ts[i]), cy: sy(ys[i]), r: 4, fill: '#111a22', stroke: C.ink, 'stroke-width': 1.4 }, svg); }
-      var cr = crossing(ys, v.th), tc = touch(ys, v.th);
-      cr.forEach(function (e) { marker(svg, sx(ts[e[0]]), sy(ys[e[0]]) + (e[1] === 'V' ? -14 : 14), e[1] === 'V' ? 'up' : 'down', C.teal); });
-      tc.forEach(function (e) { marker(svg, sx(ts[e[0]]), sy(ys[e[0]]) + (e[1] === 'V' ? -28 : 28), 'diamond', C.amber); });
-      for (var k = 0; k <= v.T; k++) { txt(svg, sx(k), Hh - 14, String(k), { fill: C.muted, 'font-size': 11, 'text-anchor': 'middle' }); }
-      // For -cos(2?ft), solve for the first upward crossing and repeat once per period.
-      var firstCycle = Math.acos(-v.th) / (2 * Math.PI);
-      var trueUp = Math.floor(v.T * v.f - firstCycle + 1e-12) + 1;
-      var nx = count(cr), nt = count(tc), alias = Math.abs(v.f - v.fs * Math.round(v.f / v.fs));
-      var gap = round12(v.fs - 2 * v.f);
-      var ny = gap > 0 ? 'above' : (gap === 0 ? 'exactly at' : 'below');
-      svg.setAttribute('aria-label', 'The model wave has ' + trueUp + ' upward threshold crossings. The crossing detector emits ' + nx + ' validations and the touch detector emits ' + nt + '.');
-      status.innerHTML = '';
-      [['Model wave upward crossings', String(trueUp), ''],
-       ['Sampled crossing validations (triangles)', String(nx) + (ys[0] >= v.th ? ', including the first reading above threshold' : ''), ''],
-       ['Sampled touch validations (diamonds)', String(nt), ''],
-       ['Sampling rate', ny + ' twice the signal frequency', ''],
-       ['Principal alias frequency', alias.toFixed(2) + ' Hz', '']]
-        .forEach(function (r) {
-          var li = document.createElement('li'); li.className = r[2];
-          var a = document.createElement('span'); a.textContent = r[0] + ': ';
-          var b = document.createElement('strong'); b.textContent = r[1];
-          li.appendChild(a); li.appendChild(b); status.appendChild(li);
-        });
+      var sampledThreshold = moving ? ticks.map(function (t) { return round12(th(t)); }) : v.th;
+      signals.forEach(function (signal) {
+        signal.samples = ticks.map(function (t) { return round12(signal.at(t)); });
+        signal.crossing = crossing(signal.samples, sampledThreshold);
+        signal.touch = touch(signal.samples, sampledThreshold);
+        signal.initialActive = signal.crossing.length > 0 && signal.crossing[0][0] === 0;
+        signal.upward = moving
+          ? estimateUpwardCrossings(function (t) { return signal.at(t) - th(t); }, v.T, Math.max(signal.frequency, v.tf), signal.amplitude + v.ta + Math.abs(v.th))
+          : constantUpwardCrossings(signal.frequency, signal.amplitude, signal.phase, v.th, v.T);
+      });
+      var extent = Math.max(v.aa, compare ? v.ba : 0, Math.abs(v.th) + (moving ? v.ta : 0));
+      var bound = Math.ceil((extent + 0.05) * 2) / 2;
+      drawSampling(svg, width, v.T, ticks, signals, th, bound);
+      samplingStatus(status, signals, v.fs, moving);
+      svg.setAttribute('aria-label', signals.map(function (signal) {
+        return signal.name + ': ' + (moving ? 'about ' : '') + signal.upward + ' model upcrossings, ' +
+          count(signal.crossing) + ' sampled crossing validations, ' + count(signal.touch) + ' sampled touch validations.';
+      }).join(' '));
     }
+    function updateMode() {
+      b.element.hidden = mode === 'single';
+      legend.querySelector('[data-swatch="b"]').parentElement.hidden = mode === 'single';
+      thresholdMotion.forEach(function (input) { input.parentElement.hidden = mode !== 'moving-threshold'; });
+      render();
+    }
+
+    modes.addEventListener('change', function (event) {
+      mode = event.target.value;
+      updateMode();
+      announce();
+    });
     form.addEventListener('input', render);
-    render();
+    updateMode();
+    var observer = new ResizeObserver(function () {
+      var actual = Math.round(svg.getBoundingClientRect().width);
+      if (actual > 0 && width !== actual) {
+        width = actual;
+        render();
+      }
+    });
+    observer.observe(svg);
   }
 
   /* ------------------------------------------------------------------ lab C: implication */

@@ -97,13 +97,15 @@ The classical Nyquist–Shannon theorem concerns reconstruction of a band-limite
   <figcaption><span class="plate-head">One wave, two sampling phases</span>The first clock samples peaks and troughs. The shifted clock samples only the midline, below the threshold.</figcaption>
 </figure>
 
-<div class="lab" data-lab="sampling">
-  <p class="lab-title">Try it · Sampling and threshold detectors</p>
-  <svg viewBox="0 0 640 260" role="img" aria-label="Interactive model of a sampled wave"></svg>
-  <form class="lab-form" aria-label="Sampling controls"></form>
+<div id="sampling-lab" class="lab" data-lab="sampling">
+  <p class="lab-title">Sampling and threshold detectors</p>
+  <svg class="lab-chart" viewBox="0 0 640 240" role="img" aria-label="Sampled signals and their threshold"></svg>
+  <form class="lab-form lab-sampling-controls" aria-label="Sampling controls"></form>
   <ul class="lab-status"></ul>
   <noscript><p>The sampling figure above shows fixed examples.</p></noscript>
 </div>
+
+In **Two signals**, both waves share a sampling clock. Their frequency, amplitude and phase are independent. In **Moving threshold**, the third curve moves the decision boundary. An upward crossing occurs when the signal goes from below to above that boundary. The touch detector still looks for a strict peak in the sampled signal and checks the threshold at that sample. The moving-threshold model counts are numerical estimates. Triangles and diamonds show the validations recorded by each detector.
 
 Even when each waveform could in principle be reconstructed, a monitor that works directly from sampled event tokens can place two onsets in the same tick. The resolution needed for the alarm and valve depends on their separation, the detector’s timing error, and what the record keeps when events collide. [*Observation-Relative Monitorability*, Lemma 10.6 and Proposition 10.7][orm]
 

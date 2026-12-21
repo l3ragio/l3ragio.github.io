@@ -30,6 +30,16 @@ for (const s of fx.scenarios) {
     s.explain, JSON.stringify(s));
   n += 8;
 }
+// A moving threshold can create a crossing while the signal remains flat.
+assert.deepEqual(L.crossing([0, 0, 0], [1, 0, -1]), [[1, 'V']]);
+assert.deepEqual(L.crossing([0, 0, 0], [0, 1, 0]), [[0, 'V'], [1, 'I'], [2, 'V']]);
+assert.deepEqual(L.touch([0, 0, 0], [1, -1, 1]), []);
+assert.deepEqual(L.touch([0, 1, 0], [0, 1, 0]), [[1, 'V']]);
+assert.deepEqual(L.touch([0, 1, 0], [-1, 1.1, -1]), []);
+assert.equal(L.constantUpwardCrossings(1, 1, 90, 0, 1), 1);
+assert.equal(L.estimateUpwardCrossings(t => Math.sin(2 * Math.PI * t), 2, 1, 1), 2);
+assert.equal(L.estimateUpwardCrossings(t => Math.cos(2 * Math.PI * t) - 1, 2, 1, 2), 0);
+n += 8;
 // The worked rows of the implication figure
 const row = (tp, tq, te, dt, nt, k) => L.verdict(L.tokens({ tp, tq, tqEnd: te }, dt, nt, 0).tokens, k)[0];
 assert.equal(row(1.3, 3.1, 99, 1, 8, 3), 'answered');

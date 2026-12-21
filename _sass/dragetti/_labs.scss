@@ -116,3 +116,340 @@ article .content figure.plate-fig a.img-link:has(> img.fig-narrow) {
     display: block;
   }
 }
+
+// Sampling controls and chart. The temporal implication lab uses the base rules above.
+article .content .lab[data-lab='sampling'] {
+  --sampling-a: #56dfc2;
+  --sampling-b: #beadff;
+  --sampling-threshold: #eeb965;
+  --sampling-chart-bg: var(--bg-sunken);
+  --sampling-chart-ink: var(--text-primary);
+  --sampling-grid: var(--border-strong);
+
+  padding: clamp(0.75rem, 3vw, 1.25rem);
+  scroll-margin-top: 5rem;
+
+  [hidden] { display: none !important; }
+  &:not(.lab-ready) .lab-mode-picker,
+  &:not(.lab-ready) .lab-legend { display: none; }
+
+  .lab-mode-picker,
+  .lab-group {
+    min-width: 0;
+    margin: 0;
+    font: 0.875rem/1.35 var(--font-sans);
+
+    > legend {
+      float: none;
+      width: auto;
+      margin: 0;
+      color: var(--text-primary);
+      font: 650 0.82rem/1.3 var(--font-sans);
+    }
+  }
+
+  .lab-mode-picker {
+    padding: 0;
+    border: 0;
+    margin: 0.85rem 0 0.75rem;
+
+    > legend { margin-bottom: 0.4rem; }
+  }
+
+  .lab-mode-options {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.25rem;
+    padding: 0.2rem;
+    border: 1px solid var(--border-strong);
+    border-radius: var(--radius-md);
+    background-color: var(--bg-sunken);
+  }
+
+  .lab-mode {
+    position: relative;
+    min-width: 0;
+    margin: 0;
+    cursor: pointer;
+
+    input {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      inset: 0 auto auto 0;
+      opacity: 0;
+    }
+
+    span {
+      display: grid;
+      min-height: 2.45rem;
+      place-items: center;
+      padding: 0.35rem 0.5rem;
+      border: 1px solid transparent;
+      border-radius: var(--radius-sm);
+      color: var(--text-muted);
+      font: 600 0.82rem/1.2 var(--font-sans);
+      text-align: center;
+    }
+
+    &:hover span {
+      color: var(--text-primary);
+      background-color: var(--bg-secondary);
+    }
+
+    input:checked + span {
+      border-color: var(--border-strong);
+      background-color: var(--bg-elevated);
+      color: var(--accent);
+      box-shadow: var(--shadow-xs);
+    }
+
+    input:focus-visible + span {
+      outline: 2px solid var(--accent);
+      outline-offset: -2px;
+    }
+  }
+
+  .lab-chart {
+    margin: 0 0 0.55rem;
+    border: 1px solid var(--border-strong);
+    border-radius: var(--radius-sm);
+    background-color: var(--sampling-chart-bg);
+    font-family: var(--font-sans);
+  }
+
+  .lab-legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.3rem 0.8rem;
+    margin: 0 0 1.1rem;
+    padding: 0;
+    list-style: none;
+    color: var(--text-muted);
+    font: 0.76rem/1.35 var(--font-sans);
+
+    li {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      margin: 0;
+    }
+  }
+
+  .lab-swatch {
+    display: inline-block;
+    flex: none;
+    width: 0.8rem;
+    height: 2px;
+    background-color: var(--text-primary);
+
+    &[data-swatch='a'] { background-color: var(--sampling-a); }
+    &[data-swatch='b'] {
+      border-top: 2px dashed var(--sampling-b);
+      background: none;
+    }
+
+    &[data-swatch='threshold'] {
+      border-top: 2px dotted var(--sampling-threshold);
+      background: none;
+    }
+
+    &[data-swatch='sample'] {
+      width: 0.55rem;
+      height: 0.55rem;
+      border: 1.5px solid var(--text-primary);
+      border-radius: 50%;
+      background: none;
+    }
+
+    &[data-swatch='crossing'] {
+      width: 0.6rem;
+      height: 0.55rem;
+      clip-path: polygon(50% 0, 100% 100%, 0 100%);
+    }
+
+    &[data-swatch='touch'] {
+      width: 0.55rem;
+      height: 0.55rem;
+      clip-path: polygon(50% 0, 100% 50%, 50% 100%, 0 50%);
+    }
+  }
+
+  .lab-sampling-controls {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.7rem;
+    margin-bottom: 1rem;
+  }
+
+  .lab-group {
+    --lab-range-color: var(--accent);
+
+    grid-column: 1 / -1;
+    padding: 0.45rem 0.75rem 0.55rem;
+    border: 1px solid var(--border-strong);
+    border-radius: var(--radius-sm);
+    background-color: var(--bg-secondary);
+
+    &[data-group='a'] {
+      --lab-range-color: var(--sampling-a);
+      grid-column: 1;
+    }
+
+    &[data-group='b'] {
+      --lab-range-color: var(--sampling-b);
+      grid-column: 2;
+    }
+
+    &[data-group='threshold'] { --lab-range-color: var(--sampling-threshold); }
+
+    > legend {
+      padding: 0 0.4rem;
+      color: var(--lab-range-color);
+    }
+  }
+
+  .lab-group-controls {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 9.5rem), 1fr));
+    gap: 0.4rem 0.85rem;
+  }
+
+  .lab-group[data-group='a'] .lab-group-controls,
+  .lab-group[data-group='b'] .lab-group-controls {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  &:has(.lab-group[data-group='b'][hidden]) .lab-group[data-group='a'] {
+    grid-column: 1 / -1;
+
+    .lab-group-controls { grid-template-columns: repeat(auto-fit, minmax(min(100%, 9.5rem), 1fr)); }
+  }
+
+  .lab-control {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) max-content;
+    align-items: center;
+    min-width: 0;
+    margin: 0;
+    color: var(--text-primary);
+    line-height: 1.3;
+
+    .lab-control-value {
+      min-width: 3.1ch;
+      padding: 0.15rem 0.37rem;
+      border: 1px solid var(--border-subtle);
+      border-radius: 0.4rem;
+      color: var(--lab-range-color);
+      background-color: var(--bg-primary);
+      font: 600 0.76rem/1.3 var(--font-mono);
+      text-align: right;
+      white-space: nowrap;
+    }
+
+    input[type='range'] {
+      --lab-range-track: color-mix(in srgb, var(--text-muted) 24%, var(--bg-primary));
+      --lab-range-gradient: linear-gradient(to right, var(--lab-range-color) 0 var(--lab-range-fill, 0%), var(--lab-range-track) var(--lab-range-fill, 0%) 100%);
+
+      appearance: none;
+      width: 100%;
+      height: 1.9rem;
+      margin: 0;
+      border-radius: 0.32rem;
+      background: transparent;
+      cursor: pointer;
+
+      &:focus-visible {
+        outline: 2px solid var(--lab-range-color);
+        outline-offset: 0;
+      }
+
+      &::-webkit-slider-runnable-track {
+        height: 0.27rem;
+        border-radius: 1rem;
+        background: var(--lab-range-gradient);
+      }
+
+      &::-moz-range-track {
+        height: 0.27rem;
+        border-radius: 1rem;
+        background: var(--lab-range-gradient);
+      }
+
+      // Keep vendor thumb selectors separate for browsers that only implement one.
+      &::-webkit-slider-thumb {
+        appearance: none;
+        width: 1rem;
+        height: 1rem;
+        margin-top: -0.365rem;
+        border: 2px solid var(--lab-range-color);
+        border-radius: 50%;
+        background: var(--bg-secondary);
+      }
+
+      &::-moz-range-thumb {
+        width: 1rem;
+        height: 1rem;
+        box-sizing: border-box;
+        border: 2px solid var(--lab-range-color);
+        border-radius: 50%;
+        background: var(--bg-secondary);
+      }
+    }
+  }
+
+  .lab-status {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+    gap: 0.3rem 0.65rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+
+    li.lab-status-head {
+      grid-column: 1 / -1;
+      margin: 0.5rem 0 0;
+      color: var(--text-primary);
+      font-size: 0.75rem;
+    }
+
+    .lab-sampling-stat {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) max-content;
+      align-items: baseline;
+      gap: 0.2rem 0.55rem;
+      margin: 0;
+      padding: 0.32rem 0.48rem;
+      border: 1px solid var(--border-subtle);
+      border-radius: 0.4rem;
+      color: var(--text-muted);
+      background: var(--bg-primary);
+      font-size: 0.78rem;
+
+      small { grid-column: 1 / -1; }
+
+      strong {
+        color: var(--text-primary);
+        font-variant-numeric: tabular-nums;
+        text-align: right;
+      }
+    }
+  }
+
+  @media (max-width: 575.98px) {
+    .lab-sampling-controls .lab-group { grid-column: 1 / -1; }
+  }
+
+  @media (forced-colors: active) {
+    .lab-mode input:checked + span { border-color: Highlight; }
+    .lab-control input[type='range'] { appearance: auto; }
+    .lab-control input[type='range']::-webkit-slider-thumb { appearance: auto; }
+  }
+}
+
+html[data-mode='light'] article .content .lab[data-lab='sampling'] {
+  --sampling-a: #00785f;
+  --sampling-b: #6747b9;
+  --sampling-threshold: #895712;
+  --sampling-chart-bg: #f7f5ee;
+}
