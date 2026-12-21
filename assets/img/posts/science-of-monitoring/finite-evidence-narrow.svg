@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="302.4pt" height="524.88pt" viewBox="0 0 302.4 524.88" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 524.88
+L 302.4 524.88
+L 302.4 0
+L 0 0
+z
+" style="fill: #111a22"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 59.868 272.412
+L 168.732 272.412
+L 168.732 131.976
+L 59.868 131.976
+z
+" clip-path="url(#pa547d6d6c2)" style="fill: #18232d; stroke: #ffc07a; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 173.268 272.412
+L 282.132 272.412
+L 282.132 131.976
+L 173.268 131.976
+z
+" clip-path="url(#pa547d6d6c2)" style="fill: #18232d; stroke: #4fe0c1; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 173.268 421.812
+L 282.132 421.812
+L 282.132 281.376
+L 173.268 281.376
+z
+" clip-path="url(#pa547d6d6c2)" style="fill: #18232d; stroke: #ffc07a; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 59.868 421.812
+L 168.732 421.812
+L 168.732 281.376
+L 59.868 281.376
+z
+" clip-path="url(#pa547d6d6c2)" style="fill: #18232d; stroke: #ff8f8f; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 8.4px; font-family: 'Inter', 'Segoe UI', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #ffc07a" x="65.538" y="147.158625" transform="rotate(-0 65.538 147.158625)">outside L, inside K</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 8.8px; font-family: 'Spectral', 'Georgia', 'DejaVu Serif', serif; text-anchor: start; fill: #e8eef2" x="65.538" y="174.48425" transform="rotate(-0 65.538 174.48425)">G p   (S ∩ K)</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 8.8px; font-family: 'Spectral', 'Georgia', 'DejaVu Serif', serif; text-anchor: start; fill: #e8eef2" x="65.538" y="200.47985" transform="rotate(-0 65.538 200.47985)">F p ∧ G q   (K only)</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 8.4px; font-family: 'Inter', 'Segoe UI', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #4fe0c1" x="178.938" y="147.158625" transform="rotate(-0 178.938 147.158625)">outside L and K</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 8.8px; font-family: 'Spectral', 'Georgia', 'DejaVu Serif', serif; text-anchor: start; fill: #e8eef2" x="178.938" y="174.48425" transform="rotate(-0 178.938 174.48425)">p   (S ∩ C)</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 8.8px; font-family: 'Spectral', 'Georgia', 'DejaVu Serif', serif; text-anchor: start; fill: #e8eef2" x="178.938" y="200.47985" transform="rotate(-0 178.938 200.47985)">p ∨ G q   (S only)</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 8.8px; font-family: 'Spectral', 'Georgia', 'DejaVu Serif', serif; text-anchor: start; fill: #e8eef2" x="178.938" y="226.47545" transform="rotate(-0 178.938 226.47545)">p ∧ F q   (C only)</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 8.8px; font-family: 'Spectral', 'Georgia', 'DejaVu Serif', serif; fill: #e8eef2" transform="translate(178.938 252.47105)">(p ∨ GF p) ∧ q   (no</text>
+    <text style="font-size: 8.8px; font-family: 'Spectral', 'Georgia', 'DejaVu Serif', serif; fill: #e8eef2" transform="translate(178.938 262.029637)">class)</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 8.4px; font-family: 'Inter', 'Segoe UI', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #ffc07a" x="178.938" y="296.558625" transform="rotate(-0 178.938 296.558625)">inside L, outside K</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 8.8px; font-family: 'Spectral', 'Georgia', 'DejaVu Serif', serif; text-anchor: start; fill: #e8eef2" x="178.938" y="323.88425" transform="rotate(-0 178.938 323.88425)">F p   (C ∩ L)</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 8.8px; font-family: 'Spectral', 'Georgia', 'DejaVu Serif', serif; text-anchor: start; fill: #e8eef2" x="178.938" y="349.87985" transform="rotate(-0 178.938 349.87985)">G p ∨ F q   (L only)</text>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 8.4px; font-family: 'Inter', 'Segoe UI', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #ff8f8f" x="65.538" y="296.558625" transform="rotate(-0 65.538 296.558625)">L ∩ K: no verdict ever</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 8.8px; font-family: 'Spectral', 'Georgia', 'DejaVu Serif', serif; text-anchor: start; fill: #e8eef2" x="65.538" y="323.88425" transform="rotate(-0 65.538 323.88425)">GF p, FG p   (L ∩ K)</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 9px; font-family: 'Inter', 'Segoe UI', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; fill: #9fb0bd" transform="translate(6.915094 198.011531)">some prefix</text>
+    <text style="font-size: 9px; font-family: 'Inter', 'Segoe UI', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; fill: #9fb0bd" transform="translate(25.933219 208.076906)">refutes</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 9px; font-family: 'Inter', 'Segoe UI', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; fill: #9fb0bd" transform="translate(18.100406 347.411531)">no prefix</text>
+    <text style="font-size: 9px; font-family: 'Inter', 'Segoe UI', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; fill: #9fb0bd" transform="translate(25.933219 357.476906)">refutes</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 9px; font-family: 'Inter', 'Segoe UI', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; fill: #9fb0bd" transform="translate(96.818203 107.888625)">no prefix</text>
+    <text style="font-size: 9px; font-family: 'Inter', 'Segoe UI', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; fill: #9fb0bd" transform="translate(97.200703 117.954)">confirms</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 9px; font-family: 'Inter', 'Segoe UI', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; fill: #9fb0bd" transform="translate(204.625547 107.888625)">some prefix</text>
+    <text style="font-size: 9px; font-family: 'Inter', 'Segoe UI', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; fill: #9fb0bd" transform="translate(210.600703 117.954)">confirms</text>
+   </g>
+  </g>
+  <g id="text_18">
+   <text style="font-size: 17.5px; font-family: 'Spectral', 'Georgia', 'DejaVu Serif', serif; text-anchor: start; fill: #e8eef2" x="21.6" y="27.628906" transform="rotate(-0 21.6 27.628906)">What a finite record can</text>
+  </g>
+  <g id="text_19">
+   <text style="font-size: 17.5px; font-family: 'Spectral', 'Georgia', 'DejaVu Serif', serif; text-anchor: start; fill: #e8eef2" x="21.6" y="49.228906" transform="rotate(-0 21.6 49.228906)">settle</text>
+  </g>
+  <g id="text_20">
+   <text style="font-size: 10.3px; font-family: 'Inter', 'Segoe UI', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #9fb0bd" x="21.6" y="65.334656" transform="rotate(-0 21.6 65.334656)">Every property over infinite traces, sorted by</text>
+  </g>
+  <g id="text_21">
+   <text style="font-size: 10.3px; font-family: 'Inter', 'Segoe UI', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #9fb0bd" x="21.6" y="79.014656" transform="rotate(-0 21.6 79.014656)">which verdicts some prefix can reach</text>
+  </g>
+  <g id="text_22">
+   <text style="font-size: 9.3px; font-family: 'Inter', 'Segoe UI', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #9fb0bd" x="21.6" y="451.943719" transform="rotate(-0 21.6 451.943719)">L (liveness): no finite prefix refutes. K</text>
+  </g>
+  <g id="text_23">
+   <text style="font-size: 9.3px; font-family: 'Inter', 'Segoe UI', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #9fb0bd" x="21.6" y="463.823719" transform="rotate(-0 21.6 463.823719)">(coliveness): no finite prefix confirms. S (safety):</text>
+  </g>
+  <g id="text_24">
+   <text style="font-size: 9.3px; font-family: 'Inter', 'Segoe UI', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #9fb0bd" x="21.6" y="475.703719" transform="rotate(-0 21.6 475.703719)">every violation is refuted by a prefix. C (cosafety):</text>
+  </g>
+  <g id="text_25">
+   <text style="font-size: 9.3px; font-family: 'Inter', 'Segoe UI', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #9fb0bd" x="21.6" y="487.583719" transform="rotate(-0 21.6 487.583719)">every success is confirmed by one. The four classes</text>
+  </g>
+  <g id="text_26">
+   <text style="font-size: 9.3px; font-family: 'Inter', 'Segoe UI', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #9fb0bd" x="21.6" y="499.364906" transform="rotate(-0 21.6 499.364906)">overlap. S ∪ C is monitorable, L ∩ K never is, the</text>
+  </g>
+  <g id="text_27">
+   <text style="font-size: 9.3px; font-family: 'Inter', 'Segoe UI', 'Helvetica Neue', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #9fb0bd" x="21.6" y="511.244906" transform="rotate(-0 21.6 511.244906)">other cells are mixed.</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pa547d6d6c2">
+   <rect x="57.6" y="126" width="226.8" height="298.8"/>
+  </clipPath>
+ </defs>
+</svg>
