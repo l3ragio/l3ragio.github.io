@@ -9,35 +9,34 @@ authors_display:
 - Davide Bragetti
 publication_type: Preprint
 zenodo_type: preprint
-publication_date: '2026-11-12'
+publication_date: '2026-12-22'
 first_published: '2026-11-12'
-online_date: '2026-11-12'
+online_date: '2026-12-22'
 year: '2026'
 concept_doi: 10.5281/zenodo.24167399
-version_doi: 10.5281/zenodo.24167400
-version: MERGED_P042 (affiliation updated 2026-11-12)
-zenodo_record: 24167400
+version_doi: 10.5281/zenodo.25508418
+version: MERGED_P042.1
+zenodo_record: 25508418
 zenodo_concept: 24167399
 license: cc-by-4.0
 keywords:
 - finite intervention laws
-- neural causal laws
-- antecedent structure
+- causal abstraction
+- antecedents
 - defeaters
 - parameter editing
-- training
+- neural network training
 - MNIST
-- binary32 semantics
-- ReLU classifiers
-abstract_html: '<p>For a float32 ReLU classifier under a declared binary32 semantics, the classes it assigns to all interventions on a few pixels of a fixed image form a finite object, its finite intervention law; for one target class it is a Boolean function that can be enumerated exactly. We study how a prescribed structure of such a law can be synthesized. On a 784–128–10 MNIST classifier and one anchor image, the target is a predicate on the complete one-pixel and pixel-pair laws: no single-pixel change reaches class t before; afterwards exactly one designated pixel does, above a threshold, and a second pixel blocks it at high values. A closed-form rewrite of one hidden unit, inactive on all 70,000 MNIST images, introduces the predicate for all 9 non-anchor classes and changes no MNIST prediction. Ordinary training with one distinct crafted example, appended to 15–30 declared batches, introduces it for 8 classes, with the blocking pixel and schedule found by exhaustive search and a declared rule. Against a matched control that reproduces the baseline bit for bit, restoring the first-layer weights of either pixel shows that the training change is necessary for both the route and the block; a sham insertion indicates a target-specific response of the dataset for 6 of these classes. For classes 5 and 7, a one-unit edit fitted by a linear program and the trained model have identical laws of the target class on all one-pixel and pair interventions, although their parameter changes differ by orders of magnitude in size and support. All positive results are exhaustive binary32 checks of saved models.</p>'
-description: For a float32 ReLU classifier under a declared binary32 semantics, the classes it assigns to all interventions on a few pixels of a fixed image form a finite object, its finite intervention law; for one target class it is a Boolean function that can be enumerated exactly. We study how a...
+- binary32 certification
+abstract_html: <p>A finite neural intervention law records the output of a fixed network for every assignment to selected inputs. We ask whether two different changes to a network can realize the same prescribed law. On a 784–128–10 MNIST classifier and one anchor image, the target has a one-pixel antecedent and a second pixel that blocks it above a threshold. A closed-form edit of one hidden unit realizes the target for 9 of 9 target classes and preserves all 70,000 reference predictions. In the declared schedule family, training with one distinct crafted example, repeated according to the schedule, produces the target for 8 of 9 classes. Separate restorations of first-layer columns from a bit- identical matched control establish component necessity in those selected models. A sham insertion supports target specificity in 6 of the 8 cases. For classes 5 and 7, training and a fitted one-unit edit yield identical target-event laws over the one-pixel horizon and the selected pair, despite different parameter changes. These are exhaustive binary32 checks on saved models and declared finite domains. They separate constructive realization, acquisition through training, and preservation of reference behaviour.</p>
+description: A finite neural intervention law records the output of a fixed network for every assignment to selected inputs. We ask whether two different changes to a network can realize the same prescribed law. On a 784–128–10 MNIST classifier and one anchor image, the target has a one-pixel antecedent and...
 pdf:
   file: paper.pdf
-  bytes: 517808
-  sha256: 691a9a778def9ab2e7864016867b99baa4b269605970b02e0db9413c17fc6ae6
-  md5: cc092f2cb91a2356121a73c52fbd5a4b
-  zenodo_file: BECENR_MERGED_P042_Anthropic_Fellow.pdf
-  zenodo_url: https://zenodo.org/records/24167400/files/BECENR_MERGED_P042_Anthropic_Fellow.pdf?download=1
+  bytes: 539796
+  sha256: 3202854caf6d0e594ce9eb5b84849f5c20fd97df4f17c29a2083d45a865f14ba
+  md5: 9653824155edf053b2772eaa5be9824c
+  zenodo_file: Paper_0_FFNN.pdf
+  zenodo_url: https://zenodo.org/records/25508418/files/Paper_0_FFNN.pdf?download=1
 versions:
 - record: 24167400
   doi: 10.5281/zenodo.24167400
@@ -45,9 +44,15 @@ versions:
   date: '2026-11-12'
   access: open
   title: null
+- record: 25508418
+  doi: 10.5281/zenodo.25508418
+  version: MERGED_P042.1
+  date: '2026-12-22'
+  access: open
+  title: null
 bibtex_key: bragetti2026neuralcausallaws
-bibtex: "@misc{bragetti2026neuralcausallaws,\n  title = {Synthesizing Antecedent and Defeater Structure in Exact Neural Causal Laws by Direct Editing and Training},\n  author = {Bragetti, Davide},\n  year = {2026},\n  month = nov,\n  doi = {10.5281/zenodo.24167400},\n  publisher = {Zenodo},\n  note = {Preprint}\n}\n"
+bibtex: "@misc{bragetti2026neuralcausallaws,\n  title = {Synthesizing Antecedent and Defeater Structure in Exact Neural Causal Laws by Direct Editing and Training},\n  author = {Bragetti, Davide},\n  year = {2026},\n  month = dec,\n  doi = {10.5281/zenodo.25508418},\n  publisher = {Zenodo},\n  note = {Preprint}\n}\n"
 research_line: Causal Laws & Antecedent Closure
 alphaxiv: https://www.alphaxiv.org/abs/2612.synthesizing-antecedent-defeater-structure-exact-neural-causal-laws
-last_modified_at: '2026-12-12T12:07:36+00:00'
+last_modified_at: '2026-12-22T00:25:19+00:00'
 ---

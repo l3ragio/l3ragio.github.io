@@ -2,8 +2,8 @@
   "generated_by": "scripts/sync_zenodo_papers.py",
   "source": "Zenodo public REST API (anonymous), queries by ORCID and by creator name, all versions",
   "orcid": "0009-0008-7645-8241",
-  "concepts_found": 27,
-  "records_found": 54,
+  "concepts_found": 28,
+  "records_found": 56,
   "works": [
     {
       "slug": "intersection-algebra-ltl",
@@ -996,29 +996,28 @@
       "type": "Preprint",
       "concept_record": 24167399,
       "concept_doi": "10.5281/zenodo.24167399",
-      "preferred_record": 24167400,
-      "preferred_doi": "10.5281/zenodo.24167400",
-      "preferred_version": "MERGED_P042 (affiliation updated 2026-11-12)",
-      "publication_date": "2026-11-12",
+      "preferred_record": 25508418,
+      "preferred_doi": "10.5281/zenodo.25508418",
+      "preferred_version": "MERGED_P042.1",
+      "publication_date": "2026-12-22",
       "first_published": "2026-11-12",
-      "deposited": "2026-11-12",
+      "deposited": "2026-12-22",
       "license": "cc-by-4.0",
       "keywords": [
         "finite intervention laws",
-        "neural causal laws",
-        "antecedent structure",
+        "causal abstraction",
+        "antecedents",
         "defeaters",
         "parameter editing",
-        "training",
+        "neural network training",
         "MNIST",
-        "binary32 semantics",
-        "ReLU classifiers"
+        "binary32 certification"
       ],
-      "zenodo_pdf": "https://zenodo.org/records/24167400/files/BECENR_MERGED_P042_Anthropic_Fellow.pdf?download=1",
+      "zenodo_pdf": "https://zenodo.org/records/25508418/files/Paper_0_FFNN.pdf?download=1",
       "site_page": "https://l3ragio.github.io/research/papers/neural-causal-law-synthesis/",
       "site_pdf": "https://l3ragio.github.io/research/papers/neural-causal-law-synthesis/paper.pdf",
-      "pdf_bytes": 517808,
-      "pdf_sha256": "691a9a778def9ab2e7864016867b99baa4b269605970b02e0db9413c17fc6ae6",
+      "pdf_bytes": 539796,
+      "pdf_sha256": "3202854caf6d0e594ce9eb5b84849f5c20fd97df4f17c29a2083d45a865f14ba",
       "pdf_md5_matches_zenodo": true,
       "pdf_under_5MB": true,
       "pdf_checks": {
@@ -1039,6 +1038,14 @@
           "doi": "10.5281/zenodo.24167400",
           "version": "MERGED_P042 (affiliation updated 2026-11-12)",
           "date": "2026-11-12",
+          "access": "open",
+          "title": null
+        },
+        {
+          "record": 25508418,
+          "doi": "10.5281/zenodo.25508418",
+          "version": "MERGED_P042.1",
+          "date": "2026-12-22",
           "access": "open",
           "title": null
         }
@@ -1514,6 +1521,59 @@
           "doi": "10.5281/zenodo.25121809",
           "version": "v2",
           "date": "2026-12-12",
+          "access": "open",
+          "title": null
+        }
+      ]
+    },
+    {
+      "slug": "what-a-causal-law-does-not-fix",
+      "title": "What a Causal Law Does Not Fix: Realisation, Acquisition and Recovery in Recurrent Neural Networks",
+      "authors": [
+        "Bragetti, Davide"
+      ],
+      "type": "Preprint",
+      "concept_record": 25508434,
+      "concept_doi": "10.5281/zenodo.25508434",
+      "preferred_record": 25508435,
+      "preferred_doi": "10.5281/zenodo.25508435",
+      "preferred_version": "1",
+      "publication_date": "2026-12-22",
+      "first_published": "2026-12-22",
+      "deposited": "2026-12-22",
+      "license": "cc-by-4.0",
+      "keywords": [
+        "recurrent neural networks",
+        "Boolean causal laws",
+        "causal abstraction",
+        "activation patching",
+        "temporal antecedents",
+        "mechanistic interpretability"
+      ],
+      "zenodo_pdf": "https://zenodo.org/records/25508435/files/Paper_A_RNN.pdf?download=1",
+      "site_page": "https://l3ragio.github.io/research/papers/what-a-causal-law-does-not-fix/",
+      "site_pdf": "https://l3ragio.github.io/research/papers/what-a-causal-law-does-not-fix/paper.pdf",
+      "pdf_bytes": 643744,
+      "pdf_sha256": "3bac783ad30d1165bab11cf84daa91e38bee33c0436a6a73a4aaf194669a4c1a",
+      "pdf_md5_matches_zenodo": true,
+      "pdf_under_5MB": true,
+      "pdf_checks": {
+        "pages": 17,
+        "text_extractable": true,
+        "first_page_title": true,
+        "first_page_title_words": "9/9",
+        "first_page_authors": {
+          "Bragetti": true
+        },
+        "references_section": true
+      },
+      "iris": [],
+      "versions": [
+        {
+          "record": 25508435,
+          "doi": "10.5281/zenodo.25508435",
+          "version": "1",
+          "date": "2026-12-22",
           "access": "open",
           "title": null
         }

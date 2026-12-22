@@ -183,6 +183,13 @@ papers:
 
 # Zenodo concepts found under the author's name that are deliberately NOT
 # given a scholarly page. Reason codes are reported by the sync script.
+
+  - slug: what-a-causal-law-does-not-fix
+    concept: 25508434
+    pdf_file: Paper_A_RNN.pdf
+    bibtex_key: bragetti2026whatcausallaw
+    research_line: Causal Laws & Antecedent Closure
+
 excluded:
   - concept: 20173417
     reason: "Access restricted, no public file. Metadata publication date 1979-03 and affiliation 'Institute for Advanced Study, Princeton' are not supported by any public evidence; flagged for the author."

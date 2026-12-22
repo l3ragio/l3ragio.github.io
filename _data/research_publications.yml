@@ -181,3 +181,10 @@
   status: "Preprint"
   venue: "Zenodo preprint"
   description: "Synthesizes a prescribed route-and-block structure in the exact finite intervention law of a float32 MNIST classifier, by a closed-form edit of one hidden unit and by ordinary training, with every result checked exhaustively in binary32."
+
+- id: what-a-causal-law-does-not-fix
+  paper: what-a-causal-law-does-not-fix
+  research_line: Causal Laws & Antecedent Closure
+  status: Preprint
+  venue: Zenodo preprint
+  description: Studies temporal state organisation, detection, writing, persistence and recovery in recurrent networks.
