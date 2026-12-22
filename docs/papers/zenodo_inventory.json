@@ -3,7 +3,7 @@
   "source": "Zenodo public REST API (anonymous), queries by ORCID and by creator name, all versions",
   "orcid": "0009-0008-7645-8241",
   "concepts_found": 29,
-  "records_found": 57,
+  "records_found": 58,
   "works": [
     {
       "slug": "intersection-algebra-ltl",
@@ -1528,16 +1528,16 @@
     },
     {
       "slug": "what-a-causal-law-does-not-fix",
-      "title": "What a Causal Law Does Not Fix: Realisation, Acquisition and Recovery in Recurrent Neural Networks",
+      "title": "Causal Laws over Time: Detection, Persistence and Recovery in Recurrent Neural Networks",
       "authors": [
         "Bragetti, Davide"
       ],
       "type": "Preprint",
       "concept_record": 25508434,
       "concept_doi": "10.5281/zenodo.25508434",
-      "preferred_record": 25508435,
-      "preferred_doi": "10.5281/zenodo.25508435",
-      "preferred_version": "1",
+      "preferred_record": 25522579,
+      "preferred_doi": "10.5281/zenodo.25522579",
+      "preferred_version": "2",
       "publication_date": "2026-12-22",
       "first_published": "2026-12-22",
       "deposited": "2026-12-22",
@@ -1550,18 +1550,18 @@
         "temporal antecedents",
         "mechanistic interpretability"
       ],
-      "zenodo_pdf": "https://zenodo.org/records/25508435/files/Paper_A_RNN.pdf?download=1",
+      "zenodo_pdf": "https://zenodo.org/records/25522579/files/Paper_A_RNN.pdf?download=1",
       "site_page": "https://l3ragio.github.io/research/papers/what-a-causal-law-does-not-fix/",
       "site_pdf": "https://l3ragio.github.io/research/papers/what-a-causal-law-does-not-fix/paper.pdf",
-      "pdf_bytes": 643744,
-      "pdf_sha256": "3bac783ad30d1165bab11cf84daa91e38bee33c0436a6a73a4aaf194669a4c1a",
+      "pdf_bytes": 644843,
+      "pdf_sha256": "fcfe04b8d02ba76d398c5950f19fe10931fe1db43a3bb89689d1d334b1a6b80a",
       "pdf_md5_matches_zenodo": true,
       "pdf_under_5MB": true,
       "pdf_checks": {
         "pages": 17,
         "text_extractable": true,
         "first_page_title": true,
-        "first_page_title_words": "9/9",
+        "first_page_title_words": "10/10",
         "first_page_authors": {
           "Bragetti": true
         },
@@ -1573,6 +1573,14 @@
           "record": 25508435,
           "doi": "10.5281/zenodo.25508435",
           "version": "1",
+          "date": "2026-12-22",
+          "access": "open",
+          "title": "What a Causal Law Does Not Fix: Realisation, Acquisition and Recovery in Recurrent Neural Networks"
+        },
+        {
+          "record": 25522579,
+          "doi": "10.5281/zenodo.25522579",
+          "version": "2",
           "date": "2026-12-22",
           "access": "open",
           "title": null
