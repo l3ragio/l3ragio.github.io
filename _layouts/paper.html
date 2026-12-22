@@ -36,13 +36,21 @@ layout: page
     {%- if p.alphaxiv %}
     <a href="{{ p.alphaxiv }}">alphaXiv discussion</a>
     {%- endif %}
-    {% assign studio_lab = site.data.neural_labs[p.slug] %}
-    {% if studio_lab %}
-    <a href="https://l3ragio.github.io/neural-causal-laws-studio/?lab={{ studio_lab }}">Open the Studio</a>
-    <a href="{% post_url 2026-12-22-when-causes-become-consequences %}">Read the essay</a>
-    {% endif %}
     <a href="#cite">Cite</a>
   </div>
+
+  {% assign studio = site.data.neural_labs %}
+  {% assign lab_ids = studio.papers[p.slug] %}
+  {% if lab_ids %}
+  <h2 id="interactive-laboratories">Interactive laboratories</h2>
+  <div class="pub-actions paper-actions" role="group" aria-labelledby="interactive-laboratories">
+    {% for id in lab_ids %}
+      {% assign lab = studio.labs[id] %}
+      <a href="{{ studio.base }}?{{ lab.query | escape }}">{{ lab.label | escape }}</a>
+    {% endfor %}
+    <a href="{% post_url 2026-12-22-when-causes-become-consequences %}">Read the essay</a>
+  </div>
+  {% endif %}
 
   <h2 id="abstract">Abstract</h2>
   <div class="paper-abstract">

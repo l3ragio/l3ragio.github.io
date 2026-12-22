@@ -1,7 +1,32 @@
-neural-causal-law-synthesis: ffnn
-what-a-causal-law-does-not-fix: rnn
-what-interventions-can-recover: transformer
-closure-of-causal-antecedents: foundations
-closure-of-causal-consequents: foundations
-temporal-causal-antecedents: atlas
-meaning-opacity-function: foundations
+base: https://l3ragio.github.io/neural-causal-laws-studio/
+navigation: [ffnn, rnn, transformer, atlas, foundations]
+labs:
+  ffnn:
+    label: Feedforward network
+    query: lab=ffnn&ffview=topology
+  boolean:
+    label: Boolean circuit
+    query: lab=ffnn&ffview=boolean&target=7&x=152&y=0
+  rnn:
+    label: Recurrent network
+    query: lab=rnn&n=2&cut=1&law=10&A=0&B=1&v=1
+  transformer:
+    label: Transformer attention
+    query: lab=transformer&heads=separate&world=56
+  recovery:
+    label: Intervention recovery
+    query: lab=transformer&patch=nfobl&cell=12
+  atlas:
+    label: Combinatorial atlas
+    query: lab=atlas
+  foundations:
+    label: Foundations
+    query: lab=foundations
+papers:
+  neural-causal-law-synthesis: [ffnn, boolean]
+  what-a-causal-law-does-not-fix: [rnn, atlas]
+  what-interventions-can-recover: [transformer, recovery]
+  closure-of-causal-antecedents: [foundations]
+  closure-of-causal-consequents: [foundations]
+  temporal-causal-antecedents: [atlas]
+  meaning-opacity-function: [foundations]
