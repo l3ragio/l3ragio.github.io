@@ -14,9 +14,9 @@ first_published: '2026-12-22'
 online_date: '2026-12-22'
 year: '2026'
 concept_doi: 10.5281/zenodo.25508434
-version_doi: 10.5281/zenodo.25536403
-version: '3'
-zenodo_record: 25536403
+version_doi: 10.5281/zenodo.25538111
+version: '4'
+zenodo_record: 25538111
 zenodo_concept: 25508434
 license: cc-by-4.0
 keywords:
@@ -26,15 +26,15 @@ keywords:
 - activation patching
 - temporal antecedents
 - mechanistic interpretability
-abstract_html: <p>Can a correctly classified digit that the task no longer needs still determine a later answer? This paradox of causal closure arises when an earlier consequence persists as a condition of the next computation. We separate detection, persistence and recovery using a Boolean latch. With a common initial state and a shared continuation ending in a decision required by the law, exact deterministic realisations distinguish triggered and untriggered histories. A constructed recurrent unit realises the latch on digit images in exact arithmetic. Circuits that agree with the law exhibit different recovery under the same interventions. A finite enumeration separates held-out behavioural generalisation from rank-one recovery. Training on crafted examples yielded behavioural acquisition in none of six Elman RNN runs. The models respond to the trigger, with planted-flip rates of at least 0.862 and 0.924 in the two conditions against 0.000 in matched controls and shams, but persistence at long lags falls short of the criterion. Among 21 stored records, 0 met the localisation rule, although rank-one patches frequently changed decisions at lags of two or more. An exploratory held-out test supports detector generalisation in 3 of 15 runs. A finite construction separates predicting an error from predicting its identity. The training result concerns one architecture and protocol, with three seeds per condition.</p>
+abstract_html: <p>Can a correctly classified digit that the task no longer needs still determine a later answer? This paradox of causal closure arises when an earlier consequence persists as a condition of the next computation. We separate detection, persistence and recovery using a Boolean latch. With a common initial state and a shared continuation ending in a decision required by the law, exact deterministic realisations distinguish triggered and untriggered histories. A constructed recurrent unit realises the latch on digit images in exact arithmetic. Circuits that agree with the law exhibit different recovery under the same interventions. A finite enumeration separates held-out behavioural generalisation from rank-one recovery. Training on crafted examples yielded behavioural acquisition in none of six Elman RNN runs. The models respond to the trigger, with planted-flip rates of at least 0.862 and 0.924 in the two conditions against 0.000 in matched controls and shams, but persistence at long lags falls short of the criterion. Among 21 stored records, 0 met the localisation rule, although rank-one patches frequently changed decisions at lags of two or more. An exploratory held-out test supports detector generalisation in 3 of 15 runs. A finite construction separates predicting an error from predicting its identity. The training result concerns one architecture and protocol, with three seeds per condition.</p><p>This editorial edition links to Neural Causal Laws Studio. <a href="https://l3ragio.github.io/neural-causal-laws-studio/?lab=rnn&amp;n=2&amp;cut=1&amp;law=10&amp;A=0&amp;B=1&amp;v=1">Recurrent memory</a> · <a href="https://l3ragio.github.io/neural-causal-laws-studio/?lab=atlas">Combinatorial atlas</a>.</p>
 description: Can a correctly classified digit that the task no longer needs still determine a later answer? This paradox of causal closure arises when an earlier consequence persists as a condition of the next computation. We separate detection, persistence and recovery using a Boolean latch. With a common...
 pdf:
   file: paper.pdf
-  bytes: 653988
-  sha256: 5e663e3f3b1c223a3a326cb8bc59d4c7c2597871285278573a14fb6bd5908137
-  md5: 65053eaa3d88ad11db66248d711bedf6
+  bytes: 655123
+  sha256: f6c738e3e2edef917bf24d8f1d2a05aba1f8525fe9d2df6951727ad786c5e514
+  md5: c39b3203192dfcf8c0e05653ab3b8954
   zenodo_file: Paper_A_RNN.pdf
-  zenodo_url: https://zenodo.org/records/25536403/files/Paper_A_RNN.pdf?download=1
+  zenodo_url: https://zenodo.org/records/25538111/files/Paper_A_RNN.pdf?download=1
 versions:
 - record: 25508435
   doi: 10.5281/zenodo.25508435
@@ -54,8 +54,14 @@ versions:
   date: '2026-12-22'
   access: open
   title: null
+- record: 25538111
+  doi: 10.5281/zenodo.25538111
+  version: '4'
+  date: '2026-12-22'
+  access: open
+  title: null
 bibtex_key: bragetti2026whatcausallaw
-bibtex: "@misc{bragetti2026whatcausallaw,\n  title = {Causal Laws over Time: Detection, Persistence and Recovery in Recurrent Neural Networks},\n  author = {Bragetti, Davide},\n  year = {2026},\n  month = dec,\n  doi = {10.5281/zenodo.25536403},\n  publisher = {Zenodo},\n  note = {Preprint}\n}\n"
+bibtex: "@misc{bragetti2026whatcausallaw,\n  title = {Causal Laws over Time: Detection, Persistence and Recovery in Recurrent Neural Networks},\n  author = {Bragetti, Davide},\n  year = {2026},\n  month = dec,\n  doi = {10.5281/zenodo.25538111},\n  publisher = {Zenodo},\n  note = {Preprint}\n}\n"
 research_line: Causal Laws & Antecedent Closure
-last_modified_at: '2026-12-22T17:19:36+00:00'
+last_modified_at: '2026-12-22T18:08:56+00:00'
 ---

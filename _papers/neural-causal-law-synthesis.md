@@ -14,9 +14,9 @@ first_published: '2026-11-12'
 online_date: '2026-12-22'
 year: '2026'
 concept_doi: 10.5281/zenodo.24167399
-version_doi: 10.5281/zenodo.25536339
-version: MERGED_P042.2
-zenodo_record: 25536339
+version_doi: 10.5281/zenodo.25538045
+version: MERGED_P042.3
+zenodo_record: 25538045
 zenodo_concept: 24167399
 license: cc-by-4.0
 keywords:
@@ -28,15 +28,15 @@ keywords:
 - neural network training
 - MNIST
 - binary32 certification
-abstract_html: <p>Can a complete table of one-pixel interventions give an incomplete account of a neural decision? The paradox concerns antecedent closure. A threshold can be necessary and sufficient on a line, yet fail as a sufficient condition on a plane of the same classifier. We synthesize this pattern on a 784–128–10 MNIST network at one anchor. A second pixel blocks the target above a threshold. A closed-form edit of one hidden unit realizes the target for 9 of 9 target classes and preserves all 70,000 reference predictions. In the declared schedule family, training with one distinct crafted example, repeated according to the schedule, produces the target for 8 of 9 classes. Separate restorations of first-layer columns from a bit-identical matched control establish component necessity in those selected models. A sham insertion supports target specificity in 6 of the 8 cases. For classes 5 and 7, training and a fitted one-unit edit yield identical target-event laws over the one-pixel horizon and the selected pair, despite different parameter changes. These are exhaustive binary32 checks on saved models and declared finite domains. They separate constructive realization, acquisition through training, and preservation of reference behaviour.</p>
+abstract_html: <p>Can a complete table of one-pixel interventions give an incomplete account of a neural decision? The paradox concerns antecedent closure. A threshold can be necessary and sufficient on a line, yet fail as a sufficient condition on a plane of the same classifier. We synthesize this pattern on a 784–128–10 MNIST network at one anchor. A second pixel blocks the target above a threshold. A closed-form edit of one hidden unit realizes the target for 9 of 9 target classes and preserves all 70,000 reference predictions. In the declared schedule family, training with one distinct crafted example, repeated according to the schedule, produces the target for 8 of 9 classes. Separate restorations of first-layer columns from a bit-identical matched control establish component necessity in those selected models. A sham insertion supports target specificity in 6 of the 8 cases. For classes 5 and 7, training and a fitted one-unit edit yield identical target-event laws over the one-pixel horizon and the selected pair, despite different parameter changes. These are exhaustive binary32 checks on saved models and declared finite domains. They separate constructive realization, acquisition through training, and preservation of reference behaviour.</p><p>This editorial edition links to Neural Causal Laws Studio. <a href="https://l3ragio.github.io/neural-causal-laws-studio/?lab=ffnn&amp;ffview=topology">FFNN topology</a> · <a href="https://l3ragio.github.io/neural-causal-laws-studio/?lab=ffnn&amp;ffview=boolean&amp;target=7&amp;x=152&amp;y=0">Boolean circuit</a>.</p>
 description: Can a complete table of one-pixel interventions give an incomplete account of a neural decision? The paradox concerns antecedent closure. A threshold can be necessary and sufficient on a line, yet fail as a sufficient condition on a plane of the same classifier. We synthesize this pattern on a...
 pdf:
   file: paper.pdf
-  bytes: 552334
-  sha256: 77e613564f37f367c0f184a1cd902a44c5016daeaaeb535b70e0aca544b95f1b
-  md5: 45ea06b4626f4826e9ca14b00e696753
+  bytes: 553702
+  sha256: 38d87962b7ccdb3a684228ced8f29e0aaeea95f4360f07d46d57ba8e42f1c8ca
+  md5: b0df01e29ef75d44ecf7b33e86c3051a
   zenodo_file: Paper_0_FFNN.pdf
-  zenodo_url: https://zenodo.org/records/25536339/files/Paper_0_FFNN.pdf?download=1
+  zenodo_url: https://zenodo.org/records/25538045/files/Paper_0_FFNN.pdf?download=1
 versions:
 - record: 24167400
   doi: 10.5281/zenodo.24167400
@@ -56,9 +56,15 @@ versions:
   date: '2026-12-22'
   access: open
   title: null
+- record: 25538045
+  doi: 10.5281/zenodo.25538045
+  version: MERGED_P042.3
+  date: '2026-12-22'
+  access: open
+  title: null
 bibtex_key: bragetti2026neuralcausallaws
-bibtex: "@misc{bragetti2026neuralcausallaws,\n  title = {Synthesizing Antecedent and Defeater Structure in Exact Neural Causal Laws by Direct Editing and Training},\n  author = {Bragetti, Davide},\n  year = {2026},\n  month = dec,\n  doi = {10.5281/zenodo.25536339},\n  publisher = {Zenodo},\n  note = {Preprint}\n}\n"
+bibtex: "@misc{bragetti2026neuralcausallaws,\n  title = {Synthesizing Antecedent and Defeater Structure in Exact Neural Causal Laws by Direct Editing and Training},\n  author = {Bragetti, Davide},\n  year = {2026},\n  month = dec,\n  doi = {10.5281/zenodo.25538045},\n  publisher = {Zenodo},\n  note = {Preprint}\n}\n"
 research_line: Causal Laws & Antecedent Closure
 alphaxiv: https://www.alphaxiv.org/abs/2612.synthesizing-antecedent-defeater-structure-exact-neural-causal-laws
-last_modified_at: '2026-12-22T17:19:36+00:00'
+last_modified_at: '2026-12-22T18:08:55+00:00'
 ---
