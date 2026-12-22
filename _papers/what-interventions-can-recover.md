@@ -14,9 +14,9 @@ first_published: '2026-12-22'
 online_date: '2026-12-22'
 year: '2026'
 concept_doi: 10.5281/zenodo.25508366
-version_doi: 10.5281/zenodo.25536466
-version: '3'
-zenodo_record: 25536466
+version_doi: 10.5281/zenodo.25538174
+version: '4'
+zenodo_record: 25538174
 zenodo_concept: 25508366
 license: cc-by-4.0
 keywords:
@@ -25,15 +25,15 @@ keywords:
 - mechanistic interpretability
 - Boolean causal laws
 - Transformers
-abstract_html: <p>Alice can reach a room by either of two routes. Knowing that she can enter does not settle whether she still can after one route changes. We study this paradox of antecedent closure in Transformers, with MLP and recurrent controls. At an exactly fused site, whole-vector copying can reproduce every source output, while a site-only route interchange achieves at most 3,361 of 4,096 ordered pairs. At a near-fused site with a small route-difference residual and a fixed threshold head, tie-free rank-one orthogonal patches recover at most 3,998 pairs, whereas a tie-free oblique rank-one patch reaches 4,047. It matches the inclusive orthogonal witness's score with a different pattern of route-specific errors. A selective head edit can exist while the fit worlds leave its collateral behaviour undetermined. In trained Transformer experiments, the original and amended raw-token regimes produced no adequate model. Under a canonical entity interface, 2 of 3 seeds met the behavioural criterion. A frozen survey of 14,048 hypotheses per adequate model sent zero candidates to confirmation, and historical distributed alignment fell short of its declared certification threshold. These findings distinguish behavioural acquisition, site- and class-relative recovery, and selective modification. The empirical conclusions apply to the tested interfaces, domains and searches.</p>
+abstract_html: <p>Alice can reach a room by either of two routes. Knowing that she can enter does not settle whether she still can after one route changes. We study this paradox of antecedent closure in Transformers, with MLP and recurrent controls. At an exactly fused site, whole-vector copying can reproduce every source output, while a site-only route interchange achieves at most 3,361 of 4,096 ordered pairs. At a near-fused site with a small route-difference residual and a fixed threshold head, tie-free rank-one orthogonal patches recover at most 3,998 pairs, whereas a tie-free oblique rank-one patch reaches 4,047. It matches the inclusive orthogonal witness's score with a different pattern of route-specific errors. A selective head edit can exist while the fit worlds leave its collateral behaviour undetermined. In trained Transformer experiments, the original and amended raw-token regimes produced no adequate model. Under a canonical entity interface, 2 of 3 seeds met the behavioural criterion. A frozen survey of 14,048 hypotheses per adequate model sent zero candidates to confirmation, and historical distributed alignment fell short of its declared certification threshold. These findings distinguish behavioural acquisition, site- and class-relative recovery, and selective modification. The empirical conclusions apply to the tested interfaces, domains and searches.</p><p>This editorial edition links to Neural Causal Laws Studio. <a href="https://l3ragio.github.io/neural-causal-laws-studio/?lab=transformer&amp;heads=separate&amp;world=56">Transformer attention</a> · <a href="https://l3ragio.github.io/neural-causal-laws-studio/?lab=transformer&amp;patch=nfobl&amp;cell=12">Intervention recovery</a>.</p>
 description: Alice can reach a room by either of two routes. Knowing that she can enter does not settle whether she still can after one route changes. We study this paradox of antecedent closure in Transformers, with MLP and recurrent controls. At an exactly fused site, whole-vector copying can reproduce...
 pdf:
   file: paper.pdf
-  bytes: 684269
-  sha256: 698ab7776dd1e0b920c5b91d06dab27595249bd7a8285728f40ff4d61d0ddcbd
-  md5: b4fde396179da3e1262c62d745a4e178
+  bytes: 685001
+  sha256: e809ad87d9874876d732af939d2ad1c5af5c1d5ebeacc58f6a85b2e1eefb35a4
+  md5: 531dfabe181d444b3fefc63399c7ff75
   zenodo_file: Paper_B_Transformer.pdf
-  zenodo_url: https://zenodo.org/records/25536466/files/Paper_B_Transformer.pdf?download=1
+  zenodo_url: https://zenodo.org/records/25538174/files/Paper_B_Transformer.pdf?download=1
 versions:
 - record: 25508367
   doi: 10.5281/zenodo.25508367
@@ -53,8 +53,14 @@ versions:
   date: '2026-12-22'
   access: open
   title: null
+- record: 25538174
+  doi: 10.5281/zenodo.25538174
+  version: '4'
+  date: '2026-12-22'
+  access: open
+  title: null
 bibtex_key: bragetti2026whatinterventions
-bibtex: "@misc{bragetti2026whatinterventions,\n  title = {Causal Laws in Transformers: When Interventions Recover, Distinguish and Edit Mechanisms},\n  author = {Bragetti, Davide},\n  year = {2026},\n  month = dec,\n  doi = {10.5281/zenodo.25536466},\n  publisher = {Zenodo},\n  note = {Preprint}\n}\n"
+bibtex: "@misc{bragetti2026whatinterventions,\n  title = {Causal Laws in Transformers: When Interventions Recover, Distinguish and Edit Mechanisms},\n  author = {Bragetti, Davide},\n  year = {2026},\n  month = dec,\n  doi = {10.5281/zenodo.25538174},\n  publisher = {Zenodo},\n  note = {Preprint}\n}\n"
 research_line: Causal Laws & Antecedent Closure
-last_modified_at: '2026-12-22T17:19:37+00:00'
+last_modified_at: '2026-12-22T18:13:11+00:00'
 ---
