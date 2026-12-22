@@ -190,6 +190,12 @@ papers:
     bibtex_key: bragetti2026whatcausallaw
     research_line: Causal Laws & Antecedent Closure
 
+  - slug: what-interventions-can-recover
+    concept: 25508366
+    pdf_file: Paper_B_Transformer.pdf
+    bibtex_key: bragetti2026whatinterventions
+    research_line: Causal Laws & Antecedent Closure
+
 excluded:
   - concept: 20173417
     reason: "Access restricted, no public file. Metadata publication date 1979-03 and affiliation 'Institute for Advanced Study, Princeton' are not supported by any public evidence; flagged for the author."

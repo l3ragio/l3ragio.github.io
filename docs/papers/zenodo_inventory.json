@@ -2,8 +2,8 @@
   "generated_by": "scripts/sync_zenodo_papers.py",
   "source": "Zenodo public REST API (anonymous), queries by ORCID and by creator name, all versions",
   "orcid": "0009-0008-7645-8241",
-  "concepts_found": 28,
-  "records_found": 56,
+  "concepts_found": 29,
+  "records_found": 57,
   "works": [
     {
       "slug": "intersection-algebra-ltl",
@@ -1572,6 +1572,58 @@
         {
           "record": 25508435,
           "doi": "10.5281/zenodo.25508435",
+          "version": "1",
+          "date": "2026-12-22",
+          "access": "open",
+          "title": null
+        }
+      ]
+    },
+    {
+      "slug": "what-interventions-can-recover",
+      "title": "What Interventions Can Recover: Causal Laws in Separate, Fused and Near-Fused Neural Representations",
+      "authors": [
+        "Bragetti, Davide"
+      ],
+      "type": "Preprint",
+      "concept_record": 25508366,
+      "concept_doi": "10.5281/zenodo.25508366",
+      "preferred_record": 25508367,
+      "preferred_doi": "10.5281/zenodo.25508367",
+      "preferred_version": "1",
+      "publication_date": "2026-12-22",
+      "first_published": "2026-12-22",
+      "deposited": "2026-12-22",
+      "license": "cc-by-4.0",
+      "keywords": [
+        "causal abstraction",
+        "interchange intervention",
+        "mechanistic interpretability",
+        "Boolean causal laws",
+        "Transformers"
+      ],
+      "zenodo_pdf": "https://zenodo.org/records/25508367/files/Paper_B_Transformer.pdf?download=1",
+      "site_page": "https://l3ragio.github.io/research/papers/what-interventions-can-recover/",
+      "site_pdf": "https://l3ragio.github.io/research/papers/what-interventions-can-recover/paper.pdf",
+      "pdf_bytes": 673459,
+      "pdf_sha256": "8f0f97c5afa04bacdb4718815d7bd52e5259a6ebde719f929ce7fc8a1a9dce7d",
+      "pdf_md5_matches_zenodo": true,
+      "pdf_under_5MB": true,
+      "pdf_checks": {
+        "pages": 17,
+        "text_extractable": true,
+        "first_page_title": true,
+        "first_page_title_words": "11/11",
+        "first_page_authors": {
+          "Bragetti": true
+        },
+        "references_section": true
+      },
+      "iris": [],
+      "versions": [
+        {
+          "record": 25508367,
+          "doi": "10.5281/zenodo.25508367",
           "version": "1",
           "date": "2026-12-22",
           "access": "open",

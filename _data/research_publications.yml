@@ -188,3 +188,10 @@
   status: Preprint
   venue: Zenodo preprint
   description: Studies temporal state organisation, detection, writing, persistence and recovery in recurrent networks.
+
+- id: what-interventions-can-recover
+  paper: what-interventions-can-recover
+  research_line: Causal Laws & Antecedent Closure
+  status: Preprint
+  venue: Zenodo preprint
+  description: Separates informational and geometric recoverability, selective modification and edit identifiability.
