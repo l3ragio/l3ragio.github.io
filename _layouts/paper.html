@@ -36,6 +36,11 @@ layout: page
     {%- if p.alphaxiv %}
     <a href="{{ p.alphaxiv }}">alphaXiv discussion</a>
     {%- endif %}
+    {% assign studio_lab = site.data.neural_labs[p.slug] %}
+    {% if studio_lab %}
+    <a href="https://l3ragio.github.io/neural-causal-laws-studio/?lab={{ studio_lab }}">Open the Studio</a>
+    <a href="{% post_url 2026-12-22-when-causes-become-consequences %}">Read the essay</a>
+    {% endif %}
     <a href="#cite">Cite</a>
   </div>
 

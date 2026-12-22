@@ -32,6 +32,17 @@ post-failure governance and role dynamics in multi-agent interaction.
   <a class="research-grant-cta" href="{{ funded_project.url | relative_url }}">View funded project <span aria-hidden="true">&rarr;</span></a>
 </aside>
 
+## Neural Causal Laws Studio
+
+<section class="essay-list" aria-label="Interactive neural research">
+  <article>
+    <h3><a href="https://l3ragio.github.io/neural-causal-laws-studio/">Five experiments with neural causal laws</a></h3>
+    <p>Compare a pixel threshold, a recurrent memory and two attention routes. Change the intervention or the observer and inspect what the same output can conceal.</p>
+    <p class="research-links"><a href="https://l3ragio.github.io/neural-causal-laws-studio/?lab=ffnn">Feedforward</a><a href="https://l3ragio.github.io/neural-causal-laws-studio/?lab=rnn">Recurrent</a><a href="https://l3ragio.github.io/neural-causal-laws-studio/?lab=transformer">Transformer</a><a href="https://l3ragio.github.io/neural-causal-laws-studio/?lab=atlas">Atlas</a><a href="https://l3ragio.github.io/neural-causal-laws-studio/?lab=foundations">Foundations</a></p>
+    <p class="research-links"><a href="{% post_url 2026-12-22-when-causes-become-consequences %}">Read the essay</a><a href="https://github.com/l3ragio/neural-causal-laws-studio">Source</a><a href="https://github.com/l3ragio/neural-causal-laws-studio/releases/tag/v1.0.0">Release 1.0.0</a></p>
+  </article>
+</section>
+
 ## Research Program
 
 {% include research_projects.html %}

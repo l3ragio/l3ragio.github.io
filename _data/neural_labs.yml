@@ -1,0 +1,7 @@
+neural-causal-law-synthesis: ffnn
+what-a-causal-law-does-not-fix: rnn
+what-interventions-can-recover: transformer
+closure-of-causal-antecedents: foundations
+closure-of-causal-consequents: foundations
+temporal-causal-antecedents: atlas
+meaning-opacity-function: foundations

@@ -3,7 +3,7 @@
   "source": "Zenodo public REST API (anonymous), queries by ORCID and by creator name, all versions",
   "orcid": "0009-0008-7645-8241",
   "concepts_found": 29,
-  "records_found": 59,
+  "records_found": 61,
   "works": [
     {
       "slug": "intersection-algebra-ltl",
@@ -996,9 +996,9 @@
       "type": "Preprint",
       "concept_record": 24167399,
       "concept_doi": "10.5281/zenodo.24167399",
-      "preferred_record": 25508418,
-      "preferred_doi": "10.5281/zenodo.25508418",
-      "preferred_version": "MERGED_P042.1",
+      "preferred_record": 25536339,
+      "preferred_doi": "10.5281/zenodo.25536339",
+      "preferred_version": "MERGED_P042.2",
       "publication_date": "2026-12-22",
       "first_published": "2026-11-12",
       "deposited": "2026-12-22",
@@ -1013,15 +1013,15 @@
         "MNIST",
         "binary32 certification"
       ],
-      "zenodo_pdf": "https://zenodo.org/records/25508418/files/Paper_0_FFNN.pdf?download=1",
+      "zenodo_pdf": "https://zenodo.org/records/25536339/files/Paper_0_FFNN.pdf?download=1",
       "site_page": "https://l3ragio.github.io/research/papers/neural-causal-law-synthesis/",
       "site_pdf": "https://l3ragio.github.io/research/papers/neural-causal-law-synthesis/paper.pdf",
-      "pdf_bytes": 539796,
-      "pdf_sha256": "3202854caf6d0e594ce9eb5b84849f5c20fd97df4f17c29a2083d45a865f14ba",
+      "pdf_bytes": 552334,
+      "pdf_sha256": "77e613564f37f367c0f184a1cd902a44c5016daeaaeb535b70e0aca544b95f1b",
       "pdf_md5_matches_zenodo": true,
       "pdf_under_5MB": true,
       "pdf_checks": {
-        "pages": 18,
+        "pages": 19,
         "text_extractable": true,
         "first_page_title": true,
         "first_page_title_words": "11/11",
@@ -1045,6 +1045,14 @@
           "record": 25508418,
           "doi": "10.5281/zenodo.25508418",
           "version": "MERGED_P042.1",
+          "date": "2026-12-22",
+          "access": "open",
+          "title": null
+        },
+        {
+          "record": 25536339,
+          "doi": "10.5281/zenodo.25536339",
+          "version": "MERGED_P042.2",
           "date": "2026-12-22",
           "access": "open",
           "title": null
@@ -1535,9 +1543,9 @@
       "type": "Preprint",
       "concept_record": 25508434,
       "concept_doi": "10.5281/zenodo.25508434",
-      "preferred_record": 25522579,
-      "preferred_doi": "10.5281/zenodo.25522579",
-      "preferred_version": "2",
+      "preferred_record": 25536403,
+      "preferred_doi": "10.5281/zenodo.25536403",
+      "preferred_version": "3",
       "publication_date": "2026-12-22",
       "first_published": "2026-12-22",
       "deposited": "2026-12-22",
@@ -1550,11 +1558,11 @@
         "temporal antecedents",
         "mechanistic interpretability"
       ],
-      "zenodo_pdf": "https://zenodo.org/records/25522579/files/Paper_A_RNN.pdf?download=1",
+      "zenodo_pdf": "https://zenodo.org/records/25536403/files/Paper_A_RNN.pdf?download=1",
       "site_page": "https://l3ragio.github.io/research/papers/what-a-causal-law-does-not-fix/",
       "site_pdf": "https://l3ragio.github.io/research/papers/what-a-causal-law-does-not-fix/paper.pdf",
-      "pdf_bytes": 644843,
-      "pdf_sha256": "fcfe04b8d02ba76d398c5950f19fe10931fe1db43a3bb89689d1d334b1a6b80a",
+      "pdf_bytes": 653988,
+      "pdf_sha256": "5e663e3f3b1c223a3a326cb8bc59d4c7c2597871285278573a14fb6bd5908137",
       "pdf_md5_matches_zenodo": true,
       "pdf_under_5MB": true,
       "pdf_checks": {
@@ -1584,6 +1592,14 @@
           "date": "2026-12-22",
           "access": "open",
           "title": null
+        },
+        {
+          "record": 25536403,
+          "doi": "10.5281/zenodo.25536403",
+          "version": "3",
+          "date": "2026-12-22",
+          "access": "open",
+          "title": null
         }
       ]
     },
@@ -1596,9 +1612,9 @@
       "type": "Preprint",
       "concept_record": 25508366,
       "concept_doi": "10.5281/zenodo.25508366",
-      "preferred_record": 25522624,
-      "preferred_doi": "10.5281/zenodo.25522624",
-      "preferred_version": "2",
+      "preferred_record": 25536466,
+      "preferred_doi": "10.5281/zenodo.25536466",
+      "preferred_version": "3",
       "publication_date": "2026-12-22",
       "first_published": "2026-12-22",
       "deposited": "2026-12-22",
@@ -1610,11 +1626,11 @@
         "Boolean causal laws",
         "Transformers"
       ],
-      "zenodo_pdf": "https://zenodo.org/records/25522624/files/Paper_B_Transformer.pdf?download=1",
+      "zenodo_pdf": "https://zenodo.org/records/25536466/files/Paper_B_Transformer.pdf?download=1",
       "site_page": "https://l3ragio.github.io/research/papers/what-interventions-can-recover/",
       "site_pdf": "https://l3ragio.github.io/research/papers/what-interventions-can-recover/paper.pdf",
-      "pdf_bytes": 674646,
-      "pdf_sha256": "622f3ed352f0d750b4f8564b1caf0e4f6841267bb89f78e2c6185ab91582b1b1",
+      "pdf_bytes": 684269,
+      "pdf_sha256": "698ab7776dd1e0b920c5b91d06dab27595249bd7a8285728f40ff4d61d0ddcbd",
       "pdf_md5_matches_zenodo": true,
       "pdf_under_5MB": true,
       "pdf_checks": {
@@ -1641,6 +1657,14 @@
           "record": 25522624,
           "doi": "10.5281/zenodo.25522624",
           "version": "2",
+          "date": "2026-12-22",
+          "access": "open",
+          "title": null
+        },
+        {
+          "record": 25536466,
+          "doi": "10.5281/zenodo.25536466",
+          "version": "3",
           "date": "2026-12-22",
           "access": "open",
           "title": null
