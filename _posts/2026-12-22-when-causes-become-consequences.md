@@ -6,10 +6,10 @@ categories: [formal-methods]
 tags: [causality, neural-networks, interpretability, verification]
 description: "A digit can be read correctly and still change what a machine remembers. Three neural experiments show what it takes to tell which cause made a difference."
 image:
-  path: /assets/img/posts/when-causes-become-consequences/hero.jpg
-  width: 1200
-  height: 630
-  alt: "The digits 4, 7, 2, 5 and 9 feed two memory paths that return different answers."
+  path: /assets/img/posts/when-causes-become-consequences/hero-recurrent-memory.jpg
+  width: 1734
+  height: 907
+  alt: "A brass machine links weighted levers to a bit register. Its input strip reads 4 7 2 5 9, and its recall slip reads 9, 7."
 ---
 
 A machine reads five handwritten digits aloud. You hear **four, seven, two, five, nine**. Every word is right. You ask it to repeat the last digit and the third from the end. It answers **nine, seven**. Now you have two questions. Why did it forget the two? And what makes you think it remembered the seven?
