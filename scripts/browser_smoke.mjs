@@ -222,6 +222,9 @@ try {
     await trigger.tap();
     await menu.waitFor();
     await checkSidebarProfiles(page, 44);
+    const studio = menu.getByRole('link', { name: 'Studio', exact: false });
+    assert.equal(new URL(await studio.getAttribute('href'), site).pathname, '/neural-causal-laws-studio/');
+    assert.equal(await page.locator('main a[href$="/neural-causal-laws-studio/"]').count(), 0);
     const categories = menu.locator('a[href="/categories/"]');
     await categories.waitFor();
     await snapshot(page, 'mobile-navigation.png');
@@ -260,6 +263,18 @@ try {
   await check('mobile rings cross in changing configurations', async () => {
     await open(page, paths.home);
     await checkChangingCrossings(page, true);
+  });
+  await check('mobile share has a labeled touch target and opens its dialog', async () => {
+    await open(page, paths.post);
+    const trigger = page.locator('#toc-bar').getByRole('button', { name: 'Share', exact: true });
+    assert.equal((await trigger.innerText()).trim(), 'Share');
+    const size = await trigger.boundingBox();
+    assert.ok(size && size.width >= 44 && size.height >= 44);
+    await trigger.tap();
+    const dialog = page.getByRole('dialog', { name: 'Share', exact: true });
+    await dialog.waitFor();
+    await dialog.getByRole('button', { name: 'Close', exact: true }).tap();
+    await dialog.waitFor({ state: 'hidden' });
   });
   await mobile.close();
 
