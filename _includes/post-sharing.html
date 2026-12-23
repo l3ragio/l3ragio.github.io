@@ -90,6 +90,7 @@
     var url = btn.dataset.shareUrl;
     var image = btn.dataset.shareImage;
     var canNative = typeof navigator.share === 'function';
+    var shareLabel = {{ site.data.locales[include.lang].post.share | default: 'Share' | jsonify }};
 
     async function nativeShare() {
       var data = { title: title, text: title, url: url };
@@ -156,14 +157,28 @@
       return box;
     }
 
+    function mobileShareButton() {
+      var button = iconButton('fa-share-nodes', shareLabel);
+      button.className = 'share-mobile-button';
+      button.setAttribute('aria-haspopup', 'dialog');
+      button.firstElementChild.setAttribute('aria-hidden', 'true');
+      var label = document.createElement('span');
+      label.textContent = shareLabel;
+      button.appendChild(label);
+      button.addEventListener('click', openPopup);
+      return button;
+    }
+
     var popup = null;
     function openPopup() {
       if (!popup) {
         popup = document.createElement('dialog');
         popup.id = 'share-popup';
+        popup.setAttribute('aria-labelledby', 'share-popup-title');
         popup.innerHTML =
-          '<div class="share-popup-header"><span>Share</span>' +
-          '<button type="button" class="btn-close btn-sm" aria-label="Close"></button></div>';
+          '<div class="share-popup-header"><span id="share-popup-title"></span>' +
+          '<button type="button" class="btn-close" aria-label="Close"></button></div>';
+        popup.querySelector('#share-popup-title').textContent = shareLabel;
         popup.appendChild(buildIcons());
         popup.querySelector('.btn-close').addEventListener('click', function () { popup.close(); });
         popup.addEventListener('click', function (e) { if (e.target === popup) popup.close(); });
@@ -190,18 +205,14 @@
         }
       }
 
-      /* Mobile and tablet: an icon in the "Contents" capsule (#toc-bar). */
+      /* Mobile and tablet: a labeled action next to the contents trigger. */
       var bar = document.getElementById('toc-bar');
       var trigger = bar && bar.querySelector('.toc-trigger');
       if (trigger && !bar.querySelector('.share-trigger')) {
         var group = document.createElement('span');
         group.className = 'share-bar-actions';
-        var t = document.createElement('button');
-        t.type = 'button';
-        t.className = 'share-trigger btn me-1';
-        t.setAttribute('aria-label', 'Share');
-        t.innerHTML = '<i class="fa-solid fa-share-nodes fa-fw"></i>';
-        t.addEventListener('click', openPopup);
+        var t = mobileShareButton();
+        t.classList.add('share-trigger');
         trigger.parentNode.insertBefore(group, trigger);
         group.appendChild(t);
         group.appendChild(trigger);
@@ -209,12 +220,8 @@
 
       /* Posts without Contents: a floating button on mobile and tablet. */
       if (!bar && !document.getElementById('share-fab')) {
-        var f = document.createElement('button');
-        f.type = 'button';
+        var f = mobileShareButton();
         f.id = 'share-fab';
-        f.setAttribute('aria-label', 'Share');
-        f.innerHTML = '<i class="fa-solid fa-share-nodes fa-fw"></i>';
-        f.addEventListener('click', openPopup);
         document.body.appendChild(f);
       }
     }

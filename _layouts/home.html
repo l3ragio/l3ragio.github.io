@@ -41,12 +41,6 @@ layout: default
 {% endif %}
 
 <h1 class="visually-hidden">{{ site.title | escape }}</h1>
-{% if paginator.page == 1 %}
-  <p class="px-xl-1 mb-3">
-    <a href="{{ site.data.neural_labs.base }}">Neural Causal Laws Studio</a>
-    <span class="text-muted"> · Interactive experiments with MNIST, recurrent memory and attention.</span>
-  </p>
-{% endif %}
 {% include category-filter.html %}
 
 {% if paginator.page == 1 and all_curated.size > 0 %}
