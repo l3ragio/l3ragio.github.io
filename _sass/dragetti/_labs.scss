@@ -760,12 +760,14 @@ article .content .frontier-lab {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
 
+      label { min-width: 0; }
       label:last-child { grid-column: 1 / -1; }
 
       span {
+        box-sizing: border-box;
         justify-content: center;
         width: 100%;
-        min-height: 3.2rem;
+        height: 100%;
         padding: 0.25rem;
         font-size: var(--text-xs);
         text-align: center;
