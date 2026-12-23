@@ -345,6 +345,17 @@ html[data-mode="light"] {
 }
 
 @media (max-width: 849.98px) {
+  body[sidebar-display] #sidebar {
+    z-index: 2;
+  }
+
+  #mask {
+    position: fixed;
+    inset: 0;
+    z-index: 1;
+    background: rgb(0 0 0 / 40%);
+  }
+
   // A closed drawer should also be out of the keyboard tab order.
   body:not([sidebar-display]) #sidebar {
     visibility: hidden;

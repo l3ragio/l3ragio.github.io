@@ -221,6 +221,10 @@ try {
     assert.equal(await menu.isVisible(), false, 'closed drawer is hidden');
     await trigger.tap();
     await menu.waitFor();
+    await page.locator('#mask').tap({ position: { x: 375, y: 100 } });
+    await menu.waitFor({ state: 'hidden' });
+    await trigger.tap();
+    await menu.waitFor();
     await checkSidebarProfiles(page, 44);
     const studio = menu.getByRole('link', { name: 'Studio', exact: false });
     assert.equal(new URL(await studio.getAttribute('href'), site).pathname, '/neural-causal-laws-studio/');
