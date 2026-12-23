@@ -95,6 +95,8 @@ Figure 4 makes reconstitution visible with a fixed budget of three queries. In i
 
 The recovery at tick 8 meets the second deadline. The first deadline has already been missed. An observer sampling only at ticks 3, 9 and 15 sees the statement hold each time and misses the gaps between samples. A record of met deadlines cannot settle whether every future failure will recover on time when the continuations are unrestricted. A proof about the dynamics would supply evidence of a different kind. [Figure 4(a–c) and §5, pp. 7–8][paper]
 
+[Try the sampling schedule and both deadlines in the laboratory.](#frontier-lab)
+
 <figure class="plate">
   <img src="/assets/img/posts/understanding-versus-complexity/figure-4-b-three-futures.png" w="1120" h="846" alt="One observed line branches into three possible futures. One stays above the shared fixed threshold, one keeps crossing it, and one stays below it.">
   <figcaption><span class="plate-head">Paper figure 4(b) · Three continuations of one record</span>The three schematic paths extend the same observed past and are read against the same fixed threshold. The statement holds at or above that line.</figcaption>
@@ -135,6 +137,17 @@ At ticks 1 and 5, there are seven cells. With only the one-mark promise, the wor
 What makes the frontier rise and fall here is the sequence of formats. The agent can keep every rule it learns. As the formats recur, different rules apply, and some let it skip more cells than others. The cycle in the picture is a choice of schedule. The accounting starts with the rules already proved and implemented, and counts only probes of the array.
 
 This gives the analogy with radicals a second use. A structural insight can yield an operation an agent can use again, as the proof about the blank block yields a rule for every array of that format. Whether such an operation opens a larger family of problems depends on where it applies and what it costs to use.
+
+
+## Try It: Sample the Frontier
+
+Read the same history with two clocks. Start with one sample per cycle at ticks 3, 9 and 15, then move the offset from 3 to 5. The first clock confirms “every sampled tick is within budget.” The second falsifies that statement. To confirm a claim about every tick, the observer needs evidence about the ticks between readings, too. Now sample every tick and compare recovery windows of two and three ticks. The recovery at tick 8 meets the second deadline exactly.
+
+In **Available primitives**, turn the certified rules off and on. Both plots give the same feasibility verdict at each tick. The upper frontier moves with the queries the applicable rule saves. The lower plot keeps the actual budget at three. In **Reach & understanding**, compare ticks 3 and 6 to see the gain in reach and the later recovery in understanding.
+
+An observed counterexample can falsify an “every tick” statement. Confirming it on a finite interval requires observing the whole interval under the lab's evidence rule. A single observed witness can confirm an “at least once” statement. Figure 4(b) goes further and asks about unrestricted futures. There, an unobserved future may still change the verdict. The lab tests finite histories like those in [*The Science of Monitoring*]({{ '/posts/science-of-monitoring/' | relative_url }}).
+
+{% include frontier-lab.html %}
 
 ## Reading the Picture
 
