@@ -1,0 +1,55 @@
+<section id="frontier-lab" class="lab frontier-lab" aria-labelledby="frontier-lab-title">
+  <p class="lab-title" id="frontier-lab-title">Sampling the changing frontier</p>
+  <div data-frontier-app hidden>
+    <div class="frontier-controls">
+      <fieldset class="frontier-modes">
+        <legend>Experiment</legend>
+        <label><input type="radio" name="frontier-mode" value="budget" checked><span>Budget &amp; recovery</span></label>
+        <label><input type="radio" name="frontier-mode" value="rules"><span>Available primitives</span></label>
+        <label><input type="radio" name="frontier-mode" value="reach"><span>Reach &amp; understanding</span></label>
+      </fieldset>
+      <p class="frontier-description" data-frontier-description></p>
+      <div class="frontier-sliders">
+        <label class="lab-control" for="frontier-period">
+          Sample every <output for="frontier-period">6 ticks</output>
+          <input id="frontier-period" type="range" min="1" max="6" value="6">
+        </label>
+        <label class="lab-control" for="frontier-phase">
+          Sampling offset <output for="frontier-phase">3 ticks</output>
+          <input id="frontier-phase" type="range" min="0" max="5" value="3">
+        </label>
+        <label class="lab-control" for="frontier-tick">
+          Inspect tick <output for="frontier-tick">5</output>
+          <input id="frontier-tick" type="range" min="0" max="18" value="5">
+        </label>
+        <label class="lab-control" for="frontier-window" data-frontier-window>
+          Recovery window <output for="frontier-window">2 ticks</output>
+          <input id="frontier-window" type="range" min="1" max="6" value="2">
+        </label>
+      </div>
+      <div class="frontier-actions">
+        <button type="button" data-frontier-reset>Reset experiment</button>
+        <button type="button" data-frontier-dense>Sample every tick</button>
+        <label class="frontier-switch" data-frontier-rule-control hidden>
+          <input id="frontier-rules" type="checkbox" checked> Use certified rules
+        </label>
+      </div>
+    </div>
+    <div class="frontier-plots" data-frontier-plots></div>
+    <ul class="frontier-legend" aria-label="Chart key">
+      <li><span class="frontier-mark frontier-mark--holds" aria-hidden="true"></span> Holds</li>
+      <li><span class="frontier-mark frontier-mark--fails" aria-hidden="true"></span> Fails</li>
+      <li><span class="frontier-mark frontier-mark--sample" aria-hidden="true"></span> Sample</li>
+      <li><span class="frontier-mark frontier-mark--threshold" aria-hidden="true"></span> Threshold</li>
+    </ul>
+    <p class="frontier-samples" data-frontier-samples></p>
+    <div class="frontier-statements">
+      <p class="frontier-heading">Test statements</p>
+      <p class="frontier-description">The model contains every tick. Sample evidence uses only the ticks the observer reads.</p>
+      <ul class="frontier-results" data-frontier-results></ul>
+    </div>
+    <p class="lab-announcement" role="status" data-frontier-announcement></p>
+  </div>
+  <noscript><p>In Figure 4, sampling at 3, 9 and 15 misses the failure at 5. Sampling every tick exposes the failure and the recovery at 8. The recovery misses a two-tick deadline and meets a three-tick deadline.</p></noscript>
+</section>
+<script src="{{ '/assets/js/frontier-lab.js' | relative_url }}" defer></script>

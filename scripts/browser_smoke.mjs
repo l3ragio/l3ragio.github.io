@@ -290,6 +290,37 @@ try {
     await dialog.getByRole('button', { name: 'Close', exact: true }).tap();
     await dialog.waitFor({ state: 'hidden' });
   });
+  await check('frontier sampling separates the sample record from the full model', async () => {
+    await open(page, '/posts/understanding-versus-complexity/#frontier-lab');
+    const lab = page.locator('#frontier-lab');
+    const verdicts = lab.locator('.frontier-outcomes');
+    const phase = lab.getByRole('slider', { name: /Sampling offset/ });
+    const recovery = lab.getByRole('slider', { name: /Recovery window/ });
+    const statementVerdicts = (index) => verdicts.nth(index).locator('[data-verdict]').allTextContents();
+
+    assert.deepEqual(await statementVerdicts(1), ['Falsified', 'Undetermined']);
+    assert.deepEqual(await statementVerdicts(2), ['Confirmed']);
+    await phase.press('End');
+    assert.deepEqual(await statementVerdicts(1), ['Falsified', 'Falsified']);
+    assert.deepEqual(await statementVerdicts(2), ['Falsified']);
+    await lab.getByRole('button', { name: 'Sample every tick' }).tap();
+    assert.deepEqual(await statementVerdicts(3), ['Falsified', 'Falsified']);
+    await recovery.press('ArrowRight');
+    assert.deepEqual(await statementVerdicts(3), ['Confirmed', 'Confirmed']);
+    assert.equal(await verdicts.nth(3).locator('small').last().textContent(), 'Tick 8');
+
+    await lab.getByText('Available primitives', { exact: true }).tap();
+    assert.equal(await lab.locator('.frontier-plot').count(), 2);
+    assert.deepEqual(await statementVerdicts(0), ['Confirmed', 'Confirmed']);
+    await lab.getByLabel('Use certified rules').uncheck();
+    assert.deepEqual(await statementVerdicts(0), ['Falsified', 'Falsified']);
+
+    await lab.getByText('Reach & understanding', { exact: true }).tap();
+    assert.equal(await lab.locator('.frontier-plot').count(), 3);
+    assert.deepEqual(await statementVerdicts(0), ['Confirmed', 'Undetermined']);
+    assert.deepEqual(await statementVerdicts(1), ['Falsified', 'Undetermined']);
+    await snapshot(lab, 'frontier-lab-mobile.png');
+  });
   await mobile.close();
 
   const desktop = await browser.newContext({ viewport: { width: 1440, height: 960 } });
