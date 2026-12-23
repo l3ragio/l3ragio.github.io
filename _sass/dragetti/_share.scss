@@ -68,14 +68,37 @@
   flex: none;
 
   .toc-trigger {
-    display: inline-grid;
-    place-items: center;
-    min-width: 44px;
-    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: var(--touch-control);
+    min-height: var(--touch-control);
+    gap: 0.4rem;
+    padding: 0.5rem 0.75rem;
     border: 1px solid var(--border-strong);
-    border-radius: 50%;
-    background: transparent;
+    border-radius: 999px;
+    background: var(--bg-elevated);
     color: var(--text-primary);
+    font: 600 var(--text-sm)/1.2 var(--font-sans);
+    white-space: nowrap;
+    cursor: pointer;
+
+    .label {
+      color: inherit;
+      font: inherit;
+    }
+
+    i {
+      color: inherit;
+      font-size: 1.0625rem;
+    }
+
+    &:hover,
+    &:active {
+      border-color: var(--accent);
+      background: var(--accent-soft);
+      color: var(--accent);
+    }
 
     &:focus-visible {
       outline: 2px solid var(--accent);
@@ -88,8 +111,8 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  min-width: 44px;
-  min-height: 44px;
+  min-width: var(--touch-control);
+  min-height: var(--touch-control);
   gap: 0.4rem;
   padding: 0.5rem 0.75rem;
   border: 1px solid color-mix(in srgb, var(--accent) 32%, var(--border-subtle));
@@ -156,8 +179,8 @@
 
     .btn-close {
       box-sizing: border-box;
-      width: 44px;
-      height: 44px;
+      width: var(--touch-control);
+      height: var(--touch-control);
       padding: 0;
       background-size: 1rem;
     }
@@ -171,8 +194,8 @@
     button {
       display: inline-grid;
       place-items: center;
-      min-width: 44px;
-      min-height: 44px;
+      min-width: var(--touch-control);
+      min-height: var(--touch-control);
       border-radius: 0.5rem;
       font-size: 1.4rem;
 

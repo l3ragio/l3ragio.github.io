@@ -213,9 +213,13 @@
         group.className = 'share-bar-actions';
         var t = mobileShareButton();
         t.classList.add('share-trigger');
+        trigger.classList.remove('btn', 'me-1');
+        trigger.setAttribute('aria-haspopup', 'dialog');
+        var contentsLabel = bar.querySelector('.label');
+        if (contentsLabel) trigger.appendChild(contentsLabel);
         trigger.parentNode.insertBefore(group, trigger);
-        group.appendChild(t);
         group.appendChild(trigger);
+        group.appendChild(t);
       }
 
       /* Posts without Contents: a floating button on mobile and tablet. */

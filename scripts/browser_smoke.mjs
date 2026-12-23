@@ -221,6 +221,10 @@ try {
     assert.equal(await menu.isVisible(), false, 'closed drawer is hidden');
     await trigger.tap();
     await menu.waitFor();
+    await page.locator('#mask').tap({ position: { x: 375, y: 100 } });
+    await menu.waitFor({ state: 'hidden' });
+    await trigger.tap();
+    await menu.waitFor();
     await checkSidebarProfiles(page, 44);
     const studio = menu.getByRole('link', { name: 'Studio', exact: false });
     assert.equal(new URL(await studio.getAttribute('href'), site).pathname, '/neural-causal-laws-studio/');
@@ -264,8 +268,18 @@ try {
     await open(page, paths.home);
     await checkChangingCrossings(page, true);
   });
-  await check('mobile share has a labeled touch target and opens its dialog', async () => {
+  await check('mobile Contents and Share have labeled touch targets and open their dialogs', async () => {
     await open(page, paths.post);
+    const contents = page.locator('#toc-bar').getByRole('button', { name: 'Table of contents', exact: true });
+    assert.equal((await contents.innerText()).trim(), 'Contents');
+    const contentsSize = await contents.boundingBox();
+    assert.ok(contentsSize && contentsSize.width >= 44 && contentsSize.height >= 44);
+    await contents.tap();
+    const toc = page.locator('#toc-popup');
+    await toc.waitFor();
+    await toc.getByRole('button', { name: 'Close', exact: true }).tap();
+    await toc.waitFor({ state: 'hidden' });
+
     const trigger = page.locator('#toc-bar').getByRole('button', { name: 'Share', exact: true });
     assert.equal((await trigger.innerText()).trim(), 'Share');
     const size = await trigger.boundingBox();
