@@ -501,6 +501,9 @@ article .content {
   }
 
   #toc-popup-close {
+    box-sizing: border-box;
+    min-width: var(--touch-control);
+    min-height: var(--touch-control);
     color: var(--text-muted) !important;
     opacity: 1 !important;
     transition: color var(--transition-fast);

@@ -80,6 +80,32 @@ footer a:hover {
   }
 }
 
+@media (max-width: 991.98px) {
+  #back-to-top {
+    min-width: var(--touch-control);
+    min-height: var(--touch-control);
+    border-color: var(--border-strong);
+    border-radius: var(--radius-md);
+    background: var(--bg-elevated);
+    color: var(--text-primary);
+    font-size: 1.125rem;
+
+    &:hover,
+    &:active {
+      background: var(--accent-soft);
+      color: var(--accent);
+    }
+  }
+
+  .pagination .page-item .page-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: var(--touch-control);
+    min-height: var(--touch-control);
+  }
+}
+
 // ── Post-navigation (Older / Newer) ───────────────────────────────────
 // Editorial pagination, not Bootstrap pill buttons. Each side renders
 // as a small mono uppercase eyebrow (Older / Newer) above the actual

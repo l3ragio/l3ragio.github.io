@@ -505,6 +505,14 @@ article > .content:has(.research-page) {
 
   .pub-actions {
     align-items: flex-start;
+
+    @media (max-width: 991.98px) {
+      a,
+      summary {
+        min-height: var(--touch-control);
+        border-color: var(--border-strong);
+      }
+    }
   }
 
   .pub-disclosure {
