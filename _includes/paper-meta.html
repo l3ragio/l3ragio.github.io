@@ -51,8 +51,13 @@
   ],
   {%- if p.contributors_display %}
   "contributor": [
-    {%- for person in p.contributors_display -%}
-    {"@type": "Person", "name": {{ person | jsonify }}}{% unless forloop.last %}, {% endunless %}
+    {%- for credit in p.contributors_display -%}
+    {%- if p.hosting_institutions contains credit -%}
+    {"@type": "Organization", "name": {{ credit | jsonify }}}
+    {%- else -%}
+    {"@type": "Person", "name": {{ credit | jsonify }}}
+    {%- endif -%}
+    {% unless forloop.last %}, {% endunless %}
     {%- endfor -%}
   ],
   {%- endif %}

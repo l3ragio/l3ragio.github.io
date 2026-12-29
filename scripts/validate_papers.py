@@ -372,6 +372,13 @@ def main() -> int:
                 err(f"{slug}: JSON-LD authors differ from the Zenodo byline")
             if contributors != w.get("contributors_display", []):
                 err(f"{slug}: JSON-LD contributors differ from Zenodo")
+            for credit in articles[0].get("contributor", []):
+                if not isinstance(credit, dict):
+                    err(f"{slug}: malformed contributor in JSON-LD")
+                    continue
+                is_host = credit.get("name") in w.get("hosting_institutions", [])
+                if is_host and credit.get("@type") != "Organization":
+                    err(f"{slug}: hosting institution must be an Organization in JSON-LD")
 
         for problem in pdf_check_problems(w.get("pdf_checks") or {}):
             err(f"{slug}: {problem}")
