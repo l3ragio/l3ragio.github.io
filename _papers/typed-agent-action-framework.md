@@ -7,10 +7,6 @@ authors:
 - Bragetti, Davide
 authors_display:
 - Davide Bragetti
-contributors_display:
-- CERN
-hosting_institutions:
-- CERN
 publication_type: Technical report
 zenodo_type: report
 publication_date: '2026-12-29'
@@ -66,5 +62,5 @@ bibtex_key: bragetti2026typedagentaction
 bibtex: "@misc{bragetti2026typedagentaction,\n  title = {A Typed Agent Action Framework with Prefix-Verdict Semantics},\n  author = {Bragetti, Davide},\n  year = {2026},\n  month = dec,\n  doi = {10.5281/zenodo.25745346},\n  publisher = {Zenodo},\n  note = {Technical report}\n}\n"
 research_line: Agent / Triangle Dynamics
 project: /research/ltl-triangles/
-last_modified_at: '2026-12-29T17:15:06+00:00'
+last_modified_at: '2026-12-29T17:34:17+00:00'
 ---
