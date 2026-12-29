@@ -6,21 +6,21 @@ slug: intentional-semantic-geometry
 authors:
 - Bragetti, Davide
 - Spagnoletti, Paolo
-- Italiano, Giuseppe Francesco
 authors_display:
 - Davide Bragetti
 - Paolo Spagnoletti
+contributors_display:
 - Giuseppe Francesco Italiano
 publication_type: Preprint
 zenodo_type: preprint
-publication_date: '2026-08-23'
+publication_date: '2026-12-29'
 first_published: '2026-08-23'
-online_date: '2026-08-22'
+online_date: '2026-12-29'
 year: '2026'
 concept_doi: 10.5281/zenodo.22062804
-version_doi: 10.5281/zenodo.22062805
-version: v1
-zenodo_record: 22062805
+version_doi: 10.5281/zenodo.25745312
+version: v2
+zenodo_record: 25745312
 zenodo_concept: 22062804
 license: cc-by-4.0
 keywords:
@@ -38,11 +38,11 @@ abstract_pdf_page: 1
 description: 'Non-trivial scientific meaning is not, in general, a proposition in a fixed logic-space. A statement is a pointer into a semantic geometry — a spectrum Σ — and its interpretation is grammar-mediated : a grammar G decides how the statement names regions or positions in Σ. Both the pointing (...'
 pdf:
   file: paper.pdf
-  bytes: 959581
-  sha256: 7033848bf42bf9940cedef17d3100f6de9b1a5daaaee30c26a48735edda2bdbf
-  md5: f7fb025c7a66eb18e7f57add7a25b8be
+  bytes: 960008
+  sha256: 304c1ab74b1b20054ce6270b242f90d37163c643ff33d39ecd0c4ecb7eab0add
+  md5: 42131a2907f347097c529d492d8a7fc1
   zenodo_file: main.pdf
-  zenodo_url: https://zenodo.org/records/22062805/files/main.pdf?download=1
+  zenodo_url: https://zenodo.org/records/25745312/files/main.pdf?download=1
 versions:
 - record: 22062805
   doi: 10.5281/zenodo.22062805
@@ -50,7 +50,13 @@ versions:
   date: '2026-08-23'
   access: open
   title: null
+- record: 25745312
+  doi: 10.5281/zenodo.25745312
+  version: v2
+  date: '2026-12-29'
+  access: open
+  title: null
 bibtex_key: bragetti2026isg
-bibtex: "@misc{bragetti2026isg,\n  title = {Intentional Semantic Geometry: Statements as Grammar-Mediated References into Determinable Spectra},\n  author = {Bragetti, Davide and Spagnoletti, Paolo and Italiano, Giuseppe Francesco},\n  year = {2026},\n  month = aug,\n  doi = {10.5281/zenodo.22062805},\n  publisher = {Zenodo},\n  note = {Preprint}\n}\n"
-last_modified_at: '2026-12-10T00:27:13+00:00'
+bibtex: "@misc{bragetti2026isg,\n  title = {Intentional Semantic Geometry: Statements as Grammar-Mediated References into Determinable Spectra},\n  author = {Bragetti, Davide and Spagnoletti, Paolo},\n  year = {2026},\n  month = dec,\n  doi = {10.5281/zenodo.25745312},\n  publisher = {Zenodo},\n  note = {Preprint}\n}\n"
+last_modified_at: '2026-12-29T08:06:11+00:00'
 ---

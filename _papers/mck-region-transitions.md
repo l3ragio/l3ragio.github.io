@@ -7,21 +7,22 @@ authors:
 - Bragetti, Davide
 - Palumbo, Edoardo
 - Asaro, Carmelo
-- Italiano, Giuseppe Francesco
 authors_display:
 - Davide Bragetti
 - Edoardo Palumbo
 - Carmelo Asaro
+contributors_display:
 - Giuseppe Francesco Italiano
 publication_type: Preprint
 zenodo_type: preprint
-publication_date: '2026-09-29'
+publication_date: '2026-12-29'
 first_published: '2026-08-19'
-online_date: '2026-09-30'
+online_date: '2026-12-29'
 year: '2026'
 concept_doi: 10.5281/zenodo.22017442
-version_doi: 10.5281/zenodo.23041603
-zenodo_record: 23041603
+version_doi: 10.5281/zenodo.25745248
+version: v3
+zenodo_record: 25745248
 zenodo_concept: 22017442
 license: cc-by-4.0
 keywords:
@@ -37,11 +38,11 @@ abstract_html: '<p>The MCK framework partitions artifacts into seven regions by 
 description: 'The MCK framework partitions artifacts into seven regions by three predicates — meaning, opacity, function — and its region transitions form a group acting on the region set. The result is algebraic: it exhibits the transition between any two regions and supplies no procedure that moves an...'
 pdf:
   file: paper.pdf
-  bytes: 1038564
-  sha256: 51a44226b501c469d99fe64c58747fdae9408907a83e0cb99558b5497386b5d7
-  md5: c44f78605fa2b015dc851f4029f12aa6
+  bytes: 1038752
+  sha256: 27d851d4d0740ca675248331a25df7536c13990275f548c90eb40a436c3bf4bd
+  md5: 88d682f43e3328a0ccf90ad596415792
   zenodo_file: bragetti-2026-mck-region-transitions.pdf
-  zenodo_url: https://zenodo.org/records/23041603/files/bragetti-2026-mck-region-transitions.pdf?download=1
+  zenodo_url: https://zenodo.org/records/25745248/files/bragetti-2026-mck-region-transitions.pdf?download=1
 versions:
 - record: 22017443
   doi: 10.5281/zenodo.22017443
@@ -55,9 +56,15 @@ versions:
   date: '2026-09-29'
   access: open
   title: null
+- record: 25745248
+  doi: 10.5281/zenodo.25745248
+  version: v3
+  date: '2026-12-29'
+  access: open
+  title: null
 bibtex_key: bragetti2026mckregiontransitions
-bibtex: "@misc{bragetti2026mckregiontransitions,\n  title = {MCK Region Transitions: Restricted Realization Mechanisms and Their Limits},\n  author = {Bragetti, Davide and Palumbo, Edoardo and Asaro, Carmelo and Italiano, Giuseppe Francesco},\n  year = {2026},\n  month = sep,\n  doi = {10.5281/zenodo.23041603},\n  publisher = {Zenodo},\n  note = {Preprint}\n}\n"
+bibtex: "@misc{bragetti2026mckregiontransitions,\n  title = {MCK Region Transitions: Restricted Realization Mechanisms and Their Limits},\n  author = {Bragetti, Davide and Palumbo, Edoardo and Asaro, Carmelo},\n  year = {2026},\n  month = dec,\n  doi = {10.5281/zenodo.25745248},\n  publisher = {Zenodo},\n  note = {Preprint}\n}\n"
 research_line: MCK Properties
 project: /research/mck-properties/
-last_modified_at: '2026-12-10T00:27:11+00:00'
+last_modified_at: '2026-12-29T08:06:02+00:00'
 ---

@@ -14,6 +14,7 @@
 #   slug           kebab-case, stable; becomes the URL and must never change
 #   concept        Zenodo concept record id (the work identity)
 #   record         optional: pin the preferred version record id
+#   show_contributors  show non-author credits from the preferred Zenodo record
 #                  (default: latest open version carrying exactly one PDF)
 #   bibtex_key     stable citation key (kept from the earlier site list)
 #   research_line  optional label shown on the page
@@ -42,6 +43,7 @@ papers:
     iris: [https://iris.uniroma1.it/handle/11573/1770547]
 
   - slug: observation-relative-monitorability
+    show_contributors: true
     concept: 21700205
     bibtex_key: bragetti2026observationrelative
     research_line: Temporal Evaluation
@@ -49,6 +51,7 @@ papers:
     iris: [https://iris.uniroma1.it/handle/11573/1772220]
 
   - slug: observation-class-control
+    show_contributors: true
     concept: 21700302
     bibtex_key: bragetti2026observationclass
     research_line: Temporal Evaluation
@@ -59,6 +62,7 @@ papers:
     iris: [https://iris.uniroma1.it/handle/11573/1772243]
 
   - slug: meaning-opacity-function
+    show_contributors: true
     concept: 21772772
     bibtex_key: bragetti2026meaningopacityfunction
     research_line: MCK Properties
@@ -66,6 +70,7 @@ papers:
     iris: [https://iris.uniroma1.it/handle/11573/1772494]
 
   - slug: mck-region-transitions
+    show_contributors: true
     concept: 22017442
     bibtex_key: bragetti2026mckregiontransitions
     research_line: MCK Properties
@@ -78,24 +83,28 @@ papers:
     project: /research/ltl-evaluation/
 
   - slug: transactional-games-temporal-signatures
+    show_contributors: true
     concept: 22050700
     bibtex_key: bragetti2026recognisingreacting
     research_line: Agent / Triangle Dynamics
     project: /research/ltl-triangles/
 
   - slug: agent-self-attribution
+    show_contributors: true
     concept: 22050703
     bibtex_key: bragetti2026agentattributeproperties
     research_line: MCK Properties
     project: /research/mck-properties/
 
   - slug: typed-agent-action-framework
+    show_contributors: true
     concept: 22050705
     bibtex_key: bragetti2026typedagentaction
     research_line: Agent / Triangle Dynamics
     project: /research/ltl-triangles/
 
   - slug: intentional-semantic-geometry
+    show_contributors: true
     concept: 22062804
     bibtex_key: bragetti2026isg
 

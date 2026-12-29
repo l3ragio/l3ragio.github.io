@@ -365,6 +365,14 @@ def main() -> int:
         elif articles[0].get("headline") != w["title"] or articles[0]["encoding"]["contentUrl"] != pdf_abs:
             err(f"{slug}: JSON-LD disagrees with the page")
 
+        if len(articles) == 1:
+            authors = [a.get("name") for a in articles[0].get("author", []) if isinstance(a, dict)]
+            contributors = [c.get("name") for c in articles[0].get("contributor", []) if isinstance(c, dict)]
+            if authors != [" ".join(a.split(", ", 1)[::-1]) for a in w["authors"]]:
+                err(f"{slug}: JSON-LD authors differ from the Zenodo byline")
+            if contributors != w.get("contributors_display", []):
+                err(f"{slug}: JSON-LD contributors differ from Zenodo")
+
         for problem in pdf_check_problems(w.get("pdf_checks") or {}):
             err(f"{slug}: {problem}")
 

@@ -340,6 +340,10 @@ def build(write: bool) -> int:
             problems.append(f"{slug}: licence {m.get('license')} is not CC BY 4.0; rehosting must be re-checked")
 
         creators = [c["name"] for c in m.get("creators", [])]
+        contributors = [
+            display_name(c["name"]) for c in m.get("contributors", [])
+            if c.get("name") and c["name"] not in creators
+        ] if src.get("show_contributors") else []
         if AUTHOR_NAME not in creators:
             problems.append(f"{slug}: author not among creators")
         title = m["title"].strip()
@@ -393,6 +397,7 @@ def build(write: bool) -> int:
             "slug": slug,
             "authors": creators,
             "authors_display": [display_name(c) for c in creators],
+            "contributors_display": contributors,
             "publication_type": type_label,
             "zenodo_type": subtype,
             "publication_date": pub_date,
@@ -441,6 +446,7 @@ def build(write: bool) -> int:
 
         inventory_works.append({
             "slug": slug, "title": title, "authors": creators, "type": type_label,
+            **({"contributors_display": contributors} if contributors else {}),
             "concept_record": concept, "concept_doi": cdoi,
             "preferred_record": int(pref["id"]), "preferred_doi": version_doi,
             **({"concept_doi_pending": True} if src.get("concept_doi_pending") else {}),
