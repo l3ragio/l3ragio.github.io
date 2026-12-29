@@ -790,8 +790,8 @@
       "zenodo_pdf": "https://zenodo.org/records/25745312/files/main.pdf?download=1",
       "site_page": "https://l3ragio.github.io/research/papers/intentional-semantic-geometry/",
       "site_pdf": "https://l3ragio.github.io/research/papers/intentional-semantic-geometry/paper.pdf",
-      "pdf_bytes": 958612,
-      "pdf_sha256": "1c5f7067db8f02ff4e977421b3a4c074203241bfba0f1dfe39113b16c2d50034",
+      "pdf_bytes": 958569,
+      "pdf_sha256": "759a9101a8f52cf1067432d7705d174eca5b2f00d5b18da2290dfb26e2c14c9b",
       "pdf_md5_matches_zenodo": true,
       "pdf_under_5MB": true,
       "pdf_checks": {
