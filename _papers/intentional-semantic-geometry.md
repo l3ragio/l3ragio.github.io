@@ -9,6 +9,10 @@ authors:
 authors_display:
 - Davide Bragetti
 - Paolo Spagnoletti
+contributors_display:
+- CERN
+hosting_institutions:
+- CERN
 publication_type: Preprint
 zenodo_type: preprint
 publication_date: '2026-12-29'
@@ -56,5 +60,5 @@ versions:
   title: null
 bibtex_key: bragetti2026isg
 bibtex: "@misc{bragetti2026isg,\n  title = {Intentional Semantic Geometry: Statements as Grammar-Mediated References into Determinable Spectra},\n  author = {Bragetti, Davide and Spagnoletti, Paolo},\n  year = {2026},\n  month = dec,\n  doi = {10.5281/zenodo.25745312},\n  publisher = {Zenodo},\n  note = {Preprint}\n}\n"
-last_modified_at: '2026-12-29T16:37:14+00:00'
+last_modified_at: '2026-12-29T17:15:06+00:00'
 ---

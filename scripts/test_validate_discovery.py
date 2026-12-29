@@ -97,6 +97,29 @@ class CrawlPathChecks(unittest.TestCase):
         code, out = self.run_validator()
         self.assertEqual(code, 0, out)
 
+    def test_hosting_institution_has_organization_type(self):
+        original_build = self.build
+
+        def build_host_site(root, checks, **drop):
+            site = original_build(root, checks, **drop)
+            inv = root / "inventory.json"
+            data = json.loads(inv.read_text(encoding="utf-8"))
+            data["works"][0].update(contributors_display=["CERN"], hosting_institutions=["CERN"])
+            inv.write_text(json.dumps(data), encoding="utf-8")
+            page = site / "research" / "papers" / "example" / "index.html"
+            html = page.read_text(encoding="utf-8")
+            entity = "Person" if drop.get("host_as_person") else "Organization"
+            credit = json.dumps([{"@type": entity, "name": "CERN"}])
+            page.write_text(html.replace('"encoding":', '"contributor":' + credit + ',"encoding":'), encoding="utf-8")
+            return site
+
+        with patch.object(self, "build", side_effect=build_host_site):
+            code, out = self.run_validator()
+            self.assertEqual(code, 0, out)
+            code, out = self.run_validator(host_as_person=True)
+            self.assertEqual(code, 1, out)
+            self.assertIn("hosting institution must be an Organization", out)
+
     def test_pending_concept_uses_resolvable_version_doi(self):
         code, out = self.run_validator(concept_pending=True, cite_version=True)
         self.assertEqual(code, 0, out)
