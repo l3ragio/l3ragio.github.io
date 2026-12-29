@@ -38,9 +38,9 @@ abstract_pdf_page: 1
 description: 'Non-trivial scientific meaning is not, in general, a proposition in a fixed logic-space. A statement is a pointer into a semantic geometry — a spectrum Σ — and its interpretation is grammar-mediated : a grammar G decides how the statement names regions or positions in Σ. Both the pointing (...'
 pdf:
   file: paper.pdf
-  bytes: 960008
-  sha256: 304c1ab74b1b20054ce6270b242f90d37163c643ff33d39ecd0c4ecb7eab0add
-  md5: 42131a2907f347097c529d492d8a7fc1
+  bytes: 958612
+  sha256: 1c5f7067db8f02ff4e977421b3a4c074203241bfba0f1dfe39113b16c2d50034
+  md5: 0ab076c81fe37bf7620b006fe7d0e5e3
   zenodo_file: main.pdf
   zenodo_url: https://zenodo.org/records/25745312/files/main.pdf?download=1
 versions:
@@ -58,5 +58,5 @@ versions:
   title: null
 bibtex_key: bragetti2026isg
 bibtex: "@misc{bragetti2026isg,\n  title = {Intentional Semantic Geometry: Statements as Grammar-Mediated References into Determinable Spectra},\n  author = {Bragetti, Davide and Spagnoletti, Paolo},\n  year = {2026},\n  month = dec,\n  doi = {10.5281/zenodo.25745312},\n  publisher = {Zenodo},\n  note = {Preprint}\n}\n"
-last_modified_at: '2026-12-29T08:06:11+00:00'
+last_modified_at: '2026-12-29T09:30:09+00:00'
 ---

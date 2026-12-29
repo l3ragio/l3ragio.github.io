@@ -36,9 +36,9 @@ abstract_pdf_page: 1
 description: We formalise a source-verified corpus of seven transactional games — six classical Berne games from Games People Play plus one project-derived variant — as finite-state interaction systems and study the Karpman projection π K that maps each game to its Drama-Triangle role-configuration trace....
 pdf:
   file: paper.pdf
-  bytes: 968201
-  sha256: 1fc594f03e5b3a1c020701a8cd7a08cccdb1991165ea3970f305f2ec922c510c
-  md5: 2bd4bf696f48acb36905e2c2c2ed6612
+  bytes: 965751
+  sha256: 560ec6c503aba4c629ee77f60ce0a2689f516346b8257ddc698ccad1ea5c3a27
+  md5: 4df143cc28e701c38603bad39b81f04f
   zenodo_file: main.pdf
   zenodo_url: https://zenodo.org/records/25745325/files/main.pdf?download=1
 versions:
@@ -58,5 +58,5 @@ bibtex_key: bragetti2026recognisingreacting
 bibtex: "@misc{bragetti2026recognisingreacting,\n  title = {Recognising Before Reacting: Temporal Signatures of Transactional Games},\n  author = {Bragetti, Davide},\n  year = {2026},\n  month = dec,\n  doi = {10.5281/zenodo.25745325},\n  publisher = {Zenodo},\n  note = {Preprint}\n}\n"
 research_line: Agent / Triangle Dynamics
 project: /research/ltl-triangles/
-last_modified_at: '2026-12-29T08:06:03+00:00'
+last_modified_at: '2026-12-29T09:30:05+00:00'
 ---

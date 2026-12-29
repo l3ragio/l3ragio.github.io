@@ -38,9 +38,9 @@ abstract_pdf_page: 2
 description: The observation class of a temporal-implication monitor is a controlled quantity — optimally selected and held against drift by a convergent self-tuning loop that steers the monitor across the observation-class partition without manufacturing truth. Where prior runtime verification fixes the...
 pdf:
   file: paper.pdf
-  bytes: 1642205
-  sha256: 06a5e58bfce38cf09c89977ad19e94fca4a1e5aaac4c06eee5e94491d14bb0f9
-  md5: 46e32fb886ad36db0cef7d92282e5cd6
+  bytes: 1639910
+  sha256: 1d239366bac23ffed10e626c64af204203408d1f97f8982e87a8b03cca7bdaa3
+  md5: 6b9b4be977d05f984bd2643544d8cdf3
   zenodo_file: main.pdf
   zenodo_url: https://zenodo.org/records/25745278/files/main.pdf?download=1
 versions:
@@ -74,5 +74,5 @@ research_line: Temporal Evaluation
 project: /research/ltl-evaluation/
 iris:
 - https://iris.uniroma1.it/handle/11573/1772243
-last_modified_at: '2026-12-29T08:05:59+00:00'
+last_modified_at: '2026-12-29T09:30:02+00:00'
 ---

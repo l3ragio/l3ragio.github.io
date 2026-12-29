@@ -36,9 +36,9 @@ abstract_html: '<p>Whether an artifact is understood, merely apprehended, or fun
 description: Whether an artifact is understood, merely apprehended, or functional depends on the observer confronting it rather than on the artifact alone. We take three binary predicates over a domain of artifacts – structured meaning M, residual opacity C, and functionality K, each read relative to an...
 pdf:
   file: paper.pdf
-  bytes: 1079319
-  sha256: 8ad4e07550a1588182756baca811c11fa3568842b9a05b4126692e39260e7816
-  md5: 0b603729b9d8e8ff616b57f91e48b737
+  bytes: 1049642
+  sha256: 71fb967f7a614b55b8cf026da5d0cd156e219c97c6987a3c937ed61e6cf331ba
+  md5: f1eb5e43be916509de764e84051fdcb3
   zenodo_file: bragetti-2026-meaning-opacity-function.pdf
   zenodo_url: https://zenodo.org/records/25745333/files/bragetti-2026-meaning-opacity-function.pdf?download=1
 versions:
@@ -78,5 +78,5 @@ research_line: MCK Properties
 project: /research/mck-properties/
 iris:
 - https://iris.uniroma1.it/handle/11573/1772494
-last_modified_at: '2026-12-29T08:06:00+00:00'
+last_modified_at: '2026-12-29T09:30:03+00:00'
 ---
