@@ -74,6 +74,11 @@ layout: page
   </p>
   {% endif %}
 
+  {% if p.contributors_display %}
+  <h2 id="contributors">Non-author contributors</h2>
+  <p class="paper-contributors">{{ p.contributors_display | join: ", " | escape }}</p>
+  {% endif %}
+
   <h2 id="details">Publication details</h2>
   <dl class="paper-facts">
     <dt>Type</dt>

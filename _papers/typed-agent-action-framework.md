@@ -5,19 +5,20 @@ title: A Typed Agent Action Framework with Prefix-Verdict Semantics
 slug: typed-agent-action-framework
 authors:
 - Bragetti, Davide
-- Italiano, Giuseppe Francesco
 authors_display:
 - Davide Bragetti
+contributors_display:
 - Giuseppe Francesco Italiano
 publication_type: Technical report
 zenodo_type: report
-publication_date: '2026-09-29'
+publication_date: '2026-12-29'
 first_published: '2026-08-21'
-online_date: '2026-09-30'
+online_date: '2026-12-29'
 year: '2026'
 concept_doi: 10.5281/zenodo.22050705
-version_doi: 10.5281/zenodo.23041634
-zenodo_record: 23041634
+version_doi: 10.5281/zenodo.25745346
+version: v3
+zenodo_record: 25745346
 zenodo_concept: 22050705
 license: cc-by-4.0
 keywords:
@@ -35,11 +36,11 @@ abstract_pdf_page: 1
 description: We present a compact typed framework for reasoning about agent actions against temporal properties evaluated on finite observation prefixes. Five footprint action classes at layer L 1 — Read, Think, Speak, Write, Act — are typed by their read/write footprints on a partitioned global state, and...
 pdf:
   file: paper.pdf
-  bytes: 619727
-  sha256: 52188b039858e560ac1be7f85948104f37017b54282ae8ea5f77e3f0861de7d7
-  md5: 94b7743cc128484bb88b7e7866b56d16
+  bytes: 624336
+  sha256: c40ed5235446558fc903c8f7dcf18cb69e70c6ef2d7cb14521a7160f6d10a795
+  md5: ab4fa911d47d1c9eaf3a08613d7a3f69
   zenodo_file: main.pdf
-  zenodo_url: https://zenodo.org/records/23041634/files/main.pdf?download=1
+  zenodo_url: https://zenodo.org/records/25745346/files/main.pdf?download=1
 versions:
 - record: 22050706
   doi: 10.5281/zenodo.22050706
@@ -53,9 +54,15 @@ versions:
   date: '2026-09-29'
   access: open
   title: null
+- record: 25745346
+  doi: 10.5281/zenodo.25745346
+  version: v3
+  date: '2026-12-29'
+  access: open
+  title: null
 bibtex_key: bragetti2026typedagentaction
-bibtex: "@misc{bragetti2026typedagentaction,\n  title = {A Typed Agent Action Framework with Prefix-Verdict Semantics},\n  author = {Bragetti, Davide and Italiano, Giuseppe Francesco},\n  year = {2026},\n  month = sep,\n  doi = {10.5281/zenodo.23041634},\n  publisher = {Zenodo},\n  note = {Technical report}\n}\n"
+bibtex: "@misc{bragetti2026typedagentaction,\n  title = {A Typed Agent Action Framework with Prefix-Verdict Semantics},\n  author = {Bragetti, Davide},\n  year = {2026},\n  month = dec,\n  doi = {10.5281/zenodo.25745346},\n  publisher = {Zenodo},\n  note = {Technical report}\n}\n"
 research_line: Agent / Triangle Dynamics
 project: /research/ltl-triangles/
-last_modified_at: '2026-12-10T00:27:13+00:00'
+last_modified_at: '2026-12-29T08:06:10+00:00'
 ---

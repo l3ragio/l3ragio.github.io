@@ -6,20 +6,21 @@ slug: observation-class-control
 authors:
 - Bragetti, Davide
 - Bragetti, Carlo
-- Italiano, Giuseppe F.
 authors_display:
 - Davide Bragetti
 - Carlo Bragetti
-- Giuseppe F. Italiano
+contributors_display:
+- Giuseppe Francesco Italiano
 publication_type: Preprint
 zenodo_type: preprint
-publication_date: '2026-09-29'
+publication_date: '2026-12-29'
 first_published: '2026-07-28'
-online_date: '2026-09-30'
+online_date: '2026-12-29'
 year: '2026'
 concept_doi: 10.5281/zenodo.21700302
-version_doi: 10.5281/zenodo.23041626
-zenodo_record: 23041626
+version_doi: 10.5281/zenodo.25745278
+version: v4
+zenodo_record: 25745278
 zenodo_concept: 21700302
 license: cc-by-4.0
 keywords:
@@ -37,11 +38,11 @@ abstract_pdf_page: 2
 description: The observation class of a temporal-implication monitor is a controlled quantity — optimally selected and held against drift by a convergent self-tuning loop that steers the monitor across the observation-class partition without manufacturing truth. Where prior runtime verification fixes the...
 pdf:
   file: paper.pdf
-  bytes: 1641309
-  sha256: 585b2ed16f7feea864214cb428380a7d1b7c9d1552ddf1d1f32137d304fd429f
-  md5: 2e7eeadd5a3532deefddd73c8f4e8c35
+  bytes: 1642205
+  sha256: 06a5e58bfce38cf09c89977ad19e94fca4a1e5aaac4c06eee5e94491d14bb0f9
+  md5: 46e32fb886ad36db0cef7d92282e5cd6
   zenodo_file: main.pdf
-  zenodo_url: https://zenodo.org/records/23041626/files/main.pdf?download=1
+  zenodo_url: https://zenodo.org/records/25745278/files/main.pdf?download=1
 versions:
 - record: 21700303
   doi: 10.5281/zenodo.21700303
@@ -61,11 +62,17 @@ versions:
   date: '2026-09-29'
   access: open
   title: null
+- record: 25745278
+  doi: 10.5281/zenodo.25745278
+  version: v4
+  date: '2026-12-29'
+  access: open
+  title: null
 bibtex_key: bragetti2026observationclass
-bibtex: "@misc{bragetti2026observationclass,\n  title = {Controlling the Observation Class of a Runtime Monitor: Selection, Self-Tuning, and Physical Grounding},\n  author = {Bragetti, Davide and Bragetti, Carlo and Italiano, Giuseppe F.},\n  year = {2026},\n  month = sep,\n  doi = {10.5281/zenodo.23041626},\n  publisher = {Zenodo},\n  note = {Preprint}\n}\n"
+bibtex: "@misc{bragetti2026observationclass,\n  title = {Controlling the Observation Class of a Runtime Monitor: Selection, Self-Tuning, and Physical Grounding},\n  author = {Bragetti, Davide and Bragetti, Carlo},\n  year = {2026},\n  month = dec,\n  doi = {10.5281/zenodo.25745278},\n  publisher = {Zenodo},\n  note = {Preprint}\n}\n"
 research_line: Temporal Evaluation
 project: /research/ltl-evaluation/
 iris:
 - https://iris.uniroma1.it/handle/11573/1772243
-last_modified_at: '2026-12-10T00:27:09+00:00'
+last_modified_at: '2026-12-29T08:05:59+00:00'
 ---

@@ -49,6 +49,13 @@
     {"@type": "Person", "name": {{ a | jsonify }}}{% unless forloop.last %}, {% endunless %}
     {%- endfor -%}
   ],
+  {%- if p.contributors_display %}
+  "contributor": [
+    {%- for person in p.contributors_display -%}
+    {"@type": "Person", "name": {{ person | jsonify }}}{% unless forloop.last %}, {% endunless %}
+    {%- endfor -%}
+  ],
+  {%- endif %}
   "datePublished": {{ p.publication_date | jsonify }},
   "description": {{ p.description | jsonify }},
   "inLanguage": "en",

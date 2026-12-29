@@ -6,21 +6,21 @@ slug: meaning-opacity-function
 authors:
 - Bragetti, Davide
 - Asaro, Carmelo
-- Italiano, Giuseppe Francesco
 authors_display:
 - Davide Bragetti
 - Carmelo Asaro
+contributors_display:
 - Giuseppe Francesco Italiano
 publication_type: Preprint
 zenodo_type: preprint
-publication_date: '2026-08-19'
+publication_date: '2026-12-29'
 first_published: '2026-07-25'
-online_date: '2026-08-19'
+online_date: '2026-12-29'
 year: '2026'
 concept_doi: 10.5281/zenodo.21772772
-version_doi: 10.5281/zenodo.22016203
-version: v4
-zenodo_record: 22016203
+version_doi: 10.5281/zenodo.25745333
+version: v5
+zenodo_record: 25745333
 zenodo_concept: 21772772
 license: cc-by-4.0
 keywords:
@@ -36,11 +36,11 @@ abstract_html: '<p>Whether an artifact is understood, merely apprehended, or fun
 description: Whether an artifact is understood, merely apprehended, or functional depends on the observer confronting it rather than on the artifact alone. We take three binary predicates over a domain of artifacts – structured meaning M, residual opacity C, and functionality K, each read relative to an...
 pdf:
   file: paper.pdf
-  bytes: 890532
-  sha256: a5420bab9d4375600725de09de4a3008b360467deb7e92e2e660bbe70c568aba
-  md5: a02d8b7ddf4e185ca764c000286a5ba8
+  bytes: 1079319
+  sha256: 8ad4e07550a1588182756baca811c11fa3568842b9a05b4126692e39260e7816
+  md5: 0b603729b9d8e8ff616b57f91e48b737
   zenodo_file: bragetti-2026-meaning-opacity-function.pdf
-  zenodo_url: https://zenodo.org/records/22016203/files/bragetti-2026-meaning-opacity-function.pdf?download=1
+  zenodo_url: https://zenodo.org/records/25745333/files/bragetti-2026-meaning-opacity-function.pdf?download=1
 versions:
 - record: 21772773
   doi: 10.5281/zenodo.21772773
@@ -66,11 +66,17 @@ versions:
   date: '2026-08-19'
   access: open
   title: null
+- record: 25745333
+  doi: 10.5281/zenodo.25745333
+  version: v5
+  date: '2026-12-29'
+  access: open
+  title: null
 bibtex_key: bragetti2026meaningopacityfunction
-bibtex: "@misc{bragetti2026meaningopacityfunction,\n  title = {Meaning, Opacity, and Function: An Observer-Relative Classification of Artifacts},\n  author = {Bragetti, Davide and Asaro, Carmelo and Italiano, Giuseppe Francesco},\n  year = {2026},\n  month = aug,\n  doi = {10.5281/zenodo.22016203},\n  publisher = {Zenodo},\n  note = {Preprint}\n}\n"
+bibtex: "@misc{bragetti2026meaningopacityfunction,\n  title = {Meaning, Opacity, and Function: An Observer-Relative Classification of Artifacts},\n  author = {Bragetti, Davide and Asaro, Carmelo},\n  year = {2026},\n  month = dec,\n  doi = {10.5281/zenodo.25745333},\n  publisher = {Zenodo},\n  note = {Preprint}\n}\n"
 research_line: MCK Properties
 project: /research/mck-properties/
 iris:
 - https://iris.uniroma1.it/handle/11573/1772494
-last_modified_at: '2026-12-10T00:27:10+00:00'
+last_modified_at: '2026-12-29T08:06:00+00:00'
 ---

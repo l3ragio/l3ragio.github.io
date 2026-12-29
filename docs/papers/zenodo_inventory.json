@@ -3,7 +3,7 @@
   "source": "Zenodo public REST API (anonymous), queries by ORCID and by creator name, all versions",
   "orcid": "0009-0008-7645-8241",
   "concepts_found": 29,
-  "records_found": 64,
+  "records_found": 72,
   "works": [
     {
       "slug": "intersection-algebra-ltl",
@@ -152,18 +152,20 @@
       "title": "Observation-Relative Monitorability of Bounded Temporal Implication",
       "authors": [
         "Bragetti, Davide",
-        "Bragetti, Alessandro",
-        "Italiano, Giuseppe F."
+        "Bragetti, Alessandro"
       ],
       "type": "Preprint",
+      "contributors_display": [
+        "Giuseppe Francesco Italiano"
+      ],
       "concept_record": 21700205,
       "concept_doi": "10.5281/zenodo.21700205",
-      "preferred_record": 23041615,
-      "preferred_doi": "10.5281/zenodo.23041615",
-      "preferred_version": null,
-      "publication_date": "2026-09-29",
+      "preferred_record": 25745310,
+      "preferred_doi": "10.5281/zenodo.25745310",
+      "preferred_version": "v4",
+      "publication_date": "2026-12-29",
       "first_published": "2026-07-28",
-      "deposited": "2026-09-30",
+      "deposited": "2026-12-29",
       "license": "cc-by-4.0",
       "keywords": [
         "runtime verification",
@@ -177,11 +179,11 @@
         "coliveness",
         "causal validity"
       ],
-      "zenodo_pdf": "https://zenodo.org/records/23041615/files/main.pdf?download=1",
+      "zenodo_pdf": "https://zenodo.org/records/25745310/files/main.pdf?download=1",
       "site_page": "https://l3ragio.github.io/research/papers/observation-relative-monitorability/",
       "site_pdf": "https://l3ragio.github.io/research/papers/observation-relative-monitorability/paper.pdf",
-      "pdf_bytes": 1532151,
-      "pdf_sha256": "e0ae1783aceed7022012d26b863c4fbe24c70034aa116a5115166c908c97b70a",
+      "pdf_bytes": 1534426,
+      "pdf_sha256": "ff8e6f0f3024037806ad896b12d6dc010ace6ff7a7601d26d4589979171e42da",
       "pdf_md5_matches_zenodo": true,
       "pdf_under_5MB": true,
       "pdf_checks": {
@@ -190,8 +192,7 @@
         "first_page_title": true,
         "first_page_title_words": "6/6",
         "first_page_authors": {
-          "Bragetti": true,
-          "Italiano": true
+          "Bragetti": true
         },
         "references_section": true
       },
@@ -223,6 +224,14 @@
           "date": "2026-09-29",
           "access": "open",
           "title": null
+        },
+        {
+          "record": 25745310,
+          "doi": "10.5281/zenodo.25745310",
+          "version": "v4",
+          "date": "2026-12-29",
+          "access": "open",
+          "title": null
         }
       ]
     },
@@ -231,18 +240,20 @@
       "title": "Controlling the Observation Class of a Runtime Monitor: Selection, Self-Tuning, and Physical Grounding",
       "authors": [
         "Bragetti, Davide",
-        "Bragetti, Carlo",
-        "Italiano, Giuseppe F."
+        "Bragetti, Carlo"
       ],
       "type": "Preprint",
+      "contributors_display": [
+        "Giuseppe Francesco Italiano"
+      ],
       "concept_record": 21700302,
       "concept_doi": "10.5281/zenodo.21700302",
-      "preferred_record": 23041626,
-      "preferred_doi": "10.5281/zenodo.23041626",
-      "preferred_version": null,
-      "publication_date": "2026-09-29",
+      "preferred_record": 25745278,
+      "preferred_doi": "10.5281/zenodo.25745278",
+      "preferred_version": "v4",
+      "publication_date": "2026-12-29",
       "first_published": "2026-07-28",
-      "deposited": "2026-09-30",
+      "deposited": "2026-12-29",
       "license": "cc-by-4.0",
       "keywords": [
         "runtime verification",
@@ -255,11 +266,11 @@
         "monitorability",
         "physical grounding"
       ],
-      "zenodo_pdf": "https://zenodo.org/records/23041626/files/main.pdf?download=1",
+      "zenodo_pdf": "https://zenodo.org/records/25745278/files/main.pdf?download=1",
       "site_page": "https://l3ragio.github.io/research/papers/observation-class-control/",
       "site_pdf": "https://l3ragio.github.io/research/papers/observation-class-control/paper.pdf",
-      "pdf_bytes": 1641309,
-      "pdf_sha256": "585b2ed16f7feea864214cb428380a7d1b7c9d1552ddf1d1f32137d304fd429f",
+      "pdf_bytes": 1642205,
+      "pdf_sha256": "06a5e58bfce38cf09c89977ad19e94fca4a1e5aaac4c06eee5e94491d14bb0f9",
       "pdf_md5_matches_zenodo": true,
       "pdf_under_5MB": true,
       "pdf_checks": {
@@ -268,8 +279,7 @@
         "first_page_title": true,
         "first_page_title_words": "10/10",
         "first_page_authors": {
-          "Bragetti": true,
-          "Italiano": true
+          "Bragetti": true
         },
         "references_section": true
       },
@@ -301,6 +311,14 @@
           "date": "2026-09-29",
           "access": "open",
           "title": null
+        },
+        {
+          "record": 25745278,
+          "doi": "10.5281/zenodo.25745278",
+          "version": "v4",
+          "date": "2026-12-29",
+          "access": "open",
+          "title": null
         }
       ]
     },
@@ -309,18 +327,20 @@
       "title": "Meaning, Opacity, and Function: An Observer-Relative Classification of Artifacts",
       "authors": [
         "Bragetti, Davide",
-        "Asaro, Carmelo",
-        "Italiano, Giuseppe Francesco"
+        "Asaro, Carmelo"
       ],
       "type": "Preprint",
+      "contributors_display": [
+        "Giuseppe Francesco Italiano"
+      ],
       "concept_record": 21772772,
       "concept_doi": "10.5281/zenodo.21772772",
-      "preferred_record": 22016203,
-      "preferred_doi": "10.5281/zenodo.22016203",
-      "preferred_version": "v4",
-      "publication_date": "2026-08-19",
+      "preferred_record": 25745333,
+      "preferred_doi": "10.5281/zenodo.25745333",
+      "preferred_version": "v5",
+      "publication_date": "2026-12-29",
       "first_published": "2026-07-25",
-      "deposited": "2026-08-19",
+      "deposited": "2026-12-29",
       "license": "cc-by-4.0",
       "keywords": [
         "observer-relative classification",
@@ -332,11 +352,11 @@
         "denotation",
         "compositional closure"
       ],
-      "zenodo_pdf": "https://zenodo.org/records/22016203/files/bragetti-2026-meaning-opacity-function.pdf?download=1",
+      "zenodo_pdf": "https://zenodo.org/records/25745333/files/bragetti-2026-meaning-opacity-function.pdf?download=1",
       "site_page": "https://l3ragio.github.io/research/papers/meaning-opacity-function/",
       "site_pdf": "https://l3ragio.github.io/research/papers/meaning-opacity-function/paper.pdf",
-      "pdf_bytes": 890532,
-      "pdf_sha256": "a5420bab9d4375600725de09de4a3008b360467deb7e92e2e660bbe70c568aba",
+      "pdf_bytes": 1079319,
+      "pdf_sha256": "8ad4e07550a1588182756baca811c11fa3568842b9a05b4126692e39260e7816",
       "pdf_md5_matches_zenodo": true,
       "pdf_under_5MB": true,
       "pdf_checks": {
@@ -346,8 +366,7 @@
         "first_page_title_words": "7/7",
         "first_page_authors": {
           "Bragetti": true,
-          "Asaro": true,
-          "Italiano": true
+          "Asaro": true
         },
         "references_section": true
       },
@@ -386,6 +405,14 @@
           "date": "2026-08-19",
           "access": "open",
           "title": null
+        },
+        {
+          "record": 25745333,
+          "doi": "10.5281/zenodo.25745333",
+          "version": "v5",
+          "date": "2026-12-29",
+          "access": "open",
+          "title": null
         }
       ]
     },
@@ -395,18 +422,20 @@
       "authors": [
         "Bragetti, Davide",
         "Palumbo, Edoardo",
-        "Asaro, Carmelo",
-        "Italiano, Giuseppe Francesco"
+        "Asaro, Carmelo"
       ],
       "type": "Preprint",
+      "contributors_display": [
+        "Giuseppe Francesco Italiano"
+      ],
       "concept_record": 22017442,
       "concept_doi": "10.5281/zenodo.22017442",
-      "preferred_record": 23041603,
-      "preferred_doi": "10.5281/zenodo.23041603",
-      "preferred_version": null,
-      "publication_date": "2026-09-29",
+      "preferred_record": 25745248,
+      "preferred_doi": "10.5281/zenodo.25745248",
+      "preferred_version": "v3",
+      "publication_date": "2026-12-29",
       "first_published": "2026-08-19",
-      "deposited": "2026-09-30",
+      "deposited": "2026-12-29",
       "license": "cc-by-4.0",
       "keywords": [
         "MCK framework",
@@ -418,11 +447,11 @@
         "residual opacity",
         "functional certificate"
       ],
-      "zenodo_pdf": "https://zenodo.org/records/23041603/files/bragetti-2026-mck-region-transitions.pdf?download=1",
+      "zenodo_pdf": "https://zenodo.org/records/25745248/files/bragetti-2026-mck-region-transitions.pdf?download=1",
       "site_page": "https://l3ragio.github.io/research/papers/mck-region-transitions/",
       "site_pdf": "https://l3ragio.github.io/research/papers/mck-region-transitions/paper.pdf",
-      "pdf_bytes": 1038564,
-      "pdf_sha256": "51a44226b501c469d99fe64c58747fdae9408907a83e0cb99558b5497386b5d7",
+      "pdf_bytes": 1038752,
+      "pdf_sha256": "27d851d4d0740ca675248331a25df7536c13990275f548c90eb40a436c3bf4bd",
       "pdf_md5_matches_zenodo": true,
       "pdf_under_5MB": true,
       "pdf_checks": {
@@ -433,8 +462,7 @@
         "first_page_authors": {
           "Bragetti": true,
           "Palumbo": true,
-          "Asaro": true,
-          "Italiano": true
+          "Asaro": true
         },
         "references_section": true
       },
@@ -453,6 +481,14 @@
           "doi": "10.5281/zenodo.23041603",
           "version": null,
           "date": "2026-09-29",
+          "access": "open",
+          "title": null
+        },
+        {
+          "record": 25745248,
+          "doi": "10.5281/zenodo.25745248",
+          "version": "v3",
+          "date": "2026-12-29",
           "access": "open",
           "title": null
         }
@@ -517,18 +553,20 @@
       "slug": "transactional-games-temporal-signatures",
       "title": "Recognising Before Reacting: Temporal Signatures of Transactional Games",
       "authors": [
-        "Bragetti, Davide",
-        "Italiano, Giuseppe Francesco"
+        "Bragetti, Davide"
       ],
       "type": "Preprint",
+      "contributors_display": [
+        "Giuseppe Francesco Italiano"
+      ],
       "concept_record": 22050700,
       "concept_doi": "10.5281/zenodo.22050700",
-      "preferred_record": 22050701,
-      "preferred_doi": "10.5281/zenodo.22050701",
-      "preferred_version": "v1",
-      "publication_date": "2026-08-21",
+      "preferred_record": 25745325,
+      "preferred_doi": "10.5281/zenodo.25745325",
+      "preferred_version": "v2",
+      "publication_date": "2026-12-29",
       "first_published": "2026-08-21",
-      "deposited": "2026-08-21",
+      "deposited": "2026-12-29",
       "license": "cc-by-4.0",
       "keywords": [
         "linear temporal logic",
@@ -541,11 +579,11 @@
         "liveness and coliveness",
         "monitorability"
       ],
-      "zenodo_pdf": "https://zenodo.org/records/22050701/files/main.pdf?download=1",
+      "zenodo_pdf": "https://zenodo.org/records/25745325/files/main.pdf?download=1",
       "site_page": "https://l3ragio.github.io/research/papers/transactional-games-temporal-signatures/",
       "site_pdf": "https://l3ragio.github.io/research/papers/transactional-games-temporal-signatures/paper.pdf",
-      "pdf_bytes": 957799,
-      "pdf_sha256": "08cda3aff7db16ec774635338996db188b28eff4a811b50f6aa6352a19b1b342",
+      "pdf_bytes": 968201,
+      "pdf_sha256": "1fc594f03e5b3a1c020701a8cd7a08cccdb1991165ea3970f305f2ec922c510c",
       "pdf_md5_matches_zenodo": true,
       "pdf_under_5MB": true,
       "pdf_checks": {
@@ -554,8 +592,7 @@
         "first_page_title": true,
         "first_page_title_words": "7/7",
         "first_page_authors": {
-          "Bragetti": true,
-          "Italiano": true
+          "Bragetti": true
         },
         "references_section": true
       },
@@ -569,6 +606,14 @@
           "date": "2026-08-21",
           "access": "open",
           "title": null
+        },
+        {
+          "record": 25745325,
+          "doi": "10.5281/zenodo.25745325",
+          "version": "v2",
+          "date": "2026-12-29",
+          "access": "open",
+          "title": null
         }
       ]
     },
@@ -577,18 +622,20 @@
       "title": "When Can an Agent Attribute Properties to Itself? A Cognitive Algebra for Identity, Integrity, and Freedom",
       "authors": [
         "Bragetti, Davide",
-        "Micali, Silvio",
-        "Italiano, Giuseppe Francesco"
+        "Micali, Silvio"
       ],
       "type": "Preprint",
+      "contributors_display": [
+        "Giuseppe Francesco Italiano"
+      ],
       "concept_record": 22050703,
       "concept_doi": "10.5281/zenodo.22050703",
-      "preferred_record": 23041633,
-      "preferred_doi": "10.5281/zenodo.23041633",
-      "preferred_version": null,
-      "publication_date": "2026-09-29",
+      "preferred_record": 25745279,
+      "preferred_doi": "10.5281/zenodo.25745279",
+      "preferred_version": "v4",
+      "publication_date": "2026-12-29",
       "first_published": "2026-08-21",
-      "deposited": "2026-09-30",
+      "deposited": "2026-12-29",
       "license": "cc-by-4.0",
       "keywords": [
         "agent architecture",
@@ -602,11 +649,11 @@
         "reflexive attribution",
         "runtime verification"
       ],
-      "zenodo_pdf": "https://zenodo.org/records/23041633/files/main.pdf?download=1",
+      "zenodo_pdf": "https://zenodo.org/records/25745279/files/main.pdf?download=1",
       "site_page": "https://l3ragio.github.io/research/papers/agent-self-attribution/",
       "site_pdf": "https://l3ragio.github.io/research/papers/agent-self-attribution/paper.pdf",
-      "pdf_bytes": 1511257,
-      "pdf_sha256": "55054b7265f7f1f97368b01cbc3c3009cf645003d170d42713288b678997f66b",
+      "pdf_bytes": 1511702,
+      "pdf_sha256": "672eab7fdc3950fa2eb29e28adfef3f93c9ff135a9626faab9a24944618ad59f",
       "pdf_md5_matches_zenodo": true,
       "pdf_under_5MB": true,
       "pdf_checks": {
@@ -616,8 +663,7 @@
         "first_page_title_words": "10/10",
         "first_page_authors": {
           "Bragetti": true,
-          "Micali": true,
-          "Italiano": true
+          "Micali": true
         },
         "references_section": true
       },
@@ -647,6 +693,14 @@
           "date": "2026-09-29",
           "access": "open",
           "title": null
+        },
+        {
+          "record": 25745279,
+          "doi": "10.5281/zenodo.25745279",
+          "version": "v4",
+          "date": "2026-12-29",
+          "access": "open",
+          "title": null
         }
       ]
     },
@@ -654,18 +708,20 @@
       "slug": "typed-agent-action-framework",
       "title": "A Typed Agent Action Framework with Prefix-Verdict Semantics",
       "authors": [
-        "Bragetti, Davide",
-        "Italiano, Giuseppe Francesco"
+        "Bragetti, Davide"
       ],
       "type": "Technical report",
+      "contributors_display": [
+        "Giuseppe Francesco Italiano"
+      ],
       "concept_record": 22050705,
       "concept_doi": "10.5281/zenodo.22050705",
-      "preferred_record": 23041634,
-      "preferred_doi": "10.5281/zenodo.23041634",
-      "preferred_version": null,
-      "publication_date": "2026-09-29",
+      "preferred_record": 25745346,
+      "preferred_doi": "10.5281/zenodo.25745346",
+      "preferred_version": "v3",
+      "publication_date": "2026-12-29",
       "first_published": "2026-08-21",
-      "deposited": "2026-09-30",
+      "deposited": "2026-12-29",
       "license": "cc-by-4.0",
       "keywords": [
         "agent architecture",
@@ -678,21 +734,20 @@
         "temporal logic",
         "technical report"
       ],
-      "zenodo_pdf": "https://zenodo.org/records/23041634/files/main.pdf?download=1",
+      "zenodo_pdf": "https://zenodo.org/records/25745346/files/main.pdf?download=1",
       "site_page": "https://l3ragio.github.io/research/papers/typed-agent-action-framework/",
       "site_pdf": "https://l3ragio.github.io/research/papers/typed-agent-action-framework/paper.pdf",
-      "pdf_bytes": 619727,
-      "pdf_sha256": "52188b039858e560ac1be7f85948104f37017b54282ae8ea5f77e3f0861de7d7",
+      "pdf_bytes": 624336,
+      "pdf_sha256": "c40ed5235446558fc903c8f7dcf18cb69e70c6ef2d7cb14521a7160f6d10a795",
       "pdf_md5_matches_zenodo": true,
       "pdf_under_5MB": true,
       "pdf_checks": {
-        "pages": 15,
+        "pages": 16,
         "text_extractable": true,
         "first_page_title": true,
         "first_page_title_words": "8/8",
         "first_page_authors": {
-          "Bragetti": true,
-          "Italiano": true
+          "Bragetti": true
         },
         "references_section": true
       },
@@ -714,6 +769,14 @@
           "date": "2026-09-29",
           "access": "open",
           "title": null
+        },
+        {
+          "record": 25745346,
+          "doi": "10.5281/zenodo.25745346",
+          "version": "v3",
+          "date": "2026-12-29",
+          "access": "open",
+          "title": null
         }
       ]
     },
@@ -722,18 +785,20 @@
       "title": "Intentional Semantic Geometry: Statements as Grammar-Mediated References into Determinable Spectra",
       "authors": [
         "Bragetti, Davide",
-        "Spagnoletti, Paolo",
-        "Italiano, Giuseppe Francesco"
+        "Spagnoletti, Paolo"
       ],
       "type": "Preprint",
+      "contributors_display": [
+        "Giuseppe Francesco Italiano"
+      ],
       "concept_record": 22062804,
       "concept_doi": "10.5281/zenodo.22062804",
-      "preferred_record": 22062805,
-      "preferred_doi": "10.5281/zenodo.22062805",
-      "preferred_version": "v1",
-      "publication_date": "2026-08-23",
+      "preferred_record": 25745312,
+      "preferred_doi": "10.5281/zenodo.25745312",
+      "preferred_version": "v2",
+      "publication_date": "2026-12-29",
       "first_published": "2026-08-23",
-      "deposited": "2026-08-22",
+      "deposited": "2026-12-29",
       "license": "cc-by-4.0",
       "keywords": [
         "intentional semantic geometry",
@@ -746,11 +811,11 @@
         "reflexive positioning",
         "semantic spectrum"
       ],
-      "zenodo_pdf": "https://zenodo.org/records/22062805/files/main.pdf?download=1",
+      "zenodo_pdf": "https://zenodo.org/records/25745312/files/main.pdf?download=1",
       "site_page": "https://l3ragio.github.io/research/papers/intentional-semantic-geometry/",
       "site_pdf": "https://l3ragio.github.io/research/papers/intentional-semantic-geometry/paper.pdf",
-      "pdf_bytes": 959581,
-      "pdf_sha256": "7033848bf42bf9940cedef17d3100f6de9b1a5daaaee30c26a48735edda2bdbf",
+      "pdf_bytes": 960008,
+      "pdf_sha256": "304c1ab74b1b20054ce6270b242f90d37163c643ff33d39ecd0c4ecb7eab0add",
       "pdf_md5_matches_zenodo": true,
       "pdf_under_5MB": true,
       "pdf_checks": {
@@ -760,8 +825,7 @@
         "first_page_title_words": "10/10",
         "first_page_authors": {
           "Bragetti": true,
-          "Spagnoletti": true,
-          "Italiano": true
+          "Spagnoletti": true
         },
         "references_section": true
       },
@@ -773,6 +837,14 @@
           "doi": "10.5281/zenodo.22062805",
           "version": "v1",
           "date": "2026-08-23",
+          "access": "open",
+          "title": null
+        },
+        {
+          "record": 25745312,
+          "doi": "10.5281/zenodo.25745312",
+          "version": "v2",
+          "date": "2026-12-29",
           "access": "open",
           "title": null
         }

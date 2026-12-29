@@ -40,7 +40,7 @@ def page_html(pdf_link: bool, version_link: bool, citation_doi: str) -> str:
         '<meta name="citation_publication_date" content="2026/11/15">'
         f'<meta name="citation_doi" content="{citation_doi}">'
         '<meta name="citation_pdf_url" content="' + BASE + PDF + '">'
-        '<script type="application/ld+json">{"@type":"ScholarlyArticle","headline":"A paper",'
+        '<script type="application/ld+json">{"@type":"ScholarlyArticle","headline":"A paper","author":[{"@type":"Person","name":"Author One"}],'
         '"encoding":{"contentUrl":"' + BASE + PDF + '"}}</script>'
         "</head><body><h1>A paper</h1>"
         '<div class="paper-abstract">' + "A visible abstract. " * 20 + "</div>"

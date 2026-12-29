@@ -6,20 +6,21 @@ slug: observation-relative-monitorability
 authors:
 - Bragetti, Davide
 - Bragetti, Alessandro
-- Italiano, Giuseppe F.
 authors_display:
 - Davide Bragetti
 - Alessandro Bragetti
-- Giuseppe F. Italiano
+contributors_display:
+- Giuseppe Francesco Italiano
 publication_type: Preprint
 zenodo_type: preprint
-publication_date: '2026-09-29'
+publication_date: '2026-12-29'
 first_published: '2026-07-28'
-online_date: '2026-09-30'
+online_date: '2026-12-29'
 year: '2026'
 concept_doi: 10.5281/zenodo.21700205
-version_doi: 10.5281/zenodo.23041615
-zenodo_record: 23041615
+version_doi: 10.5281/zenodo.25745310
+version: v4
+zenodo_record: 25745310
 zenodo_concept: 21700205
 license: cc-by-4.0
 keywords:
@@ -38,11 +39,11 @@ abstract_pdf_page: 2
 description: 'A material conditional “P implies Q” has a timeless, definite truth value, but knowing whether it holds does not: every physical or computational check of the conditional is an act of observation, carried out at particular moments and at finite resolution, with each event separated from its...'
 pdf:
   file: paper.pdf
-  bytes: 1532151
-  sha256: e0ae1783aceed7022012d26b863c4fbe24c70034aa116a5115166c908c97b70a
-  md5: c5a92583c9236fca86c857d90ecec506
+  bytes: 1534426
+  sha256: ff8e6f0f3024037806ad896b12d6dc010ace6ff7a7601d26d4589979171e42da
+  md5: 1eab12cb6dd980d4ec5170f47e555bf7
   zenodo_file: main.pdf
-  zenodo_url: https://zenodo.org/records/23041615/files/main.pdf?download=1
+  zenodo_url: https://zenodo.org/records/25745310/files/main.pdf?download=1
 versions:
 - record: 21700206
   doi: 10.5281/zenodo.21700206
@@ -62,11 +63,17 @@ versions:
   date: '2026-09-29'
   access: open
   title: null
+- record: 25745310
+  doi: 10.5281/zenodo.25745310
+  version: v4
+  date: '2026-12-29'
+  access: open
+  title: null
 bibtex_key: bragetti2026observationrelative
-bibtex: "@misc{bragetti2026observationrelative,\n  title = {Observation-Relative Monitorability of Bounded Temporal Implication},\n  author = {Bragetti, Davide and Bragetti, Alessandro and Italiano, Giuseppe F.},\n  year = {2026},\n  month = sep,\n  doi = {10.5281/zenodo.23041615},\n  publisher = {Zenodo},\n  note = {Preprint}\n}\n"
+bibtex: "@misc{bragetti2026observationrelative,\n  title = {Observation-Relative Monitorability of Bounded Temporal Implication},\n  author = {Bragetti, Davide and Bragetti, Alessandro},\n  year = {2026},\n  month = dec,\n  doi = {10.5281/zenodo.25745310},\n  publisher = {Zenodo},\n  note = {Preprint}\n}\n"
 research_line: Temporal Evaluation
 project: /research/ltl-evaluation/
 iris:
 - https://iris.uniroma1.it/handle/11573/1772220
-last_modified_at: '2026-12-10T00:27:09+00:00'
+last_modified_at: '2026-12-29T08:05:58+00:00'
 ---
