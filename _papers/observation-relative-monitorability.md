@@ -9,10 +9,6 @@ authors:
 authors_display:
 - Davide Bragetti
 - Alessandro Bragetti
-contributors_display:
-- CERN
-hosting_institutions:
-- CERN
 publication_type: Preprint
 zenodo_type: preprint
 publication_date: '2026-12-29'
@@ -77,5 +73,5 @@ research_line: Temporal Evaluation
 project: /research/ltl-evaluation/
 iris:
 - https://iris.uniroma1.it/handle/11573/1772220
-last_modified_at: '2026-12-29T17:15:06+00:00'
+last_modified_at: '2026-12-29T17:34:17+00:00'
 ---

@@ -7,10 +7,6 @@ authors:
 - Bragetti, Davide
 authors_display:
 - Davide Bragetti
-contributors_display:
-- CERN
-hosting_institutions:
-- CERN
 publication_type: Preprint
 zenodo_type: preprint
 publication_date: '2026-12-29'
@@ -60,5 +56,5 @@ bibtex_key: bragetti2026recognisingreacting
 bibtex: "@misc{bragetti2026recognisingreacting,\n  title = {Recognising Before Reacting: Temporal Signatures of Transactional Games},\n  author = {Bragetti, Davide},\n  year = {2026},\n  month = dec,\n  doi = {10.5281/zenodo.25745325},\n  publisher = {Zenodo},\n  note = {Preprint}\n}\n"
 research_line: Agent / Triangle Dynamics
 project: /research/ltl-triangles/
-last_modified_at: '2026-12-29T17:15:06+00:00'
+last_modified_at: '2026-12-29T17:34:17+00:00'
 ---
