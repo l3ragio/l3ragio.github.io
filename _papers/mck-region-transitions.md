@@ -11,8 +11,6 @@ authors_display:
 - Davide Bragetti
 - Edoardo Palumbo
 - Carmelo Asaro
-contributors_display:
-- Giuseppe Francesco Italiano
 publication_type: Preprint
 zenodo_type: preprint
 publication_date: '2026-12-29'
@@ -66,5 +64,5 @@ bibtex_key: bragetti2026mckregiontransitions
 bibtex: "@misc{bragetti2026mckregiontransitions,\n  title = {MCK Region Transitions: Restricted Realization Mechanisms and Their Limits},\n  author = {Bragetti, Davide and Palumbo, Edoardo and Asaro, Carmelo},\n  year = {2026},\n  month = dec,\n  doi = {10.5281/zenodo.25745248},\n  publisher = {Zenodo},\n  note = {Preprint}\n}\n"
 research_line: MCK Properties
 project: /research/mck-properties/
-last_modified_at: '2026-12-29T09:30:04+00:00'
+last_modified_at: '2026-12-29T16:37:14+00:00'
 ---
