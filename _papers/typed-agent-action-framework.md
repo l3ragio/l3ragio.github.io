@@ -36,9 +36,9 @@ abstract_pdf_page: 1
 description: We present a compact typed framework for reasoning about agent actions against temporal properties evaluated on finite observation prefixes. Five footprint action classes at layer L 1 — Read, Think, Speak, Write, Act — are typed by their read/write footprints on a partitioned global state, and...
 pdf:
   file: paper.pdf
-  bytes: 624336
-  sha256: c40ed5235446558fc903c8f7dcf18cb69e70c6ef2d7cb14521a7160f6d10a795
-  md5: ab4fa911d47d1c9eaf3a08613d7a3f69
+  bytes: 618153
+  sha256: 54eb9b35cb75f6e5b89393ad64e9385f1f5c4095047966b22c8bc537f1b23ad8
+  md5: 7efdfc7c322ae67f585592cb8000abd6
   zenodo_file: main.pdf
   zenodo_url: https://zenodo.org/records/25745346/files/main.pdf?download=1
 versions:
@@ -64,5 +64,5 @@ bibtex_key: bragetti2026typedagentaction
 bibtex: "@misc{bragetti2026typedagentaction,\n  title = {A Typed Agent Action Framework with Prefix-Verdict Semantics},\n  author = {Bragetti, Davide},\n  year = {2026},\n  month = dec,\n  doi = {10.5281/zenodo.25745346},\n  publisher = {Zenodo},\n  note = {Technical report}\n}\n"
 research_line: Agent / Triangle Dynamics
 project: /research/ltl-triangles/
-last_modified_at: '2026-12-29T08:06:10+00:00'
+last_modified_at: '2026-12-29T09:30:08+00:00'
 ---

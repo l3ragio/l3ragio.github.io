@@ -38,9 +38,9 @@ abstract_html: '<p>The MCK framework partitions artifacts into seven regions by 
 description: 'The MCK framework partitions artifacts into seven regions by three predicates — meaning, opacity, function — and its region transitions form a group acting on the region set. The result is algebraic: it exhibits the transition between any two regions and supplies no procedure that moves an...'
 pdf:
   file: paper.pdf
-  bytes: 1038752
-  sha256: 27d851d4d0740ca675248331a25df7536c13990275f548c90eb40a436c3bf4bd
-  md5: 88d682f43e3328a0ccf90ad596415792
+  bytes: 1038220
+  sha256: 00eeddcdeb765d8d1247eb7536cb48bb871b80dd994484299b00489ea82e2385
+  md5: 5549ada2f348478d42a733573787b2b9
   zenodo_file: bragetti-2026-mck-region-transitions.pdf
   zenodo_url: https://zenodo.org/records/25745248/files/bragetti-2026-mck-region-transitions.pdf?download=1
 versions:
@@ -66,5 +66,5 @@ bibtex_key: bragetti2026mckregiontransitions
 bibtex: "@misc{bragetti2026mckregiontransitions,\n  title = {MCK Region Transitions: Restricted Realization Mechanisms and Their Limits},\n  author = {Bragetti, Davide and Palumbo, Edoardo and Asaro, Carmelo},\n  year = {2026},\n  month = dec,\n  doi = {10.5281/zenodo.25745248},\n  publisher = {Zenodo},\n  note = {Preprint}\n}\n"
 research_line: MCK Properties
 project: /research/mck-properties/
-last_modified_at: '2026-12-29T08:06:02+00:00'
+last_modified_at: '2026-12-29T09:30:04+00:00'
 ---

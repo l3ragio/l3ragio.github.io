@@ -39,9 +39,9 @@ abstract_pdf_page: 2
 description: 'A material conditional “P implies Q” has a timeless, definite truth value, but knowing whether it holds does not: every physical or computational check of the conditional is an act of observation, carried out at particular moments and at finite resolution, with each event separated from its...'
 pdf:
   file: paper.pdf
-  bytes: 1534426
-  sha256: ff8e6f0f3024037806ad896b12d6dc010ace6ff7a7601d26d4589979171e42da
-  md5: 1eab12cb6dd980d4ec5170f47e555bf7
+  bytes: 1530851
+  sha256: f7a740cc7a6477bb621d1e92f73ae5ca81b39237f8197858892a6fb3a9b06f6e
+  md5: 24e4f350a4a404c9e5a8330e8c6e9d50
   zenodo_file: main.pdf
   zenodo_url: https://zenodo.org/records/25745310/files/main.pdf?download=1
 versions:
@@ -75,5 +75,5 @@ research_line: Temporal Evaluation
 project: /research/ltl-evaluation/
 iris:
 - https://iris.uniroma1.it/handle/11573/1772220
-last_modified_at: '2026-12-29T08:05:58+00:00'
+last_modified_at: '2026-12-29T09:30:00+00:00'
 ---

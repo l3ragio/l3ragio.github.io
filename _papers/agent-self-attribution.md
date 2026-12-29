@@ -39,9 +39,9 @@ abstract_pdf_page: 1
 description: An agent’s cognitive architecture may possess every regional carrier required for a capability and still emit a wrong verdict, because the content those carriers hold is corrupted. Over the MCK observer-relative classification of Bragetti, Asaro and Italiano [12], this paper formalises the...
 pdf:
   file: paper.pdf
-  bytes: 1511702
-  sha256: 672eab7fdc3950fa2eb29e28adfef3f93c9ff135a9626faab9a24944618ad59f
-  md5: bc679483a63c73a1dab186af7757fbf8
+  bytes: 1509913
+  sha256: 0f367cde8b9009aebdb72a3274a2e418eedf07854f92f34d92f71880b0e58ba8
+  md5: 5124eb5e94f4890f32c97920d76e2d1c
   zenodo_file: main.pdf
   zenodo_url: https://zenodo.org/records/25745279/files/main.pdf?download=1
 versions:
@@ -73,5 +73,5 @@ bibtex_key: bragetti2026agentattributeproperties
 bibtex: "@misc{bragetti2026agentattributeproperties,\n  title = {When Can an Agent Attribute Properties to Itself? A Cognitive Algebra for Identity, Integrity, and Freedom},\n  author = {Bragetti, Davide and Micali, Silvio},\n  year = {2026},\n  month = dec,\n  doi = {10.5281/zenodo.25745279},\n  publisher = {Zenodo},\n  note = {Preprint}\n}\n"
 research_line: MCK Properties
 project: /research/mck-properties/
-last_modified_at: '2026-12-29T08:06:09+00:00'
+last_modified_at: '2026-12-29T09:30:07+00:00'
 ---
