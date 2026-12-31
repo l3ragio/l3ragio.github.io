@@ -1,11 +1,11 @@
 ---
-title: "The Science of Putting God First"
+title: "Before We Know the Answer"
 date: 2026-12-31T17:35:00+01:00
 categories: [formal-methods]
 tags: [hope, agency, temporal-logic, science, theology]
 description: "The pass may be closed. What I want back is the chance to ask someone who can see it."
 image:
-  path: /assets/img/posts/the-science-of-putting-god-first/hero.jpg
+  path: /assets/img/posts/before-we-know-the-answer/hero.jpg
   width: 1200
   height: 630
   alt: "A keeper lifts a white flag towards a figure in a distant window as a bank of cloud opens between the two stations."
@@ -48,7 +48,7 @@ Suppose she can fix the broken radio in the cupboard. She has a spare part, the 
 Take away the spare part. This time the van does arrive. The driver puts a working radio on her desk. The teacher can call as soon as the driver leaves. She can also let the afternoon go by in silence.
 
 <figure class="plate">
-  <img src="/assets/img/posts/the-science-of-putting-god-first/access.svg" w="680" h="450" alt="Delivery restores the school’s ability to call. It can wait instead. Calling uses the one charge and logs a reply.">
+  <img src="/assets/img/posts/before-we-know-the-answer/access.svg" w="680" h="450" alt="Delivery restores the school’s ability to call. It can wait instead. Calling uses the one charge and logs a reply.">
   <figcaption>The van brings a working receiver. During the wait that follows, the class can ask a question even if the teacher never makes the call.</figcaption>
 </figure>
 
@@ -63,7 +63,7 @@ I want to know when we have any business writing the second line. If every finit
 A man from Chu drops his sword into the river. He cuts a notch in the boat where it fell. When the boat stops, he climbs into the water at the notch to look for it.
 
 <figure class="plate">
-  <img src="/assets/img/posts/the-science-of-putting-god-first/notch.webp" w="1774" h="887" alt="A single notch is cut into the gunwale of a skiff. A ring spreads on the water just beyond the mark.">
+  <img src="/assets/img/posts/before-we-know-the-answer/notch.webp" w="1774" h="887" alt="A single notch is cut into the gunwale of a skiff. A ring spreads on the water just beyond the mark.">
   <figcaption>The cut follows the boat. The circle on the water is already disappearing.</figcaption>
 </figure>
 
@@ -72,7 +72,7 @@ That is where the old Chinese story leaves us. He marked where the sword fell. H
 Imagine a straight canal. The boat keeps parallel to the bank, bow pointing downstream. At the splash a red door stands opposite the stern. The survey puts the door ten metres downstream from the bridge. His notch is two metres ahead of the stern along the rail. Along with the door and the survey, that little cut now helps him say where the sword went in. Twelve metres downstream from the bridge.
 
 <figure class="plate">
-  <img src="/assets/img/posts/the-science-of-putting-god-first/bank.svg" w="696" h="596" alt="The red door stays at 10 m. The notch moves with the stern, from 12 to 19 m on the same bank scale. The sword’s drift is unknown.">
+  <img src="/assets/img/posts/before-we-know-the-answer/bank.svg" w="696" h="596" alt="The red door stays at 10 m. The notch moves with the stern, from 12 to 19 m on the same bank scale. The sword’s drift is unknown.">
   <figcaption>The open circle marks where the sword went in. A diver following the notch starts seven metres downstream of that point.</figcaption>
 </figure>
 
@@ -105,7 +105,7 @@ Imagine we’re testing two predictions about the colour of a strip sixty second
 “Did you start the clock when you added the reagent?”
 
 <figure class="plate">
-  <img src="/assets/img/posts/the-science-of-putting-god-first/drop.webp" w="1774" h="887" alt="A clear drop hangs a hair’s breadth above a dry white test strip. A detector faces the gap.">
+  <img src="/assets/img/posts/before-we-know-the-answer/drop.webp" w="1774" h="887" alt="A clear drop hangs a hair’s breadth above a dry white test strip. A detector faces the gap.">
   <figcaption>The strip is still dry. A clock started at the push of a button could already have counted a minute.</figcaption>
 </figure>
 
@@ -163,7 +163,7 @@ Where did we get a mounting point we can use again?
 
 Somebody looked at a snapped screw and wondered whether she could make a cheaper part of the joint give way first. Then she had to draw it, make it, break it on purpose and check that the clock still kept time when we put it back. A little piece of engineering has changed the future that it makes sense to imagine.
 
-That’s part of what I mean by putting God first. For me, the *miracle* is that we can lose our only means of finding something out and still have a real chance to try again. In my Christian faith the God who makes that chance possible is the same God who gives us the ingenuity to discover the mathematics, build the mechanism and gather enough experimental evidence to settle a question. What if the decisive result is one I’d dearly love to undo?
+That’s part of what I mean when I say God comes first. For me, the *miracle* is that we can lose our only means of finding something out and still have a real chance to try again. In my Christian faith the God who makes that chance possible is the same God who gives us the ingenuity to discover the mathematics, build the mechanism and gather enough experimental evidence to settle a question. What if the decisive result is one I’d dearly love to undo?
 
 Suppose the clock is ready. We give my colleague the afternoon. She connects the clock to the detector. We check the new arrangement. The drop falls, the clock starts and, sixty seconds later, the strip is white. Under the conditions we agreed on, that is enough to decide between our two predictions.
 
@@ -175,7 +175,7 @@ I can thank God for her idea as I watch her connect the clock. Can I still thank
 
 I could believe the cloud will lift and give away my flag. I could keep the flag ready for a colleague at a moment when I feel very little hope myself.
 
-What I find demanding about putting God first is the word *first*. Before I know whose paper will need correcting, before I know how awkward the journey home will be, I give the other person a claim on the time, the equipment and the honesty it takes to find out.
+When I say that God comes first, the word that asks most of me is *first*. Before I know whose paper will need correcting, before I know how awkward the journey home will be, I give the other person a claim on the time, the equipment and the honesty it takes to find out.
 
 That’s one sense in which hope can precede the scientific method. It can put my colleague’s name in the diary.
 
