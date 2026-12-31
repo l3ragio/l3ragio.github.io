@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="380" viewBox="0 0 480 380" role="img" aria-labelledby="t d">
+<title id="t">Can the agent name the concept?</title>
+<desc id="d">An existing token lets the verifier certify in place. Otherwise acceptance permits enlargement with an operator in R7. On rejection the concept remains unnamed.</desc>
+<defs><marker id="transition-142f42" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto" viewBox="0 0 7 6"><path d="M0 0L6 3L0 6Z" fill="#142f42"/></marker></defs>
+<rect width="480" height="380" fill="#fffdf8"/>
+<g font-family="Arial, Helvetica, sans-serif" stroke-linejoin="round">
+  <text x="240" y="29" font-size="20" fill="#405968" font-weight="500" text-anchor="middle">A concept has been reached</text>
+  <rect x="44" y="46" width="392" height="49" rx="24" fill="#eff4f4" stroke="#142f42" stroke-width="2"/>
+  <text x="240" y="78" font-size="21" fill="#142f42" font-weight="700" text-anchor="middle">Does a token already denote it?</text>
+  <path d="M240 95V116H83V206" fill="none" stroke="#142f42" stroke-width="2"/>
+  <path d="M83 206V235" fill="none" stroke="#142f42" stroke-width="2" marker-end="url(#transition-142f42)"/>
+  <path d="M240 116H315V147" fill="none" stroke="#142f42" stroke-width="2" marker-end="url(#transition-142f42)"/>
+  <text x="59" y="154" font-size="19" fill="#245e50" font-weight="700" text-anchor="middle">Yes</text>
+  <text x="343" y="137" font-size="19" fill="#405968" font-weight="700" text-anchor="middle">No</text>
+  <rect x="190" y="149" width="250" height="42" rx="21" fill="#eff4f4" stroke="#142f42" stroke-width="2"/>
+  <text x="315" y="176" font-size="18" fill="#142f42" font-weight="700" text-anchor="middle">Does the verifier accept?</text>
+  <path d="M315 191V207H240V235" fill="none" stroke="#142f42" stroke-width="2" marker-end="url(#transition-142f42)"/>
+  <path d="M315 207H397V235" fill="none" stroke="#142f42" stroke-width="2" marker-end="url(#transition-142f42)"/>
+  <text x="212" y="228" font-size="18" fill="#245e50" font-weight="700" text-anchor="middle">Yes</text>
+  <text x="425" y="228" font-size="18" fill="#405968" font-weight="700" text-anchor="middle">No</text>
+  <rect x="32" y="249" width="32" height="28" rx="4" fill="#eff4f4" stroke="#142f42" stroke-width="1.8"/>
+  <text x="48" y="270" font-size="21" fill="#142f42" font-weight="600" text-anchor="middle" font-style="italic">s</text>
+  <path d="M64 263H99" fill="none" stroke="#142f42" stroke-width="2" marker-end="url(#transition-142f42)"/>
+  <circle cx="118" cy="263" r="16" fill="#fffdf8" stroke="#142f42" stroke-width="2"/>
+  <text x="118" y="269" font-size="20" fill="#142f42" font-weight="500" text-anchor="middle" font-style="italic">p</text>
+  <text x="83" y="314" font-size="22" fill="#142f42" font-weight="700" text-anchor="middle">Certify</text>
+  <text x="83" y="340" font-size="18" fill="#405968" font-weight="500" text-anchor="middle">Keep the</text>
+  <text x="83" y="361" font-size="18" fill="#405968" font-weight="500" text-anchor="middle">same space</text>
+  <rect x="189" y="249" width="32" height="28" rx="4" fill="#b5b69d" stroke="#142f42" stroke-width="1.8"/>
+  <text x="205" y="270" font-size="21" fill="#142f42" font-weight="600" text-anchor="middle" font-style="italic">κ</text>
+  <path d="M221 263H256" fill="none" stroke="#142f42" stroke-width="2" marker-end="url(#transition-142f42)"/>
+  <circle cx="275" cy="263" r="16" fill="#fffdf8" stroke="#142f42" stroke-width="2"/>
+  <text x="275" y="269" font-size="20" fill="#142f42" font-weight="500" text-anchor="middle" font-style="italic">p</text>
+  <text x="240" y="314" font-size="22" fill="#142f42" font-weight="700" text-anchor="middle">Enlarge</text>
+  <text x="240" y="340" font-size="18" fill="#405968" font-weight="500" text-anchor="middle">Place the</text>
+  <text x="240" y="361" font-size="18" fill="#405968" font-weight="500" text-anchor="middle">operator in R7</text>
+  <rect x="346" y="249" width="32" height="28" rx="4" fill="#fffdf8" stroke="#aabec3" stroke-width="1.8" stroke-dasharray="4 4"/>
+  <circle cx="432" cy="263" r="16" fill="#fffdf8" stroke="#142f42" stroke-width="2"/>
+  <text x="432" y="269" font-size="20" fill="#142f42" font-weight="500" text-anchor="middle" font-style="italic">p</text>
+  <text x="397" y="314" font-size="22" fill="#142f42" font-weight="700" text-anchor="middle">Decline</text>
+  <text x="397" y="340" font-size="18" fill="#405968" font-weight="500" text-anchor="middle">Leave it</text>
+  <text x="397" y="361" font-size="18" fill="#405968" font-weight="500" text-anchor="middle">unnamed</text>
+  <path d="M161 244V361 M319 244V361" fill="none" stroke="#aabec3" stroke-width="1.2"/>
+</g>
+</svg>

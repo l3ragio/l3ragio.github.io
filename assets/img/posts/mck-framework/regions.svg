@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="426" viewBox="0 0 480 426" role="img" aria-labelledby="t d">
+<title id="t">Seven regions of MCK</title><desc id="d">Blue M and yellow C overlap above red K. Their shared lens contains R4 and R7. The hatched K-only crescent R3, 001, is labelled with a question about the noumenon.</desc>
+<defs><marker id="arr" markerHeight="7" markerWidth="7" refX="6" refY="3" orient="auto" viewBox="0 0 7 6"><path d="M0 0L6 3L0 6Z" fill="#142f42"/></marker></defs>
+<rect width="480" height="426" fill="#fffdf8"/><g font-family="Arial, Helvetica, sans-serif">
+  <defs>
+    <pattern id="hatch" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(32)">
+      <path d="M1 0V9" stroke="#985058" stroke-opacity=".28" stroke-width="2"/>
+    </pattern>
+  </defs>
+  <circle cx="240" cy="271" r="119" fill="url(#hatch)"/>
+  <circle cx="173" cy="155" r="119" fill="#fffdf8"/>
+  <circle cx="307" cy="155" r="119" fill="#fffdf8"/>
+  <circle cx="307" cy="155" r="119" fill="#ffdb05" fill-opacity=".49"/>
+  <circle cx="240" cy="271" r="119" fill="#ff4b57" fill-opacity=".31"/>
+  <circle cx="173" cy="155" r="119" fill="#3bbcff" fill-opacity=".39"/>
+  <g fill="none" stroke-width="3">
+    <circle cx="173" cy="155" r="119" stroke="#0877b8"/>
+    <circle cx="307" cy="155" r="119" stroke="#ab7500"/>
+    <circle cx="240" cy="271" r="119" stroke="#c4303d"/>
+  </g>
+  <text x="75" y="53" font-size="27" text-anchor="middle" fill="#005b93" font-weight="700">M</text>
+  <text x="405" y="53" font-size="27" text-anchor="middle" fill="#765000" font-weight="700">C</text>
+  <text x="240" y="417" font-size="27" text-anchor="middle" fill="#a31f2a" font-weight="700">K</text>
+  <text x="240" y="26" font-size="18" text-anchor="middle" fill="#142f42" font-weight="700">M ∩ C</text><path d="M240 33V59" fill="none" stroke="#142f42" stroke-width="2" marker-end="url(#arr)"/>
+  <text x="125" y="141" font-size="21" text-anchor="middle" fill="#142f42" font-weight="700">R1</text>
+  <text x="125" y="162" font-size="17" text-anchor="middle" fill="#142f42" font-weight="600">100</text>
+  <text x="355" y="141" font-size="21" text-anchor="middle" fill="#142f42" font-weight="700">R2</text>
+  <text x="355" y="162" font-size="17" text-anchor="middle" fill="#142f42" font-weight="600">010</text>
+  <text x="240" y="318" font-size="21" text-anchor="middle" fill="#142f42" font-weight="700">R3</text>
+  <text x="240" y="339" font-size="17" text-anchor="middle" fill="#142f42" font-weight="600">001</text>
+  <text x="240" y="106" font-size="21" text-anchor="middle" fill="#142f42" font-weight="700">R4</text>
+  <text x="240" y="127" font-size="17" text-anchor="middle" fill="#142f42" font-weight="600">110</text>
+  <text x="169" y="225" font-size="21" text-anchor="middle" fill="#142f42" font-weight="700">R5</text>
+  <text x="169" y="246" font-size="17" text-anchor="middle" fill="#142f42" font-weight="600">101</text>
+  <text x="311" y="225" font-size="21" text-anchor="middle" fill="#142f42" font-weight="700">R6</text>
+  <text x="311" y="246" font-size="17" text-anchor="middle" fill="#142f42" font-weight="600">011</text>
+  <text x="240" y="185" font-size="21" text-anchor="middle" fill="#142f42" font-weight="700">R7</text>
+  <text x="240" y="206" font-size="17" text-anchor="middle" fill="#142f42" font-weight="600">111</text>
+  <text x="65" y="346" font-size="18" text-anchor="middle" fill="#142f42" font-weight="700">000</text>
+  <text x="65" y="366" font-size="16" text-anchor="middle" fill="#142f42" font-weight="700">exterior</text>
+  <path d="M296 334L321 360H360" fill="none" stroke="#142f42" stroke-width="1.8"/>
+  <circle cx="296" cy="334" r="3" fill="#142f42"/>
+  <text x="392" y="385" font-size="20" font-family="Georgia, serif" font-style="italic" text-anchor="middle" fill="#142f42" font-weight="600">Noumenon?</text>
+</g>
+</svg>

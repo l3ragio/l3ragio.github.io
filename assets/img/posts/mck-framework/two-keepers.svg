@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="616" viewBox="0 0 480 616" role="img" aria-labelledby="t d">
+<title id="t">One fitting in two keepers’ MCK sets</title>
+<desc id="d">M is blue, C yellow and K red. Solid circles belong to A, dashed circles to B. The point x is the same fitting in both views. It lies in C and K alone for A, region 6, and in all three sets for B, region 7.</desc>
+<rect width="480" height="616" fill="#fffdf8"/>
+<g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+  <path d="M37 24h48" stroke="#142f42" stroke-width="3.5"/>
+  <text x="142" y="31" font-size="21" fill="#142f42" font-weight="700">Keeper A</text>
+  <path d="M279 24h48" stroke="#142f42" stroke-width="3.5" stroke-dasharray="10 6"/>
+  <text x="383" y="31" font-size="21" fill="#142f42" font-weight="700">Keeper B</text>
+  <g stroke="none">
+    <circle id="C-A" cx="236" cy="157" r="110" fill="#ffdb05" fill-opacity="0.42"/>
+    <circle id="K-A" cx="184" cy="247" r="110" fill="#ff4b57" fill-opacity="0.26"/>
+    <circle id="M-A" cx="132" cy="157" r="110" fill="#3bbcff" fill-opacity="0.32"/>
+    <circle id="C-B" cx="348" cy="215" r="110" fill="#ffdb05" fill-opacity="0.42"/>
+    <circle id="K-B" cx="296" cy="305" r="110" fill="#ff4b57" fill-opacity="0.26"/>
+    <circle id="M-B" cx="244" cy="215" r="110" fill="#3bbcff" fill-opacity="0.32"/>
+  </g>
+  <g fill="none">
+    <circle cx="132" cy="157" r="110" stroke="#ffffff" stroke-width="5" stroke-opacity=".92"/>
+    <circle cx="132" cy="157" r="110" stroke="#0877b8" stroke-width="3"/>
+    <circle cx="236" cy="157" r="110" stroke="#ffffff" stroke-width="5" stroke-opacity=".92"/>
+    <circle cx="236" cy="157" r="110" stroke="#ab7500" stroke-width="3"/>
+    <circle cx="184" cy="247" r="110" stroke="#ffffff" stroke-width="5" stroke-opacity=".92"/>
+    <circle cx="184" cy="247" r="110" stroke="#c4303d" stroke-width="3"/>
+    <circle cx="244" cy="215" r="110" stroke="#ffffff" stroke-width="5.7" stroke-opacity=".92"/>
+    <circle cx="244" cy="215" r="110" stroke="#0877b8" stroke-width="3.4" stroke-dasharray="10 6"/>
+    <circle cx="348" cy="215" r="110" stroke="#ffffff" stroke-width="5.7" stroke-opacity=".92"/>
+    <circle cx="348" cy="215" r="110" stroke="#ab7500" stroke-width="3.4" stroke-dasharray="10 6"/>
+    <circle cx="296" cy="305" r="110" stroke="#ffffff" stroke-width="5.7" stroke-opacity=".92"/>
+    <circle cx="296" cy="305" r="110" stroke="#c4303d" stroke-width="3.4" stroke-dasharray="10 6"/>
+  </g>
+  <g stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">
+    <text x="74" y="134" font-size="27" fill="#005b93" font-weight="700">M</text><text x="91" y="139" font-size="17" fill="#005b93" font-weight="700">A</text>
+  </g>
+  <g stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">
+    <text x="237" y="87" font-size="27" fill="#765000" font-weight="700">C</text><text x="254" y="92" font-size="17" fill="#765000" font-weight="700">A</text>
+  </g>
+  <g stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">
+    <text x="125" y="308" font-size="27" fill="#a31f2a" font-weight="700">K</text><text x="142" y="313" font-size="17" fill="#a31f2a" font-weight="700">A</text>
+  </g>
+  <g stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">
+    <text x="182" y="194" font-size="27" fill="#005b93" font-weight="700">M</text><text x="199" y="199" font-size="17" fill="#005b93" font-weight="700">B</text>
+  </g>
+  <g stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">
+    <text x="395" y="191" font-size="27" fill="#765000" font-weight="700">C</text><text x="412" y="196" font-size="17" fill="#765000" font-weight="700">B</text>
+  </g>
+  <g stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">
+    <text x="290" y="374" font-size="27" fill="#a31f2a" font-weight="700">K</text><text x="307" y="379" font-size="17" fill="#a31f2a" font-weight="700">B</text>
+  </g>
+  <circle id="fitting" cx="266" cy="231" r="17" stroke="#fff" stroke-width="2.5" fill="#142f42"/>
+  <text x="266" y="238" font-family="Georgia, serif" font-style="italic" font-size="27" fill="#ffffff">x</text>
+  <path d="M20 431H460 M240 449V601" stroke="#b3bfbe" stroke-width="1.5"/>
+  <g transform="translate(51 434) scale(.38)">
+    <g stroke="none">
+    <circle cx="236" cy="157" r="110" fill="#ffdb05" fill-opacity="0.51"/>
+    <circle cx="184" cy="247" r="110" fill="#ff4b57" fill-opacity="0.35"/>
+    <circle cx="132" cy="157" r="110" fill="#3bbcff" fill-opacity="0.41"/>
+  </g>
+  <g fill="none">
+    <circle cx="132" cy="157" r="110" stroke="#ffffff" stroke-width="8" stroke-opacity=".92"/>
+    <circle cx="132" cy="157" r="110" stroke="#0877b8" stroke-width="5.5"/>
+    <circle cx="236" cy="157" r="110" stroke="#ffffff" stroke-width="8" stroke-opacity=".92"/>
+    <circle cx="236" cy="157" r="110" stroke="#ab7500" stroke-width="5.5"/>
+    <circle cx="184" cy="247" r="110" stroke="#ffffff" stroke-width="8" stroke-opacity=".92"/>
+    <circle cx="184" cy="247" r="110" stroke="#c4303d" stroke-width="5.5"/>
+  </g>
+    <circle cx="266" cy="231" r="13" fill="#142f42" stroke="#fff" stroke-width="4"/>
+  </g>
+  <text x="121" y="597" font-size="22" fill="#142f42" font-weight="700">A   ·   R6   (011)</text>
+  <g transform="translate(246 412) scale(.38)">
+    <g stroke="none">
+    <circle cx="348" cy="215" r="110" fill="#ffdb05" fill-opacity="0.51"/>
+    <circle cx="296" cy="305" r="110" fill="#ff4b57" fill-opacity="0.35"/>
+    <circle cx="244" cy="215" r="110" fill="#3bbcff" fill-opacity="0.41"/>
+  </g>
+  <g fill="none">
+    <circle cx="244" cy="215" r="110" stroke="#ffffff" stroke-width="8" stroke-opacity=".92"/>
+    <circle cx="244" cy="215" r="110" stroke="#0877b8" stroke-width="5.5" stroke-dasharray="14 9"/>
+    <circle cx="348" cy="215" r="110" stroke="#ffffff" stroke-width="8" stroke-opacity=".92"/>
+    <circle cx="348" cy="215" r="110" stroke="#ab7500" stroke-width="5.5" stroke-dasharray="14 9"/>
+    <circle cx="296" cy="305" r="110" stroke="#ffffff" stroke-width="8" stroke-opacity=".92"/>
+    <circle cx="296" cy="305" r="110" stroke="#c4303d" stroke-width="5.5" stroke-dasharray="14 9"/>
+  </g>
+    <circle cx="266" cy="231" r="13" fill="#142f42" stroke="#fff" stroke-width="4"/>
+  </g>
+  <text x="357" y="597" font-size="22" fill="#142f42" font-weight="700">B   ·   R7   (111)</text>
+</g>
+</svg>
