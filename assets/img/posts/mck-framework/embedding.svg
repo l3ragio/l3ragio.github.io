@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="358" viewBox="0 0 480 358" role="img" aria-labelledby="t d">
+<title id="t">What survives a projection?</title>
+<desc id="d">Two R4 entries for different tunnels have vectors (0, 1) and (1, 1). The projection keeps only the second coordinate. Both points become 1 and the tunnel cannot be recovered.</desc>
+<defs><marker id="embedding-405968" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto" viewBox="0 0 7 6"><path d="M0 0L6 3L0 6Z" fill="#405968"/></marker>
+<marker id="embedding-005b93" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto" viewBox="0 0 7 6"><path d="M0 0L6 3L0 6Z" fill="#005b93"/></marker></defs>
+<rect width="480" height="358" fill="#fffdf8"/>
+<g font-family="Arial, Helvetica, sans-serif" stroke-linejoin="round">
+  <rect x="24" y="16" width="184" height="54" rx="8" fill="#b9dbaf" stroke="#245e50" stroke-width="1.8"/>
+  <text x="69" y="50" font-size="22" fill="#142f42" font-weight="700" text-anchor="middle" font-family="Consolas, Menlo, monospace">010</text>
+  <path d="M103 27v32" fill="none" stroke="#245e50" stroke-width="1.3"/>
+  <text x="153" y="50" font-size="22" fill="#142f42" font-weight="700" text-anchor="middle">West</text>
+  <text x="116" y="94" font-size="18" fill="#245e50" font-weight="600" text-anchor="middle">Region 4</text>
+  <path d="M116 104V132" fill="none" stroke="#405968" stroke-width="2" marker-end="url(#embedding-405968)"/>
+  <text x="52" y="168" font-size="32" fill="#405968" font-weight="400" text-anchor="middle">(</text>
+  <text x="180" y="168" font-size="32" fill="#405968" font-weight="400" text-anchor="middle">)</text>
+  <text x="90" y="166" font-size="26" fill="#142f42" font-weight="700" text-anchor="middle" font-family="Consolas, Menlo, monospace">0</text>
+  <text x="114" y="166" font-size="22" fill="#142f42" font-weight="600" text-anchor="middle">,</text>
+  <circle cx="142" cy="158" r="20" fill="#bbe6ff" stroke="#005b93" stroke-width="1.8"/>
+  <text x="142" y="166" font-size="25" fill="#142f42" font-weight="700" text-anchor="middle" font-family="Consolas, Menlo, monospace">1</text>
+  <rect x="272" y="16" width="184" height="54" rx="8" fill="#b9dbaf" stroke="#245e50" stroke-width="1.8"/>
+  <text x="317" y="50" font-size="22" fill="#142f42" font-weight="700" text-anchor="middle" font-family="Consolas, Menlo, monospace">001</text>
+  <path d="M351 27v32" fill="none" stroke="#245e50" stroke-width="1.3"/>
+  <text x="401" y="50" font-size="22" fill="#142f42" font-weight="700" text-anchor="middle">East</text>
+  <text x="364" y="94" font-size="18" fill="#245e50" font-weight="600" text-anchor="middle">Region 4</text>
+  <path d="M364 104V132" fill="none" stroke="#405968" stroke-width="2" marker-end="url(#embedding-405968)"/>
+  <text x="300" y="168" font-size="32" fill="#405968" font-weight="400" text-anchor="middle">(</text>
+  <text x="428" y="168" font-size="32" fill="#405968" font-weight="400" text-anchor="middle">)</text>
+  <text x="338" y="166" font-size="26" fill="#142f42" font-weight="700" text-anchor="middle" font-family="Consolas, Menlo, monospace">1</text>
+  <text x="362" y="166" font-size="22" fill="#142f42" font-weight="600" text-anchor="middle">,</text>
+  <circle cx="390" cy="158" r="20" fill="#bbe6ff" stroke="#005b93" stroke-width="1.8"/>
+  <text x="390" y="166" font-size="25" fill="#142f42" font-weight="700" text-anchor="middle" font-family="Consolas, Menlo, monospace">1</text>
+  <path d="M142 179C142 202 166 221 207 221" fill="none" stroke="#005b93" stroke-width="2.4" marker-end="url(#embedding-005b93)"/>
+  <path d="M390 179C390 202 366 221 273 221" fill="none" stroke="#005b93" stroke-width="2.4" marker-end="url(#embedding-005b93)"/>
+  <circle cx="240" cy="221" r="28" fill="#bbe6ff" stroke="#005b93" stroke-width="2"/>
+  <text x="240" y="230" font-size="27" fill="#142f42" font-weight="700" text-anchor="middle" font-family="Consolas, Menlo, monospace">1</text>
+  <text x="240" y="277" font-size="18" fill="#405968" font-weight="600" text-anchor="middle">Keep only the second coordinate</text>
+  <path d="M20 285H460" fill="none" stroke="#aabec3" stroke-width="1.3"/>
+  <text x="129" y="316" font-size="18" fill="#405968" font-weight="600" text-anchor="middle">Which region?</text>
+  <text x="351" y="316" font-size="18" fill="#405968" font-weight="600" text-anchor="middle">Which tunnel?</text>
+  <text x="129" y="341" font-size="22" fill="#245e50" font-weight="700" text-anchor="middle">R4</text>
+  <text x="351" y="341" font-size="22" fill="#142f42" font-weight="700" text-anchor="middle">Undetermined</text>
+  <path d="M240 300V342" fill="none" stroke="#aabec3" stroke-width="1.4"/>
+</g>
+</svg>

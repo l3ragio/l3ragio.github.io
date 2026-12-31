@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="628" viewBox="0 0 480 628" role="img" aria-labelledby="t d">
+<title id="t">Semantic mining. Can a second pair reuse the first arrow?</title>
+<desc id="d">Two invented maps. For words, train to trains and lamp to lamps both move two units right. For sentences, The train stops to The trains stop also moves two units right in its own space. The lamps glow lies one unit above the prediction from The lamp glows. The bottom offset fails.</desc>
+<defs>
+<marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto" viewBox="0 0 7 6"><path d="M0 0L6 3L0 6Z" fill="#08716a"/></marker>
+<marker id="miss" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto" viewBox="0 0 7 6"><path d="M0 0L6 3L0 6Z" fill="#ad3b31"/></marker>
+</defs>
+<rect width="480" height="628" rx="14" fill="#fffdf8"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#142f42" font-size="20" text-anchor="middle">
+<g font-weight="700" text-anchor="start">
+<text x="20" y="33" fill="#005b93" font-size="21">A  ·  Words</text>
+<text x="20" y="310" fill="#005b93" font-size="21">B  ·  Sentences</text>
+</g>
+<g text-anchor="end" font-size="18" fill="#405968"><text x="460" y="33">Word2Vec illustration</text><text x="460" y="310">Sent2Vec illustration</text></g>
+<path d="M20 50H460M20 269H460M20 327H460" stroke="#afc7c7" stroke-width="1.4"/>
+<path d="M158 86V208 M240 86V208 M322 86V208 M158 369V559 M240 369V559 M322 369V559 M158 467H322" stroke="#ccdad7" stroke-width="1.6" stroke-dasharray="4 5" fill="none"/>
+<g stroke="#08716a" fill="none" stroke-width="3" marker-end="url(#arrow)">
+<path d="M163 106H312"/><path d="M163 188H312"/><path d="M163 385H312"/>
+</g>
+<g fill="#08716a" font-size="18" font-weight="700">
+<text x="240" y="92">(+2, 0)</text><text x="240" y="174">(+2, 0)</text><text x="240" y="371">(+2, 0)</text>
+<circle cx="158" cy="106" r="6"/><circle cx="322" cy="106" r="6"/><circle cx="158" cy="188" r="6"/><circle cx="322" cy="188" r="6"/><circle cx="158" cy="385" r="6"/><circle cx="322" cy="385" r="6"/><circle cx="158" cy="549" r="6"/>
+</g>
+<g font-weight="600">
+<text x="108" y="112">train</text><text x="373" y="112">trains</text>
+<text x="108" y="194">lamp</text><text x="373" y="194">lamps</text>
+<text x="240" y="242" fill="#08645a">The same offset works twice.</text>
+</g>
+<g font-size="19">
+<text x="81" y="381">The train</text><text x="81" y="404">stops.</text>
+<text x="398" y="381">The trains</text><text x="398" y="404">stop.</text>
+<text x="81" y="544">The lamp</text><text x="81" y="567">glows.</text>
+<text x="398" y="462">The lamps</text><text x="398" y="485">glow.</text>
+</g>
+<path d="M165 549H311" stroke="#08716a" stroke-width="2.7" stroke-dasharray="7 5" marker-end="url(#arrow)"/>
+<path d="M163 546L313 471" stroke="#ad3b31" stroke-width="3" marker-end="url(#miss)"/>
+<path d="M322 475V539" stroke="#ad3b31" stroke-width="2" stroke-dasharray="3 4"/>
+<circle cx="322" cy="467" r="6" fill="#ad3b31"/>
+<circle cx="322" cy="549" r="7" fill="#fffdf8" stroke="#08716a" stroke-width="2.5"/>
+<text x="204" y="497" font-size="18" fill="#ad3b31" font-weight="700">(+2, +1)</text>
+<text x="398" y="555" font-size="18" fill="#08645a">prediction</text>
+<text x="240" y="600" font-size="20" fill="#9d372b" font-weight="700">The prediction misses by one unit.</text>
+</g></svg>

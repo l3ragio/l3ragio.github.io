@@ -1,0 +1,17 @@
+{% case include.kind %}
+  {% when "attention" %}
+    {% assign caption = "Which decoder is ready?" %}
+<script defer src="{{ '/assets/js/mck-framework.js' | relative_url }}"></script>
+  {% when "graph" %}
+    {% assign caption = "Change the signal book" %}
+  {% when "strips" %}
+    {% assign caption = "What can the workshop supply?" %}
+  {% when "weight" %}
+    {% assign caption = "Test the two readers" %}
+{% endcase %}
+<section class="lab" data-mck="{{ include.kind }}" aria-labelledby="mck-{{ include.kind }}">
+  <p class="lab-title" id="mck-{{ include.kind }}">{{ caption }}</p>
+  <div data-controls hidden></div>
+  <div aria-live="polite" aria-atomic="true" data-answer></div>
+  <noscript>The case above gives the starting result. To vary the inputs, enable JavaScript.</noscript>
+</section>
