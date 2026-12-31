@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="696" height="596" viewBox="0 0 696 596" role="img" aria-labelledby="bankTitle bankDescription">
+<title id="bankTitle">One notch on a moving boat</title>
+<desc id="bankDescription">At the splash the stern is at ten metres, level with a red door, and the notch at twelve. The stern moves to seventeen and the notch to nineteen. Both diagrams measure from the same bridge. The sword’s subsequent motion is unknown.</desc>
+<style>
+text{font:25px "Segoe UI",Arial,sans-serif;fill:#17394a}
+.title{font:29px Georgia,serif}
+.small{font:22.5px "Segoe UI",Arial,sans-serif;letter-spacing:.025em}
+.tag{font:bold 20px "Segoe UI",Arial,sans-serif;letter-spacing:.095em}
+.rust{fill:#913d20} .sea{fill:#155f65}
+.center{text-anchor:middle}.end{text-anchor:end}
+</style>
+<rect width="696" height="596" fill="#fcfaf5"/>
+<defs>
+ <g id="hull">
+   <path d="M0-28H104Q137-28 152 0Q137 28 104 28H0Z" fill="#194358"/>
+   <path d="M8-20H102Q128-20 141 0Q128 20 102 20H8Z" stroke="#ecd5ad" stroke-width="2" fill="none"/>
+   <path d="M32-20V20M99-20V20M125-17V17" stroke="#ecd5ad" stroke-width="4"/>
+   <path d="M42-30L52-17 62-30" fill="#e2ece9" stroke="#e2ece9" stroke-width="3"/>
+   <path d="M42-29L52-16 62-29" fill="none" stroke="#a53e1e" stroke-width="5"/>
+ </g>
+ <g id="pier" fill="none" stroke="#17394a" stroke-width="3"><path d="M-16 0V133M16 0V133M-22 0H22V13H-22ZM-22 120H22V133H-22Z" fill="#daceb0"/><path d="M-8 22V109M8 22V109" stroke-width="1.5"/></g>
+ <g id="door"><path d="M-28 0V-15L0-33 28-15V0Z" fill="#e2d9c4" stroke="#17394a" stroke-width="2.6"/><path d="M-8 0V-19H8V0Z" fill="#a43d22"/></g>
+ <g id="bank"><path d="M24 0H670V133H24Z" fill="#e2ece9"/><path d="M24 0H670M24 133H670" stroke="#155f65" stroke-width="2"/>
+ <use href="#pier" x="66"/><use href="#door" x="326"/>
+ <path stroke="#155f65" stroke-width="2" d="M125 86h51m-12-9 12 9-12 9m-35-43h29m62 28h20m-51-17h11m67 40h29m-115 8h9" fill="none"/>
+ </g>
+</defs>
+<text x="26" y="32" class="tag">BANK POSITION</text>
+<text x="659" y="32" class="small end">metres downstream</text>
+<path d="M66 66H638" stroke="#17394a" stroke-width="2.4"/>
+<path d="M66 66v-12m26 12v-7m26 7v-7m26 7v-7m26 7v-7m26 7v-12m26 12v-7m26 7v-7m26 7v-7m26 7v-7m26 7v-12m26 12v-7m26 7v-12m26 12v-7m26 7v-7m26 7v-12m26 12v-7m26 7v-12m26 12v-7m26 7v-12m26 12v-12m26 12v-7m26 7v-7" stroke="#17394a" stroke-width="2.3" fill="none"/>
+<g class="center">
+ <text x="66" y="96">0</text><text x="196" y="96">5</text><text x="326" y="96">10</text><text x="378" y="96" class="rust">12</text><text x="456" y="96">15</text><text x="508" y="96">17</text><text x="560" y="96" class="rust">19</text>
+</g>
+<text x="66" y="123" class="small center">Bridge</text><text x="26" y="153" class="title">At the splash</text>
+<text x="326" y="144" class="small center rust">Red door</text>
+<g transform="translate(0 196)"><use href="#bank"/><use href="#hull" transform="translate(326 73)"/></g>
+<g transform="translate(0 413)"><use href="#bank"/><use href="#hull" transform="translate(508 73)"/></g>
+<path d="M378 103V240M378 275V550M560 400V460" stroke="#903a1e" stroke-width="2.2" fill="none" stroke-dasharray="5 6"/>
+<path d="M326 195V239M508 412V455" stroke="#163b4b" stroke-width="2" stroke-dasharray="4 4"/>
+<text x="249" y="234" class="small">Stern</text>
+<path d="M310 230H326" stroke="#163b4b" stroke-width="2"/>
+<text x="398" y="228" class="small rust">Notch</text>
+<path d="M378 271V289M362 303a16 6 0 1 0 32 0a16 6 0 1 0-32 0M351 303a27 12 0 1 0 54 0a27 12 0 1 0-54 0" fill="none" stroke="#89361a" stroke-width="2.3"/>
+<text x="26" y="387" class="title">When the boat stops</text>
+<path d="M378 372H560m-11-8 11 8-11 8M378 364v16" fill="none" stroke="#89361a" stroke-width="2.8"/>
+<text x="471" y="360" class="small center rust">7 m</text>
+<text x="580" y="441" class="small rust">Notch</text>
+<circle cx="378" cy="520" r="9" stroke="#903a1e" stroke-width="3" fill="#fcfaf5"/>
+<path d="M378 528V551m182-62v62" stroke="#903a1e" stroke-dasharray="5 4" stroke-width="2"/>
+<text x="366" y="579" class="small end">Entry at 12 m</text>
+<text x="568" y="579" class="small center">Dive at 19 m</text>
+</svg>
