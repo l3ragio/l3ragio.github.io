@@ -136,6 +136,11 @@ layout: page
     <em>{{ p.title }}</em>. {{ p.publication_type }}, Zenodo.
     <a href="https://doi.org/{{ p.version_doi }}">https://doi.org/{{ p.version_doi }}</a>
   </p>
+  {%- assign citation_path = '/research/citations/' | append: p.zenodo_record | append: '/CITATION.cff' -%}
+  {%- assign citation_download = site.static_files | where: 'path', citation_path | first -%}
+  {% if citation_download %}
+  <p><a href="{{ citation_path | relative_url }}" download>Download CITATION.cff for version {{ p.version }}</a></p>
+  {% endif %}
   <div class="pub-citation">
     <pre><code>{{ p.bibtex | escape }}</code></pre>
   </div>
