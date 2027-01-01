@@ -9,6 +9,10 @@ authors:
 authors_display:
 - Davide Bragetti
 - Silvio Micali
+contributors_display:
+- Cas Cremers
+- Carmelo Asaro
+- Giuseppe Francesco Italiano
 publication_type: Preprint
 zenodo_type: preprint
 publication_date: '2026-12-15'
@@ -41,12 +45,6 @@ pdf:
   zenodo_file: FINAL_PUBLIC_MANUSCRIPT.pdf
   zenodo_url: https://zenodo.org/records/25245284/files/FINAL_PUBLIC_MANUSCRIPT.pdf?download=1
 versions:
-- record: 24470587
-  doi: 10.5281/zenodo.24470587
-  version: '1.0'
-  date: '2026-11-23'
-  access: open
-  title: null
 - record: 25245284
   doi: 10.5281/zenodo.25245284
   version: '1.1'
@@ -58,5 +56,5 @@ bibtex: "@misc{bragetti2026verification,\n  title = {Verification Policies under
 research_line: MCK Properties
 project: /research/mck-properties/
 alphaxiv: https://www.alphaxiv.org/abs/2611.verification-policies-semantic-decoding-mck
-last_modified_at: '2026-12-15T16:03:27+00:00'
+last_modified_at: '2027-01-01T17:44:07+00:00'
 ---

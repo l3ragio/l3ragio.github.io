@@ -79,6 +79,11 @@ layout: page
     <dt>Type</dt>
     <dd>{{ p.publication_type }}, deposited on Zenodo.{% if p.zenodo_type == "preprint" or p.zenodo_type == "workingpaper" or p.zenodo_type == "report" %} Not a peer-reviewed journal or conference publication.{% endif %}</dd>
 
+    {% if p.contributors_display %}
+    <dt>Non-author contributors</dt>
+    <dd>{{ p.contributors_display | join: "; " | escape }}</dd>
+    {% endif %}
+
     <dt>This version</dt>
     <dd>
       {{ p.publication_date | date: "%-d %B %Y" }}{% if p.version %} &middot; version {{ p.version }}{% endif %}
