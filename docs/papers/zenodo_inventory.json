@@ -1197,13 +1197,18 @@
         "Micali, Silvio"
       ],
       "type": "Preprint",
+      "contributors_display": [
+        "Cas Cremers",
+        "Carmelo Asaro",
+        "Giuseppe Francesco Italiano"
+      ],
       "concept_record": 24470586,
       "concept_doi": "10.5281/zenodo.24470586",
       "preferred_record": 25245284,
       "preferred_doi": "10.5281/zenodo.25245284",
       "preferred_version": "1.1",
       "publication_date": "2026-12-15",
-      "first_published": "2026-12-15",
+      "first_published": "2026-11-23",
       "deposited": "2026-12-15",
       "license": "cc-by-4.0",
       "keywords": [

@@ -389,6 +389,13 @@ def build(write: bool) -> int:
                 "title": vm.get("title") if vm.get("title") != title else None,
             })
         first_date = min(v["date"] for v in version_list if v["date"])
+        # A withdrawn edition can predate the first version still available.
+        if src.get("first_published"):
+            original = datetime.strptime(str(src["first_published"]), "%Y-%m-%d").date().isoformat()
+            if original > first_date:
+                problems.append(f"{slug}: first_published is later than the earliest Zenodo publication")
+            else:
+                first_date = original
         pub_date = m["publication_date"]
         year, month = pub_date[:4], (pub_date[5:7] if len(pub_date) >= 7 else None)
         cdoi = pref.get("conceptdoi") or concept_doi(concept)
