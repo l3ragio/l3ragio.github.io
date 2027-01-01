@@ -6,10 +6,10 @@ categories: [formal-methods]
 tags: [hope, agency, temporal-logic, science, theology]
 description: "Will a gap ever open in the cloud long enough for us to ask again? A girl in the Alps is saving a blue pencil for the answer."
 image:
-  path: /assets/img/posts/before-we-know-the-answer/hero.jpg
+  path: /assets/img/posts/before-we-know-the-answer/a-minute-to-ask.jpg
   width: 1200
   height: 630
-  alt: "A keeper lifts a white flag towards a figure in a distant window as a bank of cloud opens between the two stations."
+  alt: "A girl with a blue pencil in her open notebook and her aunt look through a gap in the clouds towards a figure in a lit window across the valley."
 ---
 
 *Why Hope Precedes the Scientific Method*
