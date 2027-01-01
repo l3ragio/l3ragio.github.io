@@ -1,9 +1,10 @@
 ---
 title: "Before We Know the Answer"
 date: 2026-12-31T17:35:00+01:00
+last_modified_at: 2027-01-01T11:54:00+01:00
 categories: [formal-methods]
 tags: [hope, agency, temporal-logic, science, theology]
-description: "The pass may be closed. What I want back is the chance to ask someone who can see it."
+description: "Will a gap ever open in the cloud long enough for us to ask again? A girl in the Alps is saving a blue pencil for the answer."
 image:
   path: /assets/img/posts/before-we-know-the-answer/hero.jpg
   width: 1200
@@ -13,31 +14,67 @@ image:
 
 *Why Hope Precedes the Scientific Method*
 
-What is the most fundamental thing an agent can hope for?
+A girl at a village school has drawn the leaves and buds of some gentians that grow across the valley. She’s keeping a blue pencil in the fold of her exercise book for the first flower.
 
-Picture a woman on an Alpine ridge with a white flag. When she raises it, the keeper on the other side of the valley looks up the road and signals whether anyone can get through the pass. A traveller beside her wants to get home tonight.
+“Will a gentian ever open there?”
 
-For the last three hours neither keeper has been able to see the other.
+One of her aunts keeps watch on the ridge above the school. The other works at the station across the valley. She can lean out of her window and count all six buds on the ledge.
 
-Imagine the cloud beginning to break. At first she sees a patch of hillside. Then the roof. Then the window. A hand appears at the glass.
+The sisters have taught the children a little flag code. A white flag asks, “What can you see on the ledge?” Blue means “I can see a gentian in flower.” Yellow means “Only buds so far.”
+
+Yesterday the answer came back in yellow. Then the cloud came down.
+
+The child walks up to the lookout. For three hours she sits beside her aunt, turning the pencil between her fingers. Then she asks a different question.
+
+**“Will a gap ever open in the cloud long enough for us to ask again?”**
+
+She writes both questions in her exercise book. Beside each one she leaves room for a date.
+
+Picture the cloud beginning to break. First a patch of hillside. Then the roof. Then the window. A hand appears at the glass.
 
 Stop there, before anyone has answered.
 
-**Something she hoped for has already happened.**
+## What came back when the cloud lifted?
 
-## What came back when the fog lifted?
+The sisters need a full minute to exchange the question and either reply. Give them exactly that. Both are at their posts, flags within reach, with a clear view of each other’s windows.
 
-The pass might have been open all morning. It might be buried under six feet of snow. For the first time in hours she has a way to ask and get an answer she can use.
+Her aunt could send the signal straight away. The girl wants to try it herself. They spend the minute practising indoors, out of sight of the far station. The cloud drifts back.
 
-I call this the **Fundamental Hope Property**. Here is the thought in the form in which I want to study it.
+Did the girl get anything she hoped for?
+
+Two things can open in this story. A gentian on the ledge and a gap in the cloud.
+
+The girl had a whole minute in which she could ask again and either answer could reach her. Her blue pencil is still in her book.
+
+That minute is an instance of what I call the **Fundamental Hope Property**. Here’s the thought in the form in which I want to study it.
 
 > Sooner or later, a state will be reached from which it will once again be possible to reach finite confirmations associated with the agent's feedback functions.
 
-Suppose the gap in the cloud lasts one minute. That’s enough time to exchange signals. The keeper might spend the whole minute deciding whether to call.
+When did it happen? When could I know it had happened?
 
-The log lies open on the table. Yesterday at four the pass was clear. If the keeper adds a line today, she has to be able to tell which question the reply belongs to. The traveller wants to set out now.
+Give the sisters two clocks that agree. Each records when she’s ready to signal and when she can see the other window. For now, give me accurate entries. Over supper I lay the logs side by side. There it is, in two different hands.
 
-What if the fog never lifts? Imagine a valley where, however long the fog has lasted, the wind can still open a gap wide enough and long enough for the keepers to exchange signals. We also allow a future in which the air never stirs again and the fog never lifts. In our story the opening actually comes.
+*11:17 to 11:18. Clear all the way across. Flags ready.*
+
+The cloud covers the window again at 11:18. The girl had her chance at 11:17. I learnt about it over supper. A week later I can still put my finger on that minute.
+
+## How long is “not yet”?
+
+Go back to the child while she’s still waiting. I offer to write a slightly different question in her exercise book. “Will we get a chance to ask again by noon?” At twelve, with both logs in front of me, I can settle that one either way.
+
+“Why noon?” she asks. “What happens at one minute past?”
+
+For now let the stations stay staffed and equipped indefinitely. However long the cloud has lasted, the wind can still open a gap. We also allow the cloud to hang there for ever.
+
+Hand me the log at any point in the wait. I can carry on writing “cloud” for ever. Or the next line can record a clear minute with both keepers ready. The pages you gave me fit both stories.
+
+In the story where the fog lasts for ever, the answer is *no*. On which page could I first have known it?
+
+Whenever the girl gets her chance, I can hand you the log up to the end of that minute. She can put a date beside *yes*. Whatever I write on the following pages, that answer stands. Every *yes* has a finite witness. In temporal logic we call this *cosafety*.
+
+When every *no* has a finite witness too, we call the property *clopen*. “By noon?” works that way. “Ever?” can leave me turning the pages for the rest of my life.
+
+We can specify the length of the exchange and leave the date blank.
 
 ## One charge
 
@@ -54,9 +91,19 @@ Take away the spare part. This time the van does arrive. The driver puts a worki
 
 The radio has enough charge for one call. She can reach a doctor. She can get a weather report. If the doctor needs that forecast before advising her, which call does she make?
 
-One line in the log says the teacher tried to get through yesterday on the old radio and failed. Suppose someone adds, “She will never get through.” One successful call would settle that second claim. Yesterday’s failure stays on the page.
+One entry in the school log says the teacher tried to get through yesterday and failed. This morning, after the storm, she writes, *Will a doctor ever answer one of our calls?*
 
-I want to know when we have any business writing the second line. If every finite history we allow still admits a future in which she gets through, a claim of permanent incapacity can always be overturned. In temporal logic we call this *coliveness*. A choice about which futures to allow can carry quite a lot of weight. Who has the keys to the van?
+A doctor who answers on Thursday gives her a date to write beside it. Yesterday’s failure stays on the page.
+
+Suppose that, however many times we try, the van can still bring another battery and a doctor can still answer. I can enter every one of the teacher’s failures in ink. What entitles me to write “She will never get through”?
+
+To write “She will never get through” I’d have to rule out quite a few things other people could do for her. They could teach her how to repair the set. They could bring her a battery. They could answer.
+
+The claim that she’ll never get through stays open to refutation after every finite history we allow here. We call that *coliveness*.
+
+I wonder how often, in writing down a property of an agent, I’ve smuggled in a property of the village.
+
+Who has the keys to the van?
 
 ## When the boat moves
 
@@ -90,13 +137,17 @@ I think of the man in the boat. Next time he might ask a friend to watch from th
 
 ## The answer I wanted
 
-Imagine a receiver with a green lamp for “pass open” and a red one for “pass closed”. I’ve predicted green. I’ve even arranged for a little counter to go up by one whenever green appears. The lamp sticks on green. For a year the counter never misses a beat.
+I want to see the girl use her blue pencil. I build a receiver with a blue lamp for the blue flag and a yellow one for the yellow flag. A counter gives me a point every time I take a reading and get blue. The lamp sticks on blue. I finish the year with a perfect score.
 
-How much would you pay for a reading before setting out on foot?
+How much would you pay for the next reading?
 
-An agent’s feedback function tells us what counts as success for a given purpose. One counter could reward every verdict in my favour. Another could reward each answer that passes an independent check against the road conditions.
+An agent’s feedback function tells us what counts as success for a given purpose. One counter could reward every verdict in my favour. Another could reward each fresh report that passes an independent check against what grew on the ledge.
 
-Suppose snow blocks the road. A false green light scores only on the first counter. A reliable warning scores only on the second, once checked. Which reading would I want the traveller to act on?
+The keeper raises her yellow flag. My instrument gives me blue and I collect my point.
+
+My colleague walks round the valley. She gets the six tightly furled buds on the ledge and the yellow flag at the window into a single photograph. She brings it back to school.
+
+I’d like to give my colleague a point. Where on my instrument have I allowed for that?
 
 ## Who started the clock?
 
@@ -135,29 +186,35 @@ Who gets the afternoon?
 
 ## God + Chaos, or Chaos + God?
 
-Go back to the mountain. Put the traveller downstairs in the inn just below the lookout. The innkeeper’s daughter runs in with a message. “Stay here. The pass is closed.”
+Go back to the mountain. The child has taken her drawing down to the inn just below the lookout. The innkeeper’s daughter runs in with a message. “A gentian has opened.”
 
-In one version of the story the storm has torn down the flagpole and smashed the lookout window. The girl has walked up from the lower bend where she saw a fresh fall of rock across the road. In the middle of all this disorder somebody has found a way to get the truth through.
+In one version the storm has torn down the flagpole and smashed the lookout window. The innkeeper’s daughter has walked round the head of the valley. She’s brought back a drawing of the flower, made on the ledge in the margin of her father’s bill book. In the middle of all this disorder somebody has found a way to get the truth through.
 
-In another version the line of sight is perfect. The keeper across the valley has signalled that the pass is open. The innkeeper wants another night’s rent. He has taken the slip of paper from the lookout, torn it up and sent his daughter in with a lie.
+In another version the line of sight is perfect. The keeper across the valley has raised the yellow flag. The innkeeper has six empty rooms and a party of painters waiting in the village for news of the first flower. He tears up the slip from the lookout and gives his daughter four words to learn by heart.
 
-Take the same six words in the traveller’s notebook. How much of either story could I work out from those words alone? I’d like to ask the girl where she’s been. I’d like to see the bend.
+Take the same four words in the child’s notebook. How much of either story could I work out from those words alone? I’d like to ask the innkeeper’s daughter where she’s been. I’d like to see the margin of the bill book.
 
-In thinking about this question I kept coming back to the contrast between two ways someone can step in. A girl can carry the truth when almost everything has broken down. Her father can intercept it when everything else is working beautifully. I can repair every window in the valley and still have a problem at the inn.
+The innkeeper’s daughter can carry the truth when almost everything has broken down. Her father can intercept it when everything else is working beautifully. I can repair every window in the valley and still have a problem at the inn.
+
+Suppose I go up a week later and find the ledge bright blue. What would that tell me about the afternoon the girl ran into the inn?
 
 Here’s one way I can read those two sums. I use the plus sign to join two thoughts. The one I put first is the one I start from when I try to explain the other.
 
 With *Chaos + God* I start among the broken things. What surprises me is the arrival of help. I might first learn to speak of God by trying to say whom to thank for the girl’s long walk.
 
-With *God + Chaos* I start from the goodness that makes it worth asking what happened on the road. Now the ease with which a lie can travel is a problem I owe some account of. A good world ought to be a place where the traveller can discover that he’s being deceived. How long might he have to wait? What if his only witness leaves? What of those travellers who die before help comes?
+With *God + Chaos* I start from the goodness that makes it worth asking what happened on the ledge. Now the ease with which a lie can travel is a problem I owe some account of. If I think the child deserves a chance to discover the deception, what claim does that give her on me? I know the way to the ledge. I have the afternoon free.
 
-I could begin with either thought on the very same afternoon. Both ways of looking at it might agree down to the last entry in the keeper’s book. Calling the girl back could settle where she walked. I can’t think of a question about her route that could decide what ultimately makes it possible for two people to tell each other the truth.
+I could begin with either thought on the very same afternoon. Both ways of looking at it might agree down to the last entry in the keeper’s book. Asking the innkeeper’s daughter to show me the route might settle where she walked. I can’t think of a question about her route that could decide what ultimately makes it possible for two people to tell each other the truth.
 
 ## The miracle of a second chance
 
-What are the chances that we can try again? Give us one replacement clock. We try to fit it today. Our chance of success is one in three. A failed attempt breaks the only mounting point.
+Give me a replacement clock. My chance of fitting it is one in three. How much does that tell you about the chance that we’ll ever get to try the experiment again?
 
-Now give us a reusable mounting point and a fresh clock each day. We try every morning until we succeed. Each time, given all our failures so far, the chance is still one in three. The chance of still waiting after three tries is eight in twenty-seven. In this example we’ll almost surely succeed eventually. We could miss any date we put in the diary.
+Ask me what happens to the screw if I get it wrong.
+
+Give us a reusable mounting point and a fresh clock each day. We try every morning until we succeed. After any number of failures our chance on the next try is still one in three. The chance of still waiting after three tries is eight in twenty-seven.
+
+Pick any date you like. There’s a positive chance of missing it. Let the number of tries grow without bound and the probability of still waiting tends to zero. The history in which every attempt fails is possible in this model and has probability zero.
 
 Where did we get a mounting point we can use again?
 
@@ -175,11 +232,19 @@ I can thank God for her idea as I watch her connect the clock. Can I still thank
 
 I could believe the cloud will lift and give away my flag. I could keep the flag ready for a colleague at a moment when I feel very little hope myself.
 
-When I say that God comes first, the word that asks most of me is *first*. Before I know whose paper will need correcting, before I know how awkward the journey home will be, I give the other person a claim on the time, the equipment and the honesty it takes to find out.
+When I say that God comes first, the word that asks most of me is *first*. Before I know whose paper will need correcting, before I know how long it will take to repeat the experiment, I give the other person a claim on the time, the equipment and the honesty it takes to find out.
 
 That’s one sense in which hope can precede the scientific method. It can put my colleague’s name in the diary.
 
-I think of the traveller on the ridge. If he has to stay another night, he’ll miss something at home that matters to him. I want him to get there. If there are rocks on the road, I want him to know about them.
+I think of the girl with the blue pencil. Give her another clear minute. This time she raises the flag. Her aunt leans out of the window and calls down, “Yellow. Only buds so far.”
+
+The girl slips the blue pencil back into the fold of her book. She looks at the ordinary pencil behind her aunt’s ear.
+
+“May I borrow yours?”
+
+“What for?”
+
+“For the date beside my second question.”
 
 Picture the hand at the window again. This time I’m the one holding the flag. I raise it.
 
