@@ -1,7 +1,7 @@
 ---
 title: "Before We Know the Answer"
 date: 2026-12-31T17:35:00+01:00
-last_modified_at: 2027-01-02T09:38:36+01:00
+last_modified_at: 2027-01-02T12:20:18+01:00
 categories: [formal-methods]
 tags: [hope, agency, temporal-logic, science, theology]
 description: "Will a gap ever open in the cloud long enough for us to ask again? A girl in the Alps is saving a blue pencil for the answer."
@@ -80,48 +80,54 @@ We can specify the length of the exchange and leave the date blank.
 
 “Could you ever be sure of a *yes* before you had a date for it?”
 
-I borrow the girl’s blue pencil and draw a little bottle inside a large sealed box. There’s nitrogen in both. On the drawing I put a blue dot on every molecule inside the bottle. The ones outside get a dot in ordinary pencil.
+In the girl’s exercise book I draw a little bottle of perfume in the middle of a sealed room. We’ve pumped out all the air.
 
-I open the bottle and leave it open. The gases mix.
+“How many molecules have we got?”
 
-“Will the blue dots ever come back?”
+She looks at how much room she’s left on the page. “Three.”
+
+She takes her blue pencil and draws three dots. All the perfume in our little world is inside the bottle.
+
+I lift the stopper of [the perfume bottle](https://courses.physics.ucsd.edu/2025/Spring/physics210a/LECTURES/STATMECH.pdf#page=179) and leave it off. The molecules spread through the room.
+
+“Will they ever come back?”
 
 “One at a time?”
 
 “All at once.”
 
 <figure class="plate">
-  <img src="/assets/img/posts/before-we-know-the-answer/all-three.webp" w="1774" h="887" alt="Left to right, the bottle holds three marked molecules, then two marked and a visitor. Finally all three marked molecules are back with the visitor.">
-  <figcaption>One bottle, still open, at three different times. Which picture earns a date in the girl’s book?</figcaption>
+  <img src="/assets/img/posts/before-we-know-the-answer/perfume-return.webp" w="1774" h="887" alt="All the perfume starts inside the open bottle. In the middle, all three blue dots are outside. In the last picture all three are back inside together, in new positions.">
+  <figcaption>The glass case stands for the sealed room. The bottle stays open in all three pictures.</figcaption>
 </figure>
 
-In the middle picture I count the dots in [the open bottle](https://courses.physics.ucsd.edu/2025/Spring/physics210a/LECTURES/STATMECH.pdf#page=179).
+“Do I have to put them back exactly where they were?”
 
-“Three. They’re back.”
+I hold her first and last drawings up to the light, one over the other. The outlines of the bottle match perfectly. None of the blue dots line up.
 
-“You’ve counted a grey one,” she says.
+“What did you ask me for?” she says.
 
-She points to the last picture. “There.”
+“All three back inside at once.”
 
-This time I count four. She’s right. All three of ours are inside together. The grey one can stay.
+She taps the last picture with the tip of the pencil.
 
-I owe her a much stranger drawing. On this one a single point stands for the whole box. To place it I need the position and velocity of every molecule. Physicists call the space of all those possibilities *phase space*.
+I owe her a much stranger drawing. Here a single point stands for the whole room. To place it I need the position and velocity of every molecule. Physicists call the space of all those possibilities *phase space*.
 
-For this thought experiment we have a finite number of molecules in an isolated box. We give them ideal classical dynamics. The available phase space has finite volume. We can run the motion forwards or backwards and any patch we follow keeps its volume.
+We give our perfume a finite number of molecules and follow the laws of classical mechanics. The room is isolated. The available phase space has finite volume. We can run the motion forwards or backwards and any patch we follow keeps its volume.
 
-Colour in the region where all the blue dots are inside the bottle. Take a snapshot every second.
+Colour in the region where all the blue dots are inside the bottle together. Take a snapshot every second.
 
 Suppose I could shade in the part of that region from which we’d never come back. Follow this patch one second at a time. Each step gives us a fresh copy of the same volume. If two copies overlapped, I could wind the motion back until the earlier copy was home. A point from our patch would be home again after a positive number of steps. We have room for infinitely many such copies only if the patch has volume zero.
 
 Pick a starting point at random by volume from the coloured region. [Poincaré’s recurrence theorem](https://henripoincarepapers.univ-nantes.fr/chp/hp-pdf/hp1890am.pdf#page=68) says that with probability one we’ll visit it again, infinitely often.
 
-Once a snapshot shows a blue dot outside, we can ask for a later picture with all the blue dots inside together. We can make that demand after every loss. That’s a *liveness* requirement. The theorem meets it for almost every starting point.
+Suppose the clock reads noon in the middle picture. If all the blue dots are inside together at a later tick, the girl can put that date in her book. A molecule can slip out again a second later. The entry stands.
 
-One snapshot after the loss could settle the question of a first return. How many photographs would I need to prove they’d keep coming back for ever?
+Now she picks a date, any date at all. Will there be another moment after it when every molecule is back inside at once? That’s a *liveness* requirement. The theorem meets it for almost every starting point. How many dates would I have to write down to prove, from the entries alone, that I could go on for ever?
 
 “Could we stay up and watch?”
 
-For a bottleful of gas the wait could dwarf the age of the universe.
+With as many molecules as there are in a bottle of perfume, the wait could dwarf the age of the universe.
 
 The girl adds a tiny drawing of herself beside the bottle.
 
