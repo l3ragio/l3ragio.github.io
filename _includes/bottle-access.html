@@ -1,0 +1,45 @@
+<link rel="stylesheet" href="{{ '/assets/css/bottle-access.css' | relative_url }}">
+<figure class="phial" id="perfume-clock" data-room="{{ '/assets/img/posts/before-we-know-the-answer/chamber.webp' | relative_url }}" aria-label="The open bottle">
+  <div class="phial-original">
+    <img src="{{ 'assets/img/posts/before-we-know-the-answer/perfume-return.webp' | relative_url }}" w="1774" h="887" alt="The open bottle at three dates. All three blue dots start inside. They all get out, then all three come back together in different positions.">
+    <figcaption>The bottle stays open. If we saved the camera’s only charge, we could certify all three inside in the last picture. If we spent it on the first picture, the perfume comes back just the same.</figcaption>
+  </div>
+  <div class="phial-run" hidden>
+    <div class="phial-top">
+      <strong>Inside the bottle</strong>
+      <span class="phial-total">3 of 3</span>
+    </div>
+    <div class="phial-stage" aria-hidden="true">
+      <div class="phial-dot"></div>
+      <div class="phial-dot"></div>
+      <div class="phial-dot"></div>
+    </div>
+    <div class="phial-desk">
+      <div class="phial-time">
+        <button type="button" class="phial-go"><span aria-hidden="true"></span><b>Play</b></button>
+        <label for="perfume-tick">Tick <span>0</span></label>
+        <input id="perfume-tick" type="range" min="0" max="100" step="1" value="0" aria-describedby="perfume-rule">
+      </div>
+      <div class="phial-steps" role="group" aria-label="Jump to a picture">
+        <button type="button" data-at="0">Opening</button>
+        <button type="button" data-at="46">All outside</button>
+        <button type="button" data-at="100">Back inside</button>
+      </div>
+      <div class="phial-energy" role="group" aria-label="Use of the one camera charge">
+        <span>One charge</span>
+        <button type="button" data-spent="0" aria-pressed="true">Save it</button>
+        <button type="button" data-spent="1" aria-pressed="false">Spend it at tick 0</button>
+      </div>
+      <div class="phial-verdict">
+        <strong>Could we take a new picture now with all three inside?</strong>
+        <div class="phial-answer" role="status" aria-atomic="true"></div>
+      </div>
+    </div>
+  </div>
+  <figcaption class="phial-note" hidden id="perfume-rule">Move the slider or choose a picture. Each tick offers a fresh exposure that must start then. Switching the battery choice leaves the three paths unchanged.</figcaption>
+  <details class="phial-details">
+    <summary>What does this drawing assume?</summary>
+    <div>Three dots travel in straight lines between reflections from idealised walls. They can pass through the neck in either direction. We picked a path that shows a joint return. The ticks have no conversion to laboratory time. The camera can read the sample reliably, costs one charge per picture and leaves the motion undisturbed. We have no spare.</div>
+  </details>
+</figure>
+<script defer src="{{ '/assets/js/bottle-access.js' | relative_url }}"></script>

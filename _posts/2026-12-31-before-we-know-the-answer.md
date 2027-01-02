@@ -1,7 +1,7 @@
 ---
 title: "Before We Know the Answer"
 date: 2026-12-31T17:35:00+01:00
-last_modified_at: 2027-01-02T12:20:18+01:00
+last_modified_at: 2027-01-02T13:03:25+01:00
 categories: [formal-methods]
 tags: [hope, agency, temporal-logic, science, theology]
 description: "Will a gap ever open in the cloud long enough for us to ask again? A girl in the Alps is saving a blue pencil for the answer."
@@ -80,15 +80,15 @@ We can specify the length of the exchange and leave the date blank.
 
 “Could you ever be sure of a *yes* before you had a date for it?”
 
-In the girl’s exercise book I draw a little bottle of perfume in the middle of a sealed room. We’ve pumped out all the air.
+She draws a bottle in a glass case. I give her the whole page for the case. We pump out the air around the bottle.
 
-“How many molecules have we got?”
+“How many molecules of perfume shall we have?”
 
-She looks at how much room she’s left on the page. “Three.”
+She looks at how much room she’s left for the dots. “Three.”
 
-She takes her blue pencil and draws three dots. All the perfume in our little world is inside the bottle.
+She puts them inside the bottle with her blue pencil.
 
-I lift the stopper of [the perfume bottle](https://courses.physics.ucsd.edu/2025/Spring/physics210a/LECTURES/STATMECH.pdf#page=179) and leave it off. The molecules spread through the room.
+I take the stopper off [the perfume bottle](https://courses.physics.ucsd.edu/2025/Spring/physics210a/LECTURES/STATMECH.pdf#page=179) and leave it off. All three molecules wander out.
 
 “Will they ever come back?”
 
@@ -96,10 +96,7 @@ I lift the stopper of [the perfume bottle](https://courses.physics.ucsd.edu/2025
 
 “All at once.”
 
-<figure class="plate">
-  <img src="/assets/img/posts/before-we-know-the-answer/perfume-return.webp" w="1774" h="887" alt="All the perfume starts inside the open bottle. In the middle, all three blue dots are outside. In the last picture all three are back inside together, in new positions.">
-  <figcaption>The glass case stands for the sealed room. The bottle stays open in all three pictures.</figcaption>
-</figure>
+{% include bottle-access.html %}
 
 “Do I have to put them back exactly where they were?”
 
@@ -113,17 +110,23 @@ She taps the last picture with the tip of the pencil.
 
 I owe her a much stranger drawing. Here a single point stands for the whole room. To place it I need the position and velocity of every molecule. Physicists call the space of all those possibilities *phase space*.
 
-We give our perfume a finite number of molecules and follow the laws of classical mechanics. The room is isolated. The available phase space has finite volume. We can run the motion forwards or backwards and any patch we follow keeps its volume.
+We give our perfume a finite number of molecules and follow the laws of classical mechanics. We keep the room isolated and fix an upper bound on the total energy. The available phase space has finite volume. In this model we can run the motion forwards or backwards. Any patch we follow keeps its volume.
 
-Colour in the region where all the blue dots are inside the bottle together. Take a snapshot every second.
+Colour in the region where all the blue dots are inside the bottle together. Imagine checking the drawing at each tick of a clock, one second apart.
 
 Suppose I could shade in the part of that region from which we’d never come back. Follow this patch one second at a time. Each step gives us a fresh copy of the same volume. If two copies overlapped, I could wind the motion back until the earlier copy was home. A point from our patch would be home again after a positive number of steps. We have room for infinitely many such copies only if the patch has volume zero.
 
 Pick a starting point at random by volume from the coloured region. [Poincaré’s recurrence theorem](https://henripoincarepapers.univ-nantes.fr/chp/hp-pdf/hp1890am.pdf#page=68) says that with probability one we’ll visit it again, infinitely often.
 
-Suppose the clock reads noon in the middle picture. If all the blue dots are inside together at a later tick, the girl can put that date in her book. A molecule can slip out again a second later. The entry stands.
+“That gets them back once,” she says. “How do you get *for ever*?”
 
-Now she picks a date, any date at all. Will there be another moment after it when every molecule is back inside at once? That’s a *liveness* requirement. The theorem meets it for almost every starting point. How many dates would I have to write down to prove, from the entries alone, that I could go on for ever?
+If the visits ever stopped, there’d be a last one. At that tick we’d land in the patch we’ve just proved has volume zero. Wind the patch back to the start. It still has volume zero. There’s one such patch for each possible date of that last visit, one per tick. Even if I colour them all in, the total volume is zero.
+
+Suppose it’s noon in the middle picture. A later photograph with all the dots inside together would let her put a date in the book. One might slip out again a second later. The entry would stand.
+
+Now she picks a date, any date at all. Will there be another visit after it? If we’re free to draw any sequence of dots, even after the longest absence we could draw all three inside on the next page. In that sense the demand for visits after every date is a *liveness* property.
+
+The physics tells us more. With our choice of starting point the visits go on for ever with probability one. How many dates would I have to write down to prove that from the entries alone?
 
 “Could we stay up and watch?”
 
@@ -135,7 +138,25 @@ The girl adds a tiny drawing of herself beside the bottle.
 
 ## One charge
 
-Think of a village school cut off by a storm. A van carrying a new radio might reach the school next month. Can the teacher call for help this morning?
+I draw a camera beside her. We give it just enough power for one picture. To keep the puzzle fair, we agree that a photograph shows exactly where the dots were at the tick we chose. Taking it changes nothing in the room.
+
+“At each tick the clock gives you a choice. Start a picture straight away or let the tick go by. I want a fresh photograph we can check, with all three inside.”
+
+She spends the charge on the opening picture. We follow the dots out into the room and back through the neck. When the third one slips in she reaches for the camera.
+
+“Where does the battery go in your proof?”
+
+We turn back to the first drawing. This time she saves the charge. As soon as one dot goes out we lose our chance of taking the picture I asked for at that tick. When the last one comes home, we get another chance.
+
+She leaves the camera alone.
+
+I write *We could have taken it*. Beside that I leave a space for the photograph.
+
+In the first story the perfume comes back. In the second, our chance to get fresh evidence comes back too. That second return is the **Fundamental Hope Property** again. The girl can let the moment go by. The entry will still be true tomorrow.
+
+What if she could already set a charged camera to wait for all three and take the picture automatically? Then, even with the dots spread far apart, she’d have what she needed to get the picture. I’d have to ask her when, if ever, she’d lost that ability.
+
+The girl turns the page. This time we draw the village school cut off by a storm. A van carrying a new radio might reach the school next month. Can the teacher call for help this morning?
 
 Suppose she can fix the broken radio in the cupboard. She has a spare part, the tools and the skill to fit it. It takes her three hours to put everything together. If the doctor’s listening, she can get an answer with what she has on hand today. The van may never make the journey.
 
@@ -147,6 +168,10 @@ Take away the spare part. This time the van does arrive. The driver puts a worki
 </figure>
 
 The radio has enough charge for one call. She can reach a doctor. She can get a weather report. If the doctor needs that forecast before advising her, which call does she make?
+
+“If the teacher never made the call, could I still put a date beside *could*?”
+
+“Yes. Now leave another line for what the doctor said.”
 
 One entry in the school log says the teacher tried to get through yesterday and failed. This morning, after the storm, she writes, *Will a doctor ever answer one of our calls?*
 
@@ -241,6 +266,10 @@ Here is a harder question. We can afford one afternoon on the new instrument. My
 
 Who gets the afternoon?
 
+In this story a clinic uses our test to decide who qualifies for treatment. A patient has asked whether we timed the strip from the button or from the drop. My colleague’s test is the only way we have to give her a proper answer.
+
+I write my colleague’s name in the diary. I pick up the telephone to tell the other team why their instrument time has gone. They had a good use for it too.
+
 ## God + Chaos, or Chaos + God?
 
 Go back to the mountain. The child has taken her drawing down to the inn just below the lookout. The innkeeper’s daughter runs in with a message. “A gentian has opened.”
@@ -265,7 +294,7 @@ I could begin with either thought on the very same afternoon. Both ways of looki
 
 ## The miracle of a second chance
 
-Give me a replacement clock. My chance of fitting it is one in three. How much does that tell you about the chance that we’ll ever get to try the experiment again?
+I think of the battery missing from the girl’s proof. Our strip reader has a problem of its own. Give me a replacement clock. My chance of fitting it is one in three. How much does that tell you about the chance that we’ll ever get to try the experiment again?
 
 Ask me what happens to the screw if I get it wrong.
 
@@ -277,9 +306,9 @@ Where did we get a mounting point we can use again?
 
 Somebody looked at a snapped screw and wondered whether she could make a cheaper part of the joint give way first. Then she had to draw it, make it, break it on purpose and check that the clock still kept time when we put it back. A little piece of engineering has changed the future that it makes sense to imagine.
 
-That’s part of what I mean when I say God comes first. For me, the *miracle* is that we can lose our only means of finding something out and still have a real chance to try again. In my Christian faith the God who makes that chance possible is the same God who gives us the ingenuity to discover the mathematics, build the mechanism and gather enough experimental evidence to settle a question. What if the decisive result is one I’d dearly love to undo?
+That question about the battery has stayed with me. What makes it possible for the perfume to come home? Who gives us the wit to keep a camera ready? For me, the *miracle* is that we can lose our only means of finding something out and still have a real chance to try again. In my Christian faith the God who sustains the order in which the perfume can return is the same God who gives us the ingenuity to discover the mathematics, build the mechanism and gather enough experimental evidence to settle a question. What if the decisive result is one I’d dearly love to undo?
 
-Suppose the clock is ready. We give my colleague the afternoon. She connects the clock to the detector. We check the new arrangement. The drop falls, the clock starts and, sixty seconds later, the strip is white. Under the conditions we agreed on, that is enough to decide between our two predictions.
+The afternoon in the diary arrives. My colleague connects the clock to the detector. We check the new arrangement. The drop falls, the clock starts and, sixty seconds later, the strip is white. Under the conditions we agreed on, that is enough to decide between our two predictions.
 
 I was wrong.
 
