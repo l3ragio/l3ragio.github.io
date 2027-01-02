@@ -1,15 +1,15 @@
 ---
 title: "Before We Know the Answer"
 date: 2026-12-31T17:35:00+01:00
-last_modified_at: 2027-01-02T09:05:16+01:00
+last_modified_at: 2027-01-02T09:27:18+01:00
 categories: [formal-methods]
 tags: [hope, agency, temporal-logic, science, theology]
 description: "Will a gap ever open in the cloud long enough for us to ask again? A girl in the Alps is saving a blue pencil for the answer."
 image:
-  path: /assets/img/posts/before-we-know-the-answer/the-other-aunt.jpg
+  path: /assets/img/posts/before-we-know-the-answer/across-the-ridge.jpg
   width: 1200
   height: 630
-  alt: "A girl with an open notebook looks across the misty valley with her aunt. Her other aunt smiles from the window. The white flag lies on the rail."
+  alt: "A girl with her notebook and her aunt look across the valley. In a small lit window on the far ridge, her other aunt looks back."
 ---
 
 *Why Hope Precedes the Scientific Method*
