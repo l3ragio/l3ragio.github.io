@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="450" viewBox="0 0 680 450" role="img" aria-labelledby="accessTitle accessDescription">
+<title id="accessTitle">How one reply becomes possible</title>
+<desc id="accessDescription">No receiver, a receiver with a single charge, and the logged reply. Delivery comes from outside. A local call uses the charge. Waiting is possible at each stage.</desc>
+<style>
+text{font:25px "Segoe UI",Arial,sans-serif;fill:#17394a}
+.title{font:29px Georgia,serif}
+.small{font:22.5px "Segoe UI",Arial,sans-serif;letter-spacing:.025em}
+.tag{font:bold 20px "Segoe UI",Arial,sans-serif;letter-spacing:.095em}
+.rust{fill:#913d20} .sea{fill:#155f65}
+.center{text-anchor:middle}.end{text-anchor:end}
+</style>
+<rect width="680" height="450" fill="#fcfaf5"/>
+<defs>
+ <marker id="move" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path fill="#18384b" d="M0 0 10 5 0 10 2.8 5Z"/></marker>
+ <g id="waiting"><path fill="none" stroke="#18384b" stroke-width="3" marker-end="url(#move)" d="M0 -13H39C84 -13 84 32 41 32H1"/><text x="87" y="17">Wait</text></g>
+ <g id="receiver" stroke="#17394a" stroke-width="3" stroke-linejoin="round"><path fill="none" d="M19 -12 54 -38"/><rect x="-45" y="-13" width="93" height="59" rx="4" fill="#fcfaf5"/><path d="M-45 2H48M-39-5H11M-25 16H-4M-25 23H-4M-25 30H-4" fill="none"/><circle cx="23" cy="24" r="10" fill="#efd39a"/><path d="m23 24 6-7" fill="none"/></g>
+</defs>
+<path d="M0 4H680M0 445H680" stroke="#a8b7b3" stroke-width="2"/>
+<path d="M0 150H680" stroke="#9eaaa9" stroke-dasharray="5 6" stroke-width="2"/>
+<g fill="none" stroke="#18384b" stroke-width="3.1" marker-end="url(#move)">
+<path d="M80 114V212" stroke-dasharray="8 7"/>
+<path d="M80 303V369"/>
+</g>
+<g transform="translate(80 67)" stroke="#913d20" stroke-width="3" stroke-dasharray="6 6" fill="none"><rect x="-46" y="-22" width="92" height="59" rx="4"/><path d="m17-22 34-24"/></g>
+<use href="#receiver" transform="translate(80 251)"/>
+<g transform="translate(80 396)" fill="none" stroke="#17394a" stroke-linejoin="round" stroke-width="3">
+<path d="M-36 29V-24H8L32-1V29Z" fill="#fcfaf5"/><path d="M8-24V0H32M-23 13H16M-23 2H-4"/><path d="m36-18 9 10 18-21" stroke="#155f65" stroke-width="5"/>
+</g>
+<use href="#waiting" transform="translate(506 64)"/>
+<use href="#waiting" transform="translate(506 249)"/>
+<use href="#waiting" transform="translate(506 389)"/>
+<text class="title" x="170" y="68">No receiver</text>
+<text class="small" x="170" y="99">The school cannot call.</text>
+<rect x="142" y="129" width="328" height="42" fill="#fcfaf5"/>
+<text class="tag rust" x="170" y="157">OUTSIDE DELIVERY</text>
+<text class="title sea" x="170" y="243">Ready to ask</text>
+<text class="small" x="170" y="274">One charge is available.</text>
+<text class="tag sea" x="170" y="341">ONE CALL</text>
+<text class="title" x="170" y="392">Reply logged</text>
+<text class="small" x="170" y="423">The charge is spent.</text>
+</svg>

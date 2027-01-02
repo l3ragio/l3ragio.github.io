@@ -1,0 +1,51 @@
+# Non-author contributors (Zenodo, Other): Cas Cremers, Carmelo Asaro, Giuseppe Francesco Italiano
+abstract: 'A message may have several admissible interpretations: some that the verifier understands and
+  finds supported, others that it finds contradicted, opaque or operational, and some that never end.
+  We study five rules for accepting such a message, stated in the MCK classification of artifacts. Three
+  rules look at where an interpretation ends: every one at a supported statement the verifier understands
+  (A), at least one there (B), none at an inert opaque item (C). Two look only at verdicts: at least one
+  is supported (E), none is contradicted (N). The regional requirements determine what a verifier must
+  retain to decide the rules: two regional facts beyond the verdicts. The operations the verifier admits
+  determine when finite evidence settles the claim that a rule always, or eventually, accepts; we place
+  these claims in the published algebra of safety, cosafety, liveness and coliveness. Formal verification
+  coverage: Lean statements of Proposition 4 and Theorems 5-7 are proved and checked with Lean 4.36.0
+  (core library only; standard axioms propext, Classical.choice, Quot.sound). Tables 1 and 3, the composite
+  entries of Figure 2, and Sections 3 and 6 are outside the formalization. The correspondence between
+  the Lean statements and the paper was reviewed by automated (model) reviewers; no independent human
+  review has been made. Section 6 also names an open research direction (generative decoding): whether
+  a stochastic mechanism that generates candidate edges or decoders would extend stalled decodings, or
+  make a stated policy accept, with probability one. It is not a result of the paper, nothing about it
+  is proved, and it is not formalized in Lean. Contributors (not authors): Cas Cremers (CISPA Helmholtz
+  Center for Information Security), whose insights were extremely influential in the development of this
+  work; Carmelo Asaro and Giuseppe Francesco Italiano, for suggestions that led to the paragraph on generative
+  decoding (Section 6). Version 1.1 changes the authorship only: Cas Cremers, an author of version 1.0,
+  is now acknowledged as a contributor and not listed as an author. The scientific content is that of
+  version 1.0. Use of AI tools: Under the first author''s direction, Claude Code (Anthropic) drafted the
+  text, proofs, checks and figures, and ChatGPT (OpenAI) helped prepare the review instructions. The first
+  author proposed the policies; all authors are responsible for the work.'
+authors:
+- affiliation: Anthropic
+  family-names: Bragetti
+  given-names: Davide
+  orcid: https://orcid.org/0009-0008-7645-8241
+- affiliation: Massachusetts Institute of Technology
+  family-names: Micali
+  given-names: Silvio
+cff-version: 1.2.0
+date-released: '2026-12-15'
+doi: 10.5281/zenodo.25245284
+keywords:
+- MCK
+- semantic decoding
+- verification policy
+- safety
+- cosafety
+- liveness
+- coliveness
+- finite evidence
+- runtime verification
+license:
+- CC-BY-4.0
+message: If you use this work, please cite it using the metadata from this file.
+title: Verification Policies under Semantic Decoding in MCK
+version: '1.1'

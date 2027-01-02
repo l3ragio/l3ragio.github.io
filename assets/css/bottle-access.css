@@ -1,0 +1,202 @@
+/* SPDX-License-Identifier: Apache-2.0 */
+/* Before We Know the Answer · a single clock and two laboratory histories */
+#perfume-clock {
+  --night: #071e2c;
+  --paper: #ffefd2;
+  --copper: #e7bf86;
+  --lake: #75d8fd;
+  --hair: #39505c;
+  --sea: #1d4152;
+  margin: 1.65rem 0 2rem;
+  color: var(--paper);
+  background: var(--night);
+  border: 1px solid #495967;
+  border-radius: .75rem;
+  overflow: hidden;
+  text-align: left;
+  font: normal 1rem/1.45 system-ui, sans-serif;
+  color-scheme: dark;
+}
+#perfume-clock [hidden] {display: none !important;}
+#perfume-clock .phial-original img {
+  display: block;
+  width: 100%;
+  margin: 0;
+  border-radius: 0;
+}
+#perfume-clock .phial-top, #perfume-clock .phial-time, #perfume-clock .phial-energy,
+#perfume-clock .phial-steps {display: flex; align-items: center; gap: .68rem;}
+#perfume-clock .phial-top {
+  color: var(--paper);
+  justify-content: space-between;
+  padding: .8rem 5.2% .64rem;
+  font: 1.24rem/1.1 Georgia, serif;
+}
+#perfume-clock .phial-top strong {font-weight: normal;}
+#perfume-clock .phial-total {
+  color: var(--lake);
+  font: 600 1rem/1.2 system-ui, sans-serif;
+  font-variant-numeric: tabular-nums;
+}
+#perfume-clock .phial-stage {
+  width: 100%;
+  margin: 0;
+  position: relative;
+  aspect-ratio: 3 / 2;
+  background: var(--night) var(--phial-plate) center/100% 100% no-repeat;
+}
+#perfume-clock .phial-dot {
+  position: absolute;
+  width: 3.2%;
+  aspect-ratio: 1;
+  background: radial-gradient(circle at 32% 26%,#ecfbff 1%,#5fd9ff 21%,#20bafa 63%,#0286cb 100%);
+  border-radius: 50%;
+  box-shadow: 0 0 0 1px #bcf6ffba,0 0 9px #0eaff783,0 0 15px #1e91b96b;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+}
+#perfume-clock .phial-desk {padding: .6rem 5.2% .4rem;}
+#perfume-clock button {
+  position: relative;
+  margin: 0;
+  min-height: 44px;
+  padding: .45rem .8rem;
+  font: 560 .9rem/1.25 system-ui,sans-serif;
+  border-radius: .42rem;
+  color: var(--paper);
+  background: transparent;
+  cursor: pointer;
+  border: 1px solid var(--hair);
+  touch-action: manipulation;
+  box-shadow: none;
+}
+#perfume-clock button:hover {background: var(--sea);}
+#perfume-clock button:focus-visible, #perfume-clock summary:focus-visible,
+#perfume-clock input:focus-visible {outline: 3px solid var(--lake); outline-offset: 3px;}
+#perfume-clock .phial-time {justify-content: space-between; gap: .85rem;}
+#perfume-clock .phial-time label {
+  order: 2;
+  margin: 0;
+  flex-shrink: 0;
+  text-align: right;
+  font-size: .9rem;
+  font-variant-numeric: tabular-nums;
+  min-width: 4.1em;
+  color: var(--copper);
+}
+#perfume-clock .phial-go {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: 6.1rem;
+  gap: .5rem;
+  background: var(--paper);
+  color: var(--night);
+}
+#perfume-clock .phial-go:hover {background: var(--copper);}
+#perfume-clock .phial-go span {
+  width: 0;
+  border-block: 6px solid transparent;
+  border-left: 9px solid;
+}
+#perfume-clock .phial-go[data-running] span {
+  width: 10px;
+  height: 13px;
+  border: 0;
+  border-inline: 3px solid;
+}
+#perfume-clock input[type=range] {
+  --fill: 0%;
+  display: block;
+  flex: 1;
+  min-width: 0;
+  height: 44px;
+  margin: 0;
+  border-radius: 4px;
+  accent-color: var(--lake);
+  appearance: none;
+  background: linear-gradient(90deg, var(--lake) var(--fill), #587182 var(--fill)) center/100% 4px no-repeat;
+  cursor: ew-resize;
+  touch-action: pan-y;
+}
+#perfume-clock input::-webkit-slider-thumb {
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  border: 2px solid var(--night);
+  background: var(--lake);
+  box-shadow: 0 0 0 1px var(--lake);
+}
+#perfume-clock input::-moz-range-thumb {
+  width: 17px;
+  height: 17px;
+  border-radius: 50%;
+  border: 2px solid var(--night);
+  background: var(--lake);
+}
+#perfume-clock .phial-steps {gap: .4rem; margin-block: .52rem .9rem;}
+#perfume-clock .phial-steps button {flex: 1; padding-inline: .12rem;}
+#perfume-clock .phial-steps [aria-current=true] {border-color: var(--lake); color: var(--lake);}
+#perfume-clock .phial-energy {
+  justify-content: flex-start;
+  display: flex;
+  padding-block: .86rem .4rem;
+  border-top: 1px solid var(--hair);
+  gap: .45rem;
+}
+#perfume-clock .phial-energy span {
+  flex: 1;
+  color: var(--copper);
+  font: 1.12rem/1.2 Georgia,serif;
+}
+#perfume-clock [aria-pressed=true] {
+  background: var(--paper);
+  color: var(--night);
+  border-color: var(--paper);
+}
+#perfume-clock [aria-pressed=true]:hover {background: var(--copper);}
+#perfume-clock .phial-verdict {margin-top: .55rem; line-height: 1.44;}
+#perfume-clock .phial-verdict strong {font: normal 1.13rem/1.25 Georgia,serif;}
+#perfume-clock .phial-answer {
+  font-size: .97rem;
+  min-height: 3.2em;
+  padding-top: .4em;
+  color: var(--lake);
+}
+#perfume-clock[data-available=no] .phial-answer {color: var(--copper);}
+#perfume-clock figcaption, #perfume-clock .phial-details {
+  display: block;
+  margin: 0;
+  padding: .55rem 5.2% .7rem;
+  text-align: left;
+  color: #bfd0db;
+  font: normal .89rem/1.48 system-ui,sans-serif;
+}
+#perfume-clock .phial-details {padding-top: 0; padding-bottom: 1rem;}
+#perfume-clock summary {
+  display: list-item;
+  color: var(--paper);
+  cursor: pointer;
+  padding-block: .38rem;
+}
+@media (max-width: 520px) {
+  #perfume-clock .phial-time {gap: .48rem;}
+  #perfume-clock .phial-time label {font-size: .81rem;}
+  #perfume-clock .phial-go {width: 4.94rem; gap: .37rem;}
+  #perfume-clock button {font-size: .83rem; padding-inline: .41rem;}
+  #perfume-clock .phial-steps button {font-size: .8rem;}
+  #perfume-clock .phial-energy {flex-wrap: wrap;}
+  #perfume-clock .phial-energy span {flex-basis: 100%; margin-bottom: .12rem;}
+  #perfume-clock .phial-energy button {flex: 1 1 auto;}
+  #perfume-clock .phial-answer {min-height: 4.7em;}
+}
+@media (prefers-contrast: more) {
+  #perfume-clock button {border-color: currentColor;}
+}
+@media print {
+  #perfume-clock .phial-original {display: block !important;}
+  #perfume-clock .phial-run, #perfume-clock .phial-note, #perfume-clock .phial-details {display: none !important;}
+  #perfume-clock figcaption {color: black;}
+}

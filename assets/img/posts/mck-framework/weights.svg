@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="476" viewBox="0 0 480 476" role="img" aria-labelledby="t d">
+<title id="t">From the book to the weights</title>
+<desc id="d">Two links p and q activate a route detector y only when both are present. The reader adds direct x, the weighted detector and the cancellation penalty. One detector of weight 1 can be replaced by two copies weighted one half each.</desc>
+<defs><marker id="weights-142f42" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto" viewBox="0 0 7 6"><path d="M0 0L6 3L0 6Z" fill="#142f42"/></marker>
+<marker id="weights-005b93" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto" viewBox="0 0 7 6"><path d="M0 0L6 3L0 6Z" fill="#005b93"/></marker></defs>
+<rect width="480" height="476" fill="#fffdf8"/>
+<g font-family="Arial, Helvetica, sans-serif" stroke-linejoin="round">
+  <text x="240" y="26" font-size="21" fill="#142f42" font-weight="700" text-anchor="middle">What is on the page?</text>
+  <rect x="20" y="59" width="80" height="40" rx="6" fill="#b9dbaf" stroke="#245e50" stroke-width="1.8"/>
+  <text x="60" y="86" font-size="20" fill="#142f42" font-weight="600" text-anchor="middle">001</text>
+  <rect x="182" y="59" width="102" height="40" rx="6" fill="#b9dbaf" stroke="#245e50" stroke-width="1.8"/>
+  <text x="233" y="86" font-size="20" fill="#142f42" font-weight="600" text-anchor="middle">Plate IX</text>
+  <circle cx="409" cy="79" r="41" fill="#bbe6ff" stroke="#005b93" stroke-width="2"/>
+  <text x="409" y="75" font-size="18" fill="#142f42" font-weight="600" text-anchor="middle">East</text>
+  <text x="409" y="96" font-size="18" fill="#142f42" font-weight="600" text-anchor="middle">tunnel</text>
+  <path d="M100 79H179" fill="none" stroke="#142f42" stroke-width="2.2" marker-end="url(#weights-142f42)"/>
+  <path d="M284 79H364" fill="none" stroke="#142f42" stroke-width="2.2" marker-end="url(#weights-142f42)"/>
+  <text x="140" y="67" font-size="21" fill="#142f42" font-weight="700" text-anchor="middle" font-family="Consolas, Menlo, monospace">p</text>
+  <text x="325" y="67" font-size="21" fill="#142f42" font-weight="700" text-anchor="middle" font-family="Consolas, Menlo, monospace">q</text>
+  <path d="M60 99V119Q60 133 74 133H395Q409 133 409 123" fill="none" stroke="#005b93" stroke-width="2.1" marker-end="url(#weights-005b93)" stroke-dasharray="8 5"/>
+  <rect x="151" y="115" width="171" height="34" rx="6" fill="#fffdf8" stroke="none" stroke-width="1.8"/>
+  <text x="236" y="138" font-size="18" fill="#005b93" font-weight="600" text-anchor="middle">x   direct arrow</text>
+  <path d="M20 158H460" fill="none" stroke="#aabec3" stroke-width="1.3"/>
+  <text x="240" y="185" font-size="21" fill="#142f42" font-weight="700" text-anchor="middle">What does the network compute?</text>
+  <circle cx="43" cy="247" r="17" fill="#fffdf8" stroke="#405968" stroke-width="1.7"/>
+  <text x="43" y="253" font-size="19" fill="#142f42" font-weight="700" text-anchor="middle" font-family="Consolas, Menlo, monospace">p</text>
+  <circle cx="43" cy="303" r="17" fill="#fffdf8" stroke="#405968" stroke-width="1.7"/>
+  <text x="43" y="309" font-size="19" fill="#142f42" font-weight="700" text-anchor="middle" font-family="Consolas, Menlo, monospace">q</text>
+  <circle cx="211" cy="218" r="17" fill="#fffdf8" stroke="#405968" stroke-width="1.7"/>
+  <text x="211" y="224" font-size="19" fill="#142f42" font-weight="700" text-anchor="middle" font-family="Consolas, Menlo, monospace">x</text>
+  <circle cx="211" cy="332" r="17" fill="#fffdf8" stroke="#405968" stroke-width="1.7"/>
+  <text x="211" y="338" font-size="19" fill="#142f42" font-weight="700" text-anchor="middle" font-family="Consolas, Menlo, monospace">z</text>
+  <path d="M60 247L110 260" fill="none" stroke="#142f42" stroke-width="2" marker-end="url(#weights-142f42)"/>
+  <path d="M60 303L110 290" fill="none" stroke="#142f42" stroke-width="2" marker-end="url(#weights-142f42)"/>
+  <circle cx="152" cy="275" r="41" fill="#e1f0e2" stroke="#245e50" stroke-width="2"/>
+  <text x="152" y="269" font-size="19" fill="#142f42" font-weight="600" text-anchor="middle">p + q</text>
+  <text x="152" y="294" font-size="19" fill="#142f42" font-weight="600" text-anchor="middle">≥ 1½</text>
+  <path d="M193 275H295" fill="none" stroke="#142f42" stroke-width="2.2" marker-end="url(#weights-142f42)"/>
+  <text x="209" y="264" font-size="18" fill="#245e50" font-weight="700" text-anchor="middle" font-family="Consolas, Menlo, monospace">y</text>
+  <rect x="230" y="258" width="41" height="34" rx="6" fill="#ffec84" stroke="#765000" stroke-width="1.4"/>
+  <text x="250" y="281" font-size="20" fill="#142f42" font-weight="700" text-anchor="middle" font-family="Consolas, Menlo, monospace">w</text>
+  <path d="M228 218H275L306 244" fill="none" stroke="#142f42" stroke-width="2" marker-end="url(#weights-142f42)"/>
+  <text x="252" y="211" font-size="17" fill="#142f42" font-weight="700" text-anchor="middle" font-family="Consolas, Menlo, monospace">1</text>
+  <path d="M228 332H275L306 306" fill="none" stroke="#142f42" stroke-width="2" marker-end="url(#weights-142f42)"/>
+  <text x="251" y="352" font-size="17" fill="#142f42" font-weight="700" text-anchor="middle" font-family="Consolas, Menlo, monospace">−2</text>
+  <circle cx="342" cy="275" r="43" fill="#e8eff2" stroke="#142f42" stroke-width="2"/>
+  <text x="342" y="269" font-size="20" fill="#142f42" font-weight="600" text-anchor="middle">Sum</text>
+  <text x="342" y="294" font-size="21" fill="#142f42" font-weight="600" text-anchor="middle">≥ ½</text>
+  <path d="M385 275H457" fill="none" stroke="#142f42" stroke-width="2" marker-end="url(#weights-142f42)"/>
+  <text x="424" y="260" font-size="17" fill="#142f42" font-weight="600" text-anchor="middle">Match?</text>
+  <text x="95" y="337" font-size="17" fill="#245e50" font-weight="600" text-anchor="middle">Route detector</text>
+  <text x="340" y="350" font-size="17" fill="#405968" font-weight="600" text-anchor="middle">z cancels</text>
+  <path d="M20 371H460" fill="none" stroke="#aabec3" stroke-width="1.3"/>
+  <text x="240" y="399" font-size="20" fill="#142f42" font-weight="700" text-anchor="middle">A total weight of 1</text>
+  <text x="74" y="445" font-size="18" fill="#142f42" font-weight="600" text-anchor="middle">One copy</text>
+  <text x="298" y="445" font-size="18" fill="#142f42" font-weight="600" text-anchor="middle">Two copies</text>
+  <rect x="137" y="418" width="45" height="39" rx="6" fill="#ffec84" stroke="#765000" stroke-width="1.8"/>
+  <text x="159" y="445" font-size="21" fill="#142f42" font-weight="700" text-anchor="middle" font-family="Consolas, Menlo, monospace">1</text>
+  <rect x="359" y="418" width="38" height="39" rx="6" fill="#ffec84" stroke="#765000" stroke-width="1.8"/>
+  <text x="378" y="445" font-size="21" fill="#142f42" font-weight="700" text-anchor="middle" font-family="Consolas, Menlo, monospace">½</text>
+  <text x="410" y="445" font-size="20" fill="#405968" font-weight="600" text-anchor="middle">+</text>
+  <rect x="423" y="418" width="38" height="39" rx="6" fill="#ffec84" stroke="#765000" stroke-width="1.8"/>
+  <text x="442" y="445" font-size="21" fill="#142f42" font-weight="700" text-anchor="middle" font-family="Consolas, Menlo, monospace">½</text>
+  <path d="M211 416V459" fill="none" stroke="#aabec3" stroke-width="1.3"/>
+</g>
+</svg>
