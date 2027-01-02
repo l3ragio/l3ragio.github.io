@@ -1,7 +1,7 @@
 ---
 title: "Before We Know the Answer"
 date: 2026-12-31T17:35:00+01:00
-last_modified_at: 2027-01-02T09:27:18+01:00
+last_modified_at: 2027-01-02T09:38:36+01:00
 categories: [formal-methods]
 tags: [hope, agency, temporal-logic, science, theology]
 description: "Will a gap ever open in the cloud long enough for us to ask again? A girl in the Alps is saving a blue pencil for the answer."
@@ -90,7 +90,20 @@ I open the bottle and leave it open. The gases mix.
 
 “All at once.”
 
-I count the dots in [the open bottle](https://courses.physics.ucsd.edu/2025/Spring/physics210a/LECTURES/STATMECH.pdf#page=179). “You’ve counted a grey one,” she says. We want the very same molecules we marked in blue, all inside together, in any order.
+<figure class="plate">
+  <img src="/assets/img/posts/before-we-know-the-answer/all-three.webp" w="1774" h="887" alt="Left to right, the bottle holds three marked molecules, then two marked and a visitor. Finally all three marked molecules are back with the visitor.">
+  <figcaption>One bottle, still open, at three different times. Which picture earns a date in the girl’s book?</figcaption>
+</figure>
+
+In the middle picture I count the dots in [the open bottle](https://courses.physics.ucsd.edu/2025/Spring/physics210a/LECTURES/STATMECH.pdf#page=179).
+
+“Three. They’re back.”
+
+“You’ve counted a grey one,” she says.
+
+She points to the last picture. “There.”
+
+This time I count four. She’s right. All three of ours are inside together. The grey one can stay.
 
 I owe her a much stranger drawing. On this one a single point stands for the whole box. To place it I need the position and velocity of every molecule. Physicists call the space of all those possibilities *phase space*.
 
