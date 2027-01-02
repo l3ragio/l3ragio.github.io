@@ -1,15 +1,15 @@
 ---
 title: "Before We Know the Answer"
 date: 2026-12-31T17:35:00+01:00
-last_modified_at: 2027-01-01T11:54:00+01:00
+last_modified_at: 2027-01-02T09:05:16+01:00
 categories: [formal-methods]
 tags: [hope, agency, temporal-logic, science, theology]
 description: "Will a gap ever open in the cloud long enough for us to ask again? A girl in the Alps is saving a blue pencil for the answer."
 image:
-  path: /assets/img/posts/before-we-know-the-answer/a-minute-to-ask.jpg
+  path: /assets/img/posts/before-we-know-the-answer/the-other-aunt.jpg
   width: 1200
   height: 630
-  alt: "A girl with a blue pencil in her open notebook and her aunt look through a gap in the clouds towards a figure in a lit window across the valley."
+  alt: "A girl with an open notebook looks across the misty valley with her aunt. Her other aunt smiles from the window. The white flag lies on the rail."
 ---
 
 *Why Hope Precedes the Scientific Method*
@@ -75,6 +75,44 @@ Whenever the girl gets her chance, I can hand you the log up to the end of that 
 When every *no* has a finite witness too, we call the property *clopen*. “By noon?” works that way. “Ever?” can leave me turning the pages for the rest of my life.
 
 We can specify the length of the exchange and leave the date blank.
+
+## The bottle we leave open
+
+“Could you ever be sure of a *yes* before you had a date for it?”
+
+I borrow the girl’s blue pencil and draw a little bottle inside a large sealed box. There’s nitrogen in both. On the drawing I put a blue dot on every molecule inside the bottle. The ones outside get a dot in ordinary pencil.
+
+I open the bottle and leave it open. The gases mix.
+
+“Will the blue dots ever come back?”
+
+“One at a time?”
+
+“All at once.”
+
+I count the dots in [the open bottle](https://courses.physics.ucsd.edu/2025/Spring/physics210a/LECTURES/STATMECH.pdf#page=179). “You’ve counted a grey one,” she says. We want the very same molecules we marked in blue, all inside together, in any order.
+
+I owe her a much stranger drawing. On this one a single point stands for the whole box. To place it I need the position and velocity of every molecule. Physicists call the space of all those possibilities *phase space*.
+
+For this thought experiment we have a finite number of molecules in an isolated box. We give them ideal classical dynamics. The available phase space has finite volume. We can run the motion forwards or backwards and any patch we follow keeps its volume.
+
+Colour in the region where all the blue dots are inside the bottle. Take a snapshot every second.
+
+Suppose I could shade in the part of that region from which we’d never come back. Follow this patch one second at a time. Each step gives us a fresh copy of the same volume. If two copies overlapped, I could wind the motion back until the earlier copy was home. A point from our patch would be home again after a positive number of steps. We have room for infinitely many such copies only if the patch has volume zero.
+
+Pick a starting point at random by volume from the coloured region. [Poincaré’s recurrence theorem](https://henripoincarepapers.univ-nantes.fr/chp/hp-pdf/hp1890am.pdf#page=68) says that with probability one we’ll visit it again, infinitely often.
+
+Once a snapshot shows a blue dot outside, we can ask for a later picture with all the blue dots inside together. We can make that demand after every loss. That’s a *liveness* requirement. The theorem meets it for almost every starting point.
+
+One snapshot after the loss could settle the question of a first return. How many photographs would I need to prove they’d keep coming back for ever?
+
+“Could we stay up and watch?”
+
+For a bottleful of gas the wait could dwarf the age of the universe.
+
+The girl adds a tiny drawing of herself beside the bottle.
+
+“Does it say I’ll be there to see it?”
 
 ## One charge
 
